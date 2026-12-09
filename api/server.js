@@ -121,7 +121,7 @@ const every = (fn, ms) => (SERVERLESS ? { unref() {} } : setInterval(fn, ms));
 // request's data is written back. A no-op bookkeeping call on a normal server.
 const background = p => { const c = context(); if (c) c.pending.push(p); return p; };
 // What every serverless request loads from PostgreSQL besides the signed-in profile's own files.
-const GLOBAL_SCOPE = { exact: ['db.json', 'coach.json', 'vapid.json', 'ephemeral.json', 'org.json'], like: [] };
+const GLOBAL_SCOPE = { exact: ['db.json', 'coach.json', 'vapid.json', 'ephemeral.json', 'org.json', 'org.json.bak'], like: [] };
 // Trainers, gym leads and studios (docs/TRAINERS.md). Off by default: with it off every
 // /api/sharing, /api/trainer and /api/admin/gyms route answers 404 and the app shows nothing.
 const TRAINERS = /^(1|true|yes|on)$/i.test(process.env.TRAINERS || '');
@@ -4133,8 +4133,8 @@ function claimedUid(req) {
 // admin, watch and cron routes look at other profiles too, so they load everything.
 function scopeFor(req) {
   const path_ = String(req.url || '').split('?')[0];
-  // /api/trainer and /api/gym read and write the profiles of the members who connected, so they load everything too.
-  if (path_.startsWith('/api/admin/') || path_.startsWith('/api/watch/') || path_ === '/api/cron/tick' || path_ === '/api/trainer' || path_.startsWith('/api/trainer/') || path_.startsWith('/api/gym/')) return { ...GLOBAL_SCOPE, all: true };
+  // /api/trainer and /api/gym read and write the profiles of the members who connected, and so do /api/sharing (a connection touches the trainer's files), so they load everything too.
+  if (path_.startsWith('/api/admin/') || path_.startsWith('/api/watch/') || path_ === '/api/cron/tick' || path_ === '/api/trainer' || path_.startsWith('/api/trainer/') || path_.startsWith('/api/gym/') || path_ === '/api/sharing' || path_.startsWith('/api/sharing/')) return { ...GLOBAL_SCOPE, all: true };
   const uid = claimedUid(req);
   return { ...GLOBAL_SCOPE, like: uid ? ['%' + uid + '%'] : [] };
 }
