@@ -3,7 +3,7 @@
  * touches it. Entries are only ever appended; the one exception is a look, which is folded into
  * that day's line per person and category ("Marco looked at your workouts on 5 Nov", design 6.3),
  * so a dashboard that polls does not write a thousand lines. Only the member reads it. */
-import fs from 'node:fs';
+import fs from './store/fs.js';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { atomicWrite } from './durable.js';
