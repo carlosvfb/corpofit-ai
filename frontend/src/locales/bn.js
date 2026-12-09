@@ -827,13 +827,8 @@ export default {
   'The quieter three-beep sound from before 1.3.9, instead of the louder chime.': '১.৩.৯-এর আগের নরম তিন-বিপের শব্দ, জোরালো চাইমের বদলে।',
   'Export backup (JSON)': 'ব্যাকআপ এক্সপোর্ট করুন (JSON)',
   'Import backup': 'ব্যাকআপ ইমপোর্ট করুন',
-<<<<<<< HEAD
-  'Auto-backup on changes': 'পরিবর্তনে স্বয়ংক্রিয় ব্যাকআপ',
-  'Saves a dated copy to Documents/openGym after finishing a workout or editing a routine, and keeps the newest {0}. Point a sync app at that folder, or copy it out by hand.': 'ওয়ার্কআউট শেষ করার বা রুটিন সম্পাদনার পরে Documents/CorpoFit AI-এ তারিখসহ একটি কপি সেভ করে, এবং সবচেয়ে নতুন {0}টি রাখে। ওই ফোল্ডারে একটি সিঙ্ক অ্যাপ সেট করুন, বা হাতে কপি করে নিন।',
-=======
   'Auto-backup on changes': 'পরিবর্তনে অটোমেটিক ব্যাকআপ',
   'Saves a dated copy to Documents/openGym after finishing a workout or editing a routine, and keeps the newest {0}. Point a sync app at that folder, or copy it out by hand.': 'ওয়ার্কআউট শেষ করার বা রুটিন এডিটের পরে Documents/openGym-এ তারিখসহ একটি কপি সেভ করে, এবং সবচেয়ে নতুন {0}টি রাখে। ওই ফোল্ডারে একটি সিঙ্ক অ্যাপ সেট করুন, বা হাতে কপি করে নিন।',
->>>>>>> v1.4.6
   'Reset everything?': 'সব রিসেট করবেন?',
   'Reset everything': 'সব রিসেট করুন',
   'Deletes your plan, workouts, body weight, photos and videos on this device. This cannot be undone.': 'এই ডিভাইসে আপনার প্ল্যান, ওয়ার্কআউট, শরীরের ওজন, ছবি ও ভিডিও মুছে দেয়। এটি আর ফেরানো যাবে না।',
@@ -1066,21 +1061,12 @@ export default {
   'Shins': 'শিন',
   // --- import from another app ---
   'Import from another app': 'অন্য অ্যাপ থেকে ইমপোর্ট করুন',
-<<<<<<< HEAD
-  'Strong, Hevy, FitNotes, Liftosaur, Fitbod, StrongLifts, JEFIT and more, or body weight from Apple Health': 'Strong, Hevy, FitNotes, Liftosaur, Fitbod, StrongLifts, JEFIT এবং আরও, অথবা Apple Health থেকে শরীরের ওজন',
-  'Liftoscript progressions come along as notes on the exercises. openGym doesn’t run them.': 'Liftoscript প্রগ্রেশনগুলো ব্যায়ামের নোট হিসেবে আসে। CorpoFit AI এগুলো চালায় না।',
-  '{0} routine is already here and will be left alone.': '{0}টি রুটিন আগে থেকেই আছে, যেমন আছে তেমনই থাকবে।',
-  '{0} routines are already here and will be left alone.': '{0}টি রুটিন আগে থেকেই আছে, যেমন আছে তেমনই থাকবে।',
-  'This looks like a {0} export, but we couldn’t read it. Nothing was imported.': 'এটি {0}-এর এক্সপোর্ট মনে হচ্ছে, কিন্তু আমরা পড়তে পারিনি। কিছুই ইমপোর্ট হয়নি।',
-  'That’s an openGym backup or plan file. Use Import backup, or import it on the Plan screen.': 'এটি CorpoFit AI-এর ব্যাকআপ বা প্ল্যান ফাইল। ব্যাকআপ ইমপোর্ট ব্যবহার করুন, অথবা প্ল্যান স্ক্রিনে ইমপোর্ট করুন।',
-=======
   'Strong, Hevy, FitNotes, Liftosaur, Fitbod, StrongLifts, JEFIT and more, or body weight from Apple Health': 'Strong, Hevy, FitNotes, Liftosaur, Fitbod, StrongLifts, JEFIT সহ আরও অনেক, অথবা Apple Health থেকে শরীরের ওজন',
   'Liftoscript progressions come along as notes on the exercises. openGym doesn’t run them.': 'Liftoscript প্রগ্রেশনগুলো ব্যায়ামের নোট হিসেবে আসে। openGym এগুলো চালায় না।',
   '{0} routine is already here and will be left alone.': '{0}টি রুটিন আগে থেকেই আছে, যেমন আছে তেমনই থাকবে।',
   '{0} routines are already here and will be left alone.': '{0}টি রুটিন আগে থেকেই আছে, যেমন আছে তেমনই থাকবে।',
   'This looks like a {0} export, but we couldn’t read it. Nothing was imported.': 'এটি {0}-এর এক্সপোর্ট মনে হচ্ছে, কিন্তু পড়া যায়নি। কিছুই ইমপোর্ট হয়নি।',
   'That’s an openGym backup or plan file. Use Import backup, or import it on the Plan screen.': 'এটি openGym-এর ব্যাকআপ বা প্ল্যান ফাইল। ব্যাকআপ ইমপোর্ট ব্যবহার করুন, অথবা প্ল্যান স্ক্রিনে ইমপোর্ট করুন।',
->>>>>>> v1.4.6
   'Import from {0}': '{0} থেকে ইমপোর্ট করুন',
   'Import history': 'ইতিহাস ইমপোর্ট করুন',
   'Weigh-ins': 'ওজন মাপা',
@@ -1440,13 +1426,8 @@ export default {
   'Connect to my server': 'আমার সার্ভারে সংযোগ করুন',
   'Sync this device to your own self-hosted openGym instead.': 'বদলে এই ডিভাইসটি আপনার নিজের সেলফ-হোস্টেড CorpoFit AI-এর সাথে সিঙ্ক করুন।',
   'Pair the mobile app': 'মোবাইল অ্যাপ পেয়ার করুন',
-<<<<<<< HEAD
-  'Connect the openGym app on your phone to this account.': 'আপনার ফোনের CorpoFit AI অ্যাপটি এই অ্যাকাউন্টের সাথে সংযুক্ত করুন।',
-  'On the openGym app, choose “Connect to my server”, then enter this address and the code below. It expires in 5 minutes.': 'CorpoFit AI অ্যাপে “আমার সার্ভারে সংযোগ করুন” বেছে নিন, তারপর এই ঠিকানা এবং নিচের কোডটি লিখুন। এর মেয়াদ 5 মিনিট।',
-=======
   'Connect the openGym app on your phone to this account.': 'আপনার ফোনের openGym অ্যাপটি এই অ্যাকাউন্টের সাথে সংযুক্ত করুন।',
   'On the openGym app, choose “Connect to my server”, then enter this address and the code below. It expires in 5 minutes.': 'openGym অ্যাপে “আমার সার্ভারে সংযোগ করুন” বেছে নিন, তারপর এই ঠিকানা এবং নিচের কোডটি লিখুন। এর মেয়াদ ৫ মিনিট।',
->>>>>>> v1.4.6
   'Enter your server address and the code': 'আপনার সার্ভারের ঠিকানা ও কোড লিখুন',
   'Connected': 'সংযুক্ত হয়েছে',
   'Could not connect': 'সংযোগ করা যায়নি',
@@ -1483,13 +1464,8 @@ export default {
   'AI Coach': 'AI কোচ',
   'API key': 'API কী',
   'Bring my own API key': 'নিজের API কী ব্যবহার করুন',
-<<<<<<< HEAD
-  'Could not reach the provider: {0}': 'প্রদানকারীর কাছে পৌঁছানো যায়নি: {0}',
-  'Android blocks unencrypted http:// connections from apps, so this phone can only reach an https:// endpoint. Put HTTPS in front of it (Tailscale or a reverse proxy), or choose “Use my self-hosted openGym”: your server can reach an http:// model on its own network.': 'Android অ্যাপ থেকে এনক্রিপ্ট না করা http:// সংযোগ আটকে দেয়, তাই এই ফোন শুধু https:// এন্ডপয়েন্টে পৌঁছাতে পারে। এর সামনে HTTPS বসান (Tailscale বা রিভার্স প্রক্সি), অথবা “আমার সেলফ-হোস্টেড CorpoFit AI ব্যবহার করুন” বেছে নিন: আপনার সার্ভার নিজের নেটওয়ার্কের http:// মডেলে পৌঁছাতে পারে।',
-=======
   'Could not reach the provider: {0}': 'প্রোভাইডারের কাছে পৌঁছানো যায়নি: {0}',
   'Android blocks unencrypted http:// connections from apps, so this phone can only reach an https:// endpoint. Put HTTPS in front of it (Tailscale or a reverse proxy), or choose “Use my self-hosted openGym”: your server can reach an http:// model on its own network.': 'Android অ্যাপ থেকে এনক্রিপ্ট না করা http:// সংযোগ আটকে দেয়, তাই এই ফোন শুধু https:// এন্ডপয়েন্টে পৌঁছাতে পারে। এর সামনে HTTPS বসান (Tailscale বা রিভার্স প্রক্সি), অথবা “আমার সেলফ-হোস্টেড openGym ব্যবহার করুন” বেছে নিন: আপনার সার্ভার নিজের নেটওয়ার্কের http:// মডেলে পৌঁছাতে পারে।',
->>>>>>> v1.4.6
   'Each request goes straight to {0} with your key. Nobody else sees it, and you pay for it.': 'প্রতিটি অনুরোধ আপনার কী দিয়ে সরাসরি {0}-এ যায়। অন্য কেউ দেখে না, আর খরচ আপনার।',
   'Endpoint': 'এন্ডপয়েন্ট',
   'Enter your API key': 'আপনার API কী লিখুন',
@@ -2177,13 +2153,8 @@ export default {
   '{0} days apart': '{0} দিনের ব্যবধান',
   '{0} photo': '{0}টি ছবি',
   '{0} photos': '{0}টি ছবি',
-<<<<<<< HEAD
-  'Your server was reached, but it refused the app’s request (CORS). If a reverse proxy such as Traefik adds CORS headers, let requests from {0} through to openGym unchanged. See “Phone app and CORS” in docs/SELF_HOSTING.md.': 'আপনার সার্ভারে পৌঁছানো গেছে, কিন্তু এটি অ্যাপের অনুরোধ প্রত্যাখ্যান করেছে (CORS)। Traefik-এর মতো কোনো রিভার্স প্রক্সি CORS হেডার যোগ করলে, {0} থেকে আসা অনুরোধগুলো অপরিবর্তিতভাবে CorpoFit AI-এ যেতে দিন। docs/SELF_HOSTING.md-এ “Phone app and CORS” দেখুন।',
-  'Could not reach {0}. Check the address and that this phone can reach it.': '{0}-এ পৌঁছানো যায়নি। ঠিকানাটি এবং এই ফোন সেখানে পৌঁছাতে পারে কি না যাচাই করুন।',
-=======
   'Your server was reached, but it refused the app’s request (CORS). If a reverse proxy such as Traefik adds CORS headers, let requests from {0} through to openGym unchanged. See “Phone app and CORS” in docs/SELF_HOSTING.md.': 'আপনার সার্ভারে পৌঁছানো গেছে, কিন্তু এটি অ্যাপের অনুরোধ প্রত্যাখ্যান করেছে (CORS)। Traefik-এর মতো কোনো রিভার্স প্রক্সি CORS হেডার যোগ করলে, {0} থেকে আসা অনুরোধগুলো অপরিবর্তিতভাবে openGym-এ যেতে দিন। docs/SELF_HOSTING.md-এ “Phone app and CORS” দেখুন।',
   'Could not reach {0}. Check the address and that this phone can reach it.': '{0}-এ পৌঁছানো যায়নি। ঠিকানাটি এবং এই ফোন সেখানে পৌঁছাতে পারে কি না চেক করুন।',
->>>>>>> v1.4.6
   'The end of a rest or a hold buzzes like an alarm, even in silent mode.': 'বিশ্রাম বা হোল্ডের শেষে অ্যালার্মের মতো বাজে, সাইলেন্ট মোডেও।',
   // --- repeat a saved workout today (#58) ---
   'Repeat today': 'আজকেরটি আবার করুন',
@@ -2220,21 +2191,12 @@ export default {
   'Was it something I said? {0} misses you.': 'আমি কি কিছু বলেছি? {0} আপনাকে মিস করছে।',
   'I saved you a spot on the bench. It’s still empty.': 'বেঞ্চে আপনার জন্য জায়গা রেখেছিলাম। এখনও খালি।',
   'Attention, recruit!': 'সাবধান, রিক্রুট!',
-<<<<<<< HEAD
-  'Your gains are packing their bags. {0} tomorrow, no excuses!': 'তোমার গেইনস ব্যাগ গোছাচ্ছে। কাল {0}, কোনো অজুহাত নয়!',
-  '{0} doesn’t do itself, recruit. Move it!': '{0} নিজে নিজে হয় না, রিক্রুট। নড়ো!',
-  'Excuses don’t lift weights. Report for {0} tomorrow!': 'অজুহাত ওজন তোলে না। কাল {0}-এর জন্য হাজির হও!',
   'Your muscles filed a missing-person report. Show up for {0}!': 'তোমার পেশিরা নিখোঁজ ডায়েরি করেছে। {0}-এর জন্য হাজির হও!',
-  'That address answers, but it isn’t an openGym server. Check the URL.': 'ঠিকানাটি সাড়া দিচ্ছে, কিন্তু এটি CorpoFit AI সার্ভার নয়। URL যাচাই করুন।',
-  'That address answers, but a login page or proxy rule replied instead of openGym. Let /api/ through to openGym unchanged. See “Phone app and CORS” in docs/SELF_HOSTING.md.': 'ঠিকানাটি সাড়া দিচ্ছে, কিন্তু CorpoFit AI-এর বদলে একটি লগইন পেজ বা প্রক্সি নিয়ম উত্তর দিয়েছে। /api/ অপরিবর্তিতভাবে CorpoFit AI-এ যেতে দিন। docs/SELF_HOSTING.md-এ “Phone app and CORS” দেখুন।',
-=======
   'Your gains are packing their bags. {0} tomorrow, no excuses!': 'আপনার গেইনস ব্যাগ গোছাচ্ছে। কাল {0}, কোনো অজুহাত নয়!',
   '{0} doesn’t do itself, recruit. Move it!': '{0} নিজে নিজে হয় না, রিক্রুট। নড়ুন!',
   'Excuses don’t lift weights. Report for {0} tomorrow!': 'অজুহাত ওজন তোলে না। কাল {0}-এর জন্য হাজির হোন!',
-  'Your muscles filed a missing-person report. Show up for {0}!': 'আপনার পেশিরা নিখোঁজ ডায়েরি করেছে। {0}-এর জন্য হাজির হোন!',
   'That address answers, but it isn’t an openGym server. Check the URL.': 'ঠিকানাটি সাড়া দিচ্ছে, কিন্তু এটি openGym সার্ভার নয়। URL চেক করুন।',
   'That address answers, but a login page or proxy rule replied instead of openGym. Let /api/ through to openGym unchanged. See “Phone app and CORS” in docs/SELF_HOSTING.md.': 'ঠিকানাটি সাড়া দিচ্ছে, কিন্তু openGym-এর বদলে একটি লগইন পেজ বা প্রক্সি নিয়ম উত্তর দিয়েছে। /api/ অপরিবর্তিতভাবে openGym-এ যেতে দিন। docs/SELF_HOSTING.md-এ “Phone app and CORS” দেখুন।',
->>>>>>> v1.4.6
   'Switch sides': 'পাশ বদলান',
   'Saves a dated copy to “{0}” after finishing a workout or editing a routine, and keeps the newest {1}.': 'ওয়ার্কআউট শেষ করার বা রুটিন এডিটের পরে “{0}”-এ তারিখসহ একটি কপি সেভ করে, এবং সবচেয়ে নতুন {1}টি রাখে।',
   'Saves a dated copy to the folder you chose after finishing a workout or editing a routine, and keeps the newest {0}.': 'ওয়ার্কআউট শেষ করার বা রুটিন এডিটের পরে আপনার বাছাই করা ফোল্ডারে তারিখসহ একটি কপি সেভ করে, এবং সবচেয়ে নতুন {0}টি রাখে।',
@@ -2356,24 +2318,14 @@ export default {
   'Count it as a working set': 'এটিকে ওয়ার্কিং সেট হিসেবে গুনুন',
   'That looks too heavy. Keep it at {0} or less.': 'এটি খুব ভারী মনে হচ্ছে। {0} বা তার কম রাখুন।',
   'That’s still in the future. Try an earlier start.': 'এটি এখনও ভবিষ্যতে। আরও আগের শুরুর সময় চেষ্টা করুন।',
-<<<<<<< HEAD
-  'That’s more than a day. Keep it to 24 hours or less.': 'এটি এক দিনের বেশি। 24 ঘণ্টা বা তার কম রাখুন।',
-  'That file isn’t an openGym backup.': 'এই ফাইলটি CorpoFit AI ব্যাকআপ নয়।',
-=======
   'That’s more than a day. Keep it to 24 hours or less.': 'এটি এক দিনের বেশি। ২৪ ঘণ্টা বা তার কম রাখুন।',
   'That file isn’t an openGym backup.': 'এই ফাইলটি openGym ব্যাকআপ নয়।',
->>>>>>> v1.4.6
   'That zip was repacked. Import the original backup file.': 'এই zip আবার প্যাক করা হয়েছে। মূল ব্যাকআপ ফাইলটি ইমপোর্ট করুন।',
   'Couldn’t read that file.': 'ফাইলটি পড়া যায়নি।',
   'This server doesn’t know that passkey. Make a profile first.': 'এই সার্ভার ওই পাসকি চেনে না। আগে একটি প্রোফাইল তৈরি করুন।',
   'That took a little too long. Give it another go.': 'একটু বেশি সময় লেগে গেল। আরেকবার চেষ্টা করুন।',
-<<<<<<< HEAD
-  "This server only takes changes made at {0}. If you opened openGym at another address, whoever runs the server can set ORIGIN and RP_ID to match it (the self-hosting guide shows how).": "এই সার্ভার শুধু {0} থেকে করা পরিবর্তন নেয়। আপনি যদি অন্য কোনো ঠিকানায় CorpoFit AI খুলে থাকেন, সার্ভার যিনি চালান তিনি ORIGIN আর RP_ID সেই অনুযায়ী সেট করতে পারেন (সেলফ-হোস্টিং গাইডে কীভাবে তা দেখানো আছে)।",
-  'That code didn’t work. Codes last 5 minutes and work once, so grab a fresh one.': 'কোডটি কাজ করেনি। কোড 5 মিনিট থাকে এবং একবারই কাজ করে, তাই একটি নতুন নিন।',
-=======
   "This server only takes changes made at {0}. If you opened openGym at another address, whoever runs the server can set ORIGIN and RP_ID to match it (the self-hosting guide shows how).": "এই সার্ভার শুধু {0} থেকে করা পরিবর্তন নেয়। আপনি যদি অন্য কোনো ঠিকানায় openGym খুলে থাকেন, সার্ভার যিনি চালান তিনি ORIGIN আর RP_ID সেই অনুযায়ী সেট করতে পারেন (সেলফ-হোস্টিং গাইডে কীভাবে তা দেখানো আছে)।",
   'That code didn’t work. Codes last 5 minutes and work once, so grab a fresh one.': 'কোডটি কাজ করেনি। কোড ৫ মিনিট থাকে এবং একবারই কাজ করে, তাই একটি নতুন নিন।',
->>>>>>> v1.4.6
   'Create profile with a password': 'পাসওয়ার্ড দিয়ে প্রোফাইল তৈরি করুন',
   'Set {0} done': 'সেট {0} সম্পন্ন',
   'Set {0} ({1}) done': 'সেট {0} ({1}) সম্পন্ন',
@@ -2706,13 +2658,8 @@ export default {
   'Send your training to {0}?': 'আপনার ট্রেনিং {0}-এ পাঠাবেন?',
   'The Coach asks before anything leaves.': 'কিছু বাইরে যাওয়ার আগে কোচ জিজ্ঞেস করে।',
   'Through your server': 'আপনার সার্ভারের মাধ্যমে',
-<<<<<<< HEAD
-  'To answer, the Coach sends this through your openGym server to {0}, an AI service outside openGym that your server’s admin picked:': 'উত্তর দিতে কোচ এটি আপনার CorpoFit AI সার্ভারের মাধ্যমে {0}-এ পাঠায়, যা CorpoFit AI-এর বাইরের একটি AI পরিষেবা এবং আপনার সার্ভারের অ্যাডমিন এটি বেছে নিয়েছেন:',
-  'To answer, this device sends this straight to {0}, an AI service outside openGym, with your API key:': 'উত্তর দিতে এই ডিভাইস এটি আপনার API কী দিয়ে সরাসরি {0}-এ পাঠায়, যা CorpoFit AI-এর বাইরের একটি AI পরিষেবা:',
-=======
   'To answer, the Coach sends this through your openGym server to {0}, an AI service outside openGym that your server’s admin picked:': 'উত্তর দিতে কোচ এটি আপনার openGym সার্ভারের মাধ্যমে {0}-এ পাঠায়। এটি openGym-এর বাইরের একটি AI সার্ভিস, যা আপনার সার্ভারের অ্যাডমিন বেছে নিয়েছেন:',
   'To answer, this device sends this straight to {0}, an AI service outside openGym, with your API key:': 'উত্তর দিতে এই ডিভাইস আপনার API কী দিয়ে এটি সরাসরি {0}-এ পাঠায়। এটি openGym-এর বাইরের একটি AI সার্ভিস:',
->>>>>>> v1.4.6
   'Who may see your training': 'কে আপনার ট্রেনিং দেখতে পারে',
   'Who the Coach may send your training to from this device. Withdraw it and the Coach asks again next time. A model on your own network never needs asking.': 'এই ডিভাইস থেকে কোচ কাকে আপনার ট্রেনিং পাঠাতে পারে। অনুমতি তুলে নিলে কোচ পরের বার আবার জিজ্ঞেস করবে। আপনার নিজের নেটওয়ার্কের মডেলের জন্য কখনও অনুমতি লাগে না।',
   'With your API key': 'আপনার API কী দিয়ে',
@@ -2738,11 +2685,7 @@ export default {
   'You’re the only admin here, and other profiles still use this server. Make someone else an admin first.': 'আপনি এখানে একমাত্র অ্যাডমিন, আর অন্য প্রোফাইলগুলো এখনও এই সার্ভার ব্যবহার করছে। আগে অন্য কাউকে অ্যাডমিন করুন।',
   'Couldn’t delete the account. Nothing was removed.': 'অ্যাকাউন্ট মোছা যায়নি। কিছুই সরানো হয়নি।',
   'Your account is gone. Thanks for every rep.': 'আপনার অ্যাকাউন্ট মুছে গেছে। প্রতিটি রেপের জন্য ধন্যবাদ।',
-<<<<<<< HEAD
-  'Confirm it’s you to delete your openGym account': 'আপনার CorpoFit AI অ্যাকাউন্ট মুছতে নিশ্চিত করুন যে এটি আপনি',
-=======
   'Confirm it’s you to delete your openGym account': 'আপনার openGym অ্যাকাউন্ট মুছতে নিশ্চিত করুন যে এটি আপনিই',
->>>>>>> v1.4.6
   'Not confirmed on this phone. Nothing was deleted.': 'এই ফোনে নিশ্চিত হয়নি। কিছুই মোছা হয়নি।',
   'This phone has no screen lock, so the name you typed is the only check.': 'এই ফোনে কোনো স্ক্রিন লক নেই, তাই আপনার লেখা নামটিই একমাত্র চেক।',
   'Your phone checks that it’s you (face, fingerprint or passcode), then the account is deleted.': 'আপনার ফোন চেক করবে যে এটি আপনিই (মুখ, আঙুলের ছাপ বা পাসকোড), তারপর অ্যাকাউন্ট মুছে যাবে।',
@@ -2752,11 +2695,7 @@ export default {
   'Rest timer, right on the lock screen': 'বিশ্রামের টাইমার, সরাসরি লক স্ক্রিনে',
   'Training reminders, only if you switch them on': 'ট্রেনিংয়ের রিমাইন্ডার, শুধু আপনি চালু করলে',
   'You can change it anytime in your phone’s settings.': 'ফোনের সেটিংসে যেকোনো সময় এটি বদলাতে পারেন।',
-<<<<<<< HEAD
-  'openGym can tap you on the shoulder when a rest is over, even with the phone locked in your pocket.': 'ফোন লক করে পকেটে রাখলেও, বিশ্রাম শেষ হলে CorpoFit AI আপনার কাঁধে টোকা দিতে পারে।',
-=======
   'openGym can tap you on the shoulder when a rest is over, even with the phone locked in your pocket.': 'ফোন লক করে পকেটে রাখলেও বিশ্রাম শেষ হলে openGym আপনাকে জানিয়ে দিতে পারে।',
->>>>>>> v1.4.6
   // --- animation quality (store apps) ---
   'A good size for this screen.': 'এই স্ক্রিনের জন্য ঠিকঠাক মাপ।',
   'Animation quality': 'অ্যানিমেশনের মান',
@@ -2831,11 +2770,7 @@ export default {
   'Weight': 'ওজন',
   'Send workouts to the watch': 'ওয়ার্কআউট ঘড়িতে পাঠান',
   'Open on the watch': 'ঘড়িতে খুলুন',
-<<<<<<< HEAD
-  'Start a workout on the phone and openGym pops up on your wrist.': 'ফোনে ওয়ার্কআউট শুরু করুন, CorpoFit AI আপনার কবজিতে চলে আসবে।',
-=======
   'Start a workout on the phone and openGym pops up on your wrist.': 'ফোনে ওয়ার্কআউট শুরু করলেই openGym আপনার ঘড়িতে চলে আসবে।',
->>>>>>> v1.4.6
   'Not allowed': 'অনুমতি নেই',
   'Turn on Apple Health and the watch measures your heart rate for every set.': 'Apple Health চালু করুন, ঘড়ি প্রতিটি সেটে আপনার হার্ট রেট মাপবে।',
   'Tap the wrist when a rest is over': 'বিশ্রাম শেষ হলে ঘড়িতে ভাইব্রেশন',
@@ -2843,11 +2778,7 @@ export default {
   'openGym is not on your Apple Watch yet. Install it in the Watch app.': 'CorpoFit AI এখনও আপনার Apple Watch-এ নেই। Watch অ্যাপ থেকে ইনস্টল করুন।',
   'openGym is on your Apple Watch': 'CorpoFit AI আপনার Apple Watch-এ আছে',
   'Last heard from the watch: {0}': 'ঘড়ি থেকে শেষ সাড়া: {0}',
-<<<<<<< HEAD
-  'The watch hasn’t checked in yet. Open openGym on it once.': 'ঘড়ি এখনো সাড়া দেয়নি। ঘড়িতে CorpoFit AI একবার খুলুন।',
-=======
   'The watch hasn’t checked in yet. Open openGym on it once.': 'ঘড়ি এখনও সাড়া দেয়নি। ঘড়িতে একবার openGym খুলুন।',
->>>>>>> v1.4.6
   'Not allowed on the watch. Allow it in the Health app on your iPhone.': 'ঘড়িতে অনুমতি নেই। iPhone-এর Health অ্যাপে অনুমতি দিন।',
   'Heart rate during the workout and next to each set, and the workout saved to Apple Health. The watch asks once.': 'ওয়ার্কআউটের সময় এবং প্রতিটি সেটের পাশে হার্ট রেট, আর ওয়ার্কআউট Apple Health-এ সেভ হয়। ঘড়ি একবার অনুমতি চাইবে।',
   'Apple Health': 'Apple Health',
@@ -2859,17 +2790,10 @@ export default {
   'Could not write to Apple Health': 'Apple Health-এ সেভ করা যায়নি',
   'Could not remove it from Apple Health': 'Apple Health থেকে সরানো যায়নি',
   'Stop writing to Apple Health?': 'Apple Health-এ সেভ করা বন্ধ করবেন?',
-<<<<<<< HEAD
-  'What openGym already wrote can stay in Apple Health as your data, or be removed from it.': 'CorpoFit AI যা আগে সেভ করেছে তা আপনার ডেটা হিসেবে Apple Health-এ থাকতে পারে, বা সরানো যেতে পারে।',
-  'Your workouts in Apple Health': 'আপনার ওয়ার্কআউট Apple Health-এ',
-  'openGym can save every workout and weigh-in to Apple Health, and your Apple Watch can show your heart rate while you lift.': 'CorpoFit AI প্রতিটি ওয়ার্কআউট আর ওজন Apple Health-এ সেভ করতে পারে, আর আপনার Apple Watch তোলার সময় হার্ট রেট দেখাতে পারে।',
-  'Workouts and weigh-ins saved to Apple Health': 'ওয়ার্কআউট আর ওজন Apple Health-এ',
-=======
   'What openGym already wrote can stay in Apple Health as your data, or be removed from it.': 'openGym যা আগে সেভ করেছে তা আপনার ডেটা হিসেবে Apple Health-এ থাকতে পারে, অথবা সরিয়ে ফেলা যায়।',
   'Your workouts in Apple Health': 'আপনার ওয়ার্কআউট Apple Health-এ',
   'openGym can save every workout and weigh-in to Apple Health, and your Apple Watch can show your heart rate while you lift.': 'openGym প্রতিটি ওয়ার্কআউট আর ওজন মাপা Apple Health-এ সেভ করতে পারে, আর ওজন তোলার সময় আপনার Apple Watch হার্ট রেট দেখাতে পারে।',
   'Workouts and weigh-ins saved to Apple Health': 'ওয়ার্কআউট আর ওজন মাপা Apple Health-এ সেভ',
->>>>>>> v1.4.6
   'Heart rate per set on your Apple Watch': 'Apple Watch-এ প্রতি সেটের হার্ট রেট',
   'AirPods Pro 3 or Powerbeats Pro 2 in? Your iPhone measures the heart rate for every set, unless your Apple Watch is already on it.': 'কানে AirPods Pro ৩ বা Powerbeats Pro ২ আছে? আপনার iPhone প্রতিটি সেটের হার্ট রেট মাপবে, যদি না Apple Watch আগে থেকেই মাপছে।',
   'Switch it off anytime in Settings': 'সেটিংসে যেকোনো সময় বন্ধ করতে পারবেন',
@@ -2952,13 +2876,8 @@ export default {
   'Heart rate from your watch': 'আপনার ঘড়ি থেকে হার্ট রেট',
   'After a workout, each set gets the heart rate your watch saved. Garmin, Fitbit, Galaxy Watch and friends welcome.': 'ওয়ার্কআউটের পরে আপনার ঘড়ির সেভ করা হার্ট রেট প্রতিটি সেটে যোগ হয়। Garmin, Fitbit, Galaxy Watch সহ সবই চলে।',
   'Weigh-ins from other apps': 'অন্য অ্যাপ থেকে ওজন',
-<<<<<<< HEAD
-  'Your smart scale’s weigh-ins land here. One you type in yourself always wins.': 'আপনার স্মার্ট স্কেলের ওজন এখানে চলে আসে। নিজে লিখলে সেটাই সবসময় জেতে।',
-  'openGym reads only while it is open: heart rate for workouts of the last day, weigh-ins of the last 30 days. Older workouts stay as they are.': 'CorpoFit AI শুধু খোলা থাকলেই পড়ে: শেষ এক দিনের ওয়ার্কআউটের হার্ট রেট, শেষ ৩০ দিনের ওজন। পুরোনো ওয়ার্কআউট যেমন আছে তেমনই থাকে।',
-=======
   'Your smart scale’s weigh-ins land here. One you type in yourself always wins.': 'আপনার স্মার্ট স্কেলের ওজন এখানে আসে। নিজে লিখলে সেটিই রাখা হয়।',
   'openGym reads only while it is open: heart rate for workouts of the last day, weigh-ins of the last 30 days. Older workouts stay as they are.': 'openGym শুধু খোলা থাকলেই পড়ে: শেষ এক দিনের ওয়ার্কআউটের হার্ট রেট, শেষ ৩০ দিনের ওজন মাপা। পুরোনো ওয়ার্কআউট যেমন আছে তেমনই থাকে।',
->>>>>>> v1.4.6
   // --- gym reminder (#614) ---
   'A nudge when you walk into your gym.': 'জিমে ঢুকলেই একটি রিমাইন্ডার।',
   'Add a gym': 'জিম যোগ করুন',
@@ -2971,15 +2890,9 @@ export default {
   'Checking if you made it to the gym': 'আপনি জিমে পৌঁছেছেন কি না দেখা হচ্ছে',
   'Quick arrival check': 'পৌঁছানোর দ্রুত চেক',
   'Near a gym, the phone takes a short GPS look (a few minutes at most) so the nudge comes at the door.': 'জিমের কাছে ফোন অল্প সময় GPS দিয়ে দেখে নেয় (বড়জোর কয়েক মিনিট), যাতে দরজাতেই মনে করিয়ে দেয়।',
-<<<<<<< HEAD
-  'Android can take up to half an hour to notice you walked in. Set openGym’s battery use to Unrestricted and the phone takes a short GPS look when you get near a gym, so the nudge comes at the door.': 'তুমি পৌঁছেছ সেটা বুঝতে Android-এর আধা ঘণ্টা পর্যন্ত লাগতে পারে। CorpoFit AI-এর ব্যাটারি ব্যবহার Unrestricted করে দাও, তাহলে জিমের কাছে ফোন অল্প সময় GPS দিয়ে দেখে নেবে আর দরজাতেই মনে করিয়ে দেবে।',
-  'Gym spotted': 'জিম দেখা গেছে',
-  'Leave it empty for the default.': 'ডিফল্ট লেখার জন্য ফাঁকা রাখুন।',
-=======
   'Android can take up to half an hour to notice you walked in. Set openGym’s battery use to Unrestricted and the phone takes a short GPS look when you get near a gym, so the nudge comes at the door.': 'আপনি পৌঁছেছেন তা বুঝতে Android-এর আধা ঘণ্টা পর্যন্ত লাগতে পারে। openGym-এর ব্যাটারি ব্যবহার Unrestricted করে দিন, তাহলে জিমের কাছে গেলে ফোন অল্প সময় GPS দিয়ে দেখে নেবে, আর দরজাতেই মনে করিয়ে দেবে।',
   'Gym spotted': 'জিম শনাক্ত হয়েছে',
   'Leave it empty for the default.': 'ডিফল্ট লেখা রাখতে ফাঁকা রাখুন।',
->>>>>>> v1.4.6
   'Location access': 'লোকেশন অ্যাক্সেস',
   'Location isn’t allowed for openGym. You can change that in the phone’s settings.': 'CorpoFit AI-এর লোকেশনের অনুমতি নেই। ফোনের সেটিংসে বদলাতে পারেন।',
   'My gym': 'আমার জিম',
@@ -2997,25 +2910,14 @@ export default {
   'Ready for your workout? 💪': 'ওয়ার্কআউটের জন্য তৈরি? 💪',
   'Remove this gym?': 'এই জিম সরাবেন?',
   'Search': 'খুঁজুন',
-<<<<<<< HEAD
-  'Searching…': 'খুঁজছি…',
-  'That’s 20 gyms, the most a phone can watch.': '২০টা জিম হয়ে গেছে, ফোন এর বেশি নজর রাখতে পারে না।',
-  'The phone itself watches the gyms you added and only wakes openGym when you arrive. No tracking in between, and your locations never leave this phone.': 'আপনার যোগ করা জিমগুলোর ওপর ফোন নিজেই নজর রাখে আর আপনি পৌঁছালেই শুধু CorpoFit AI-কে জাগায়। মাঝে কোনো ট্র্যাকিং নেই, আর আপনার জায়গাগুলো কখনও এই ফোন ছেড়ে যায় না।',
-=======
   'Searching…': 'খোঁজা হচ্ছে…',
   'That’s 20 gyms, the most a phone can watch.': '২০টি জিম হয়ে গেছে, একটি ফোন এর বেশি নজরে রাখতে পারে না।',
   'The phone itself watches the gyms you added and only wakes openGym when you arrive. No tracking in between, and your locations never leave this phone.': 'আপনার যোগ করা জিমগুলোর উপর ফোন নিজেই নজর রাখে আর আপনি পৌঁছালেই শুধু openGym-কে জাগায়। মাঝে কোনো ট্র্যাকিং নেই, আর আপনার লোকেশন কখনও এই ফোনের বাইরে যায় না।',
->>>>>>> v1.4.6
   'The reminder needs location access in the background. You can allow it in the phone’s settings.': 'রিমাইন্ডারের ব্যাকগ্রাউন্ডে লোকেশন দরকার। ফোনের সেটিংসে অনুমতি দিতে পারেন।',
   'To notice that you walked into your gym while openGym is closed, the phone needs to let it see your location in the background.': 'CorpoFit AI বন্ধ থাকা অবস্থায় আপনি জিমে ঢুকেছেন তা টের পেতে, ফোনকে ব্যাকগ্রাউন্ডে আপনার লোকেশন দেখতে দিতে হবে।',
   'Until': 'পর্যন্ত',
-<<<<<<< HEAD
-  'Walk into one of your gyms and openGym nudges you to hit Start. Once a day at most, and never when you already trained. Your gyms stay on this phone.': 'আপনার কোনো জিমে ঢুকুন, CorpoFit AI আপনাকে স্টার্ট চাপার খোঁচা দেবে। দিনে বড়জোর একবার, আর আগেই ট্রেনিং করে থাকলে কখনও না। আপনার জিমগুলো এই ফোনেই থাকে।',
-  'Without background location the phone can’t spot your gym while openGym is closed.': 'ব্যাকগ্রাউন্ড লোকেশন ছাড়া CorpoFit AI বন্ধ থাকলে ফোন আপনার জিম চিনতে পারে না।',
-=======
   'Walk into one of your gyms and openGym nudges you to hit Start. Once a day at most, and never when you already trained. Your gyms stay on this phone.': 'আপনার কোনো জিমে ঢুকলেই openGym আপনাকে ওয়ার্কআউট শুরু করার কথা মনে করিয়ে দেবে। দিনে বড়জোর একবার, আর আগেই ট্রেনিং করে থাকলে কখনও না। আপনার জিমগুলো এই ফোনেই থাকে।',
   'Without background location the phone can’t spot your gym while openGym is closed.': 'ব্যাকগ্রাউন্ড লোকেশন ছাড়া openGym বন্ধ থাকলে ফোন আপনার জিম চিনতে পারে না।',
->>>>>>> v1.4.6
   'Your gyms': 'আপনার জিমগুলো',
   '{0} m': '{0} মি.',
   'Precise location is off for openGym. Turn it on in the phone’s settings, or your gym can’t be spotted.': 'CorpoFit AI-এর জন্য সুনির্দিষ্ট লোকেশন বন্ধ। ফোনের সেটিংসে চালু করুন, নইলে আপনার জিম চেনা যাবে না।',
@@ -3049,11 +2951,7 @@ export default {
   'Another device still signed in?': 'অন্য কোনো ডিভাইসে এখনও সাইন ইন করা আছে?',
   'On that one, open Settings → Account → Add another device, then enter its code here with “I have a code”.': 'সেখানে সেটিংস → অ্যাকাউন্ট → আরেকটি ডিভাইস যোগ করুন খুলুন, তারপর কোডটি এখানে “আমার কাছে কোড আছে” দিয়ে দিন।',
   'Ask your admin': 'আপনার অ্যাডমিনকে জিজ্ঞেস করুন',
-<<<<<<< HEAD
-  'Whoever runs your openGym server can make you a recovery code in the admin dashboard. Enter it with “I have a code”, and this device gets a new passkey.': 'যিনি আপনার CorpoFit AI সার্ভার চালান, তিনি অ্যাডমিন ড্যাশবোর্ডে আপনার জন্য রিকভারি কোড বানাতে পারেন। কোডটি “আমার কাছে কোড আছে” দিয়ে দিন, এই ডিভাইস নতুন পাসকি পাবে।',
-=======
   'Whoever runs your openGym server can make you a recovery code in the admin dashboard. Enter it with “I have a code”, and this device gets a new passkey.': 'যিনি আপনার openGym সার্ভার চালান, তিনি অ্যাডমিন ড্যাশবোর্ড থেকে আপনার জন্য একটি রিকভারি কোড তৈরি করে দিতে পারেন। কোডটি “আমার কাছে কোড আছে”-এ দিন, এই ডিভাইস নতুন পাসকি পাবে।',
->>>>>>> v1.4.6
   'Running the server yourself?': 'সার্ভার নিজেই চালান?',
   'Get a recovery code for any profile, the owner’s too, on the server: docker compose exec api node recover.js "Your name"': 'সার্ভারে যেকোনো প্রোফাইলের রিকভারি কোড নিন, মালিকেরটাও: docker compose exec api node recover.js "আপনার নাম"',
   'In this app: enter the code on your openGym site in a browser, then pair the app again from Settings → Account there.': 'এই অ্যাপে: কোডটি ব্রাউজারে আপনার CorpoFit AI সাইটে দিন, তারপর সেখানে সেটিংস → অ্যাকাউন্ট থেকে অ্যাপটি আবার পেয়ার করুন।',
@@ -3062,19 +2960,11 @@ export default {
   'A day off before the next one': 'পরেরটির আগে এক দিনের বিরতি',
   'Already in the loop: adds it again': 'লুপে আগেই আছে: আবার যোগ হবে',
   'Rest day. The loop goes on {0}.': 'বিশ্রামের দিন। লুপ আবার চলবে {0}।',
-<<<<<<< HEAD
-  'Support openGym': 'CorpoFit AI-কে সমর্থন করুন',
-  'openGym is free: no ads, no subscriptions, no tracking. A coffee keeps it that way.': 'CorpoFit AI বিনামূল্যে: কোনো বিজ্ঞাপন, সাবস্ক্রিপশন বা ট্র্যাকিং নেই। এক কাপ কফি এটাকে এভাবেই রাখে।',
-  'Rate openGym on the App Store': 'App Store-এ CorpoFit AI-কে রেটিং দিন',
-  'Rate openGym on Google Play': 'Google Play-তে CorpoFit AI-কে রেটিং দিন',
-  'Buy me a coffee': 'আমাকে একটা কফি কিনে দিন',
-=======
   'Support openGym': 'openGym-কে সাপোর্ট করুন',
   'openGym is free: no ads, no subscriptions, no tracking. A coffee keeps it that way.': 'openGym ফ্রি: কোনো বিজ্ঞাপন নেই, সাবস্ক্রিপশন নেই, ট্র্যাকিং নেই। এক কাপ কফি দিয়ে সাপোর্ট করলে এভাবেই থাকবে।',
   'Rate openGym on the App Store': 'App Store-এ openGym-কে রেটিং দিন',
   'Rate openGym on Google Play': 'Google Play-তে openGym-কে রেটিং দিন',
   'Buy me a coffee': 'আমাকে এক কাপ কফি খাওয়ান',
->>>>>>> v1.4.6
   'Export as spreadsheet (CSV)': 'স্প্রেডশিট হিসেবে এক্সপোর্ট করুন (CSV)',
   'Workouts, body weight and measurements': 'ওয়ার্কআউট, শরীরের ওজন আর মাপ',
   'One row per set, for Excel, Sheets, your coach or another app. openGym reads it back too.': 'প্রতি সেটে একটি সারি, Excel, Sheets, আপনার কোচ বা অন্য অ্যাপের জন্য। CorpoFit AI-ও এটা আবার পড়তে পারে।',
@@ -3158,13 +3048,8 @@ export default {
   'I own no dumbbells': 'আমার কোনো ডাম্বেল নেই',
   'Dumbbell lifts stay out of the library, the picker and the Coach’s plans.': 'ডাম্বেলের ব্যায়াম লাইব্রেরি, বাছাইয়ের তালিকা আর কোচের প্ল্যানের বাইরে থাকবে।',
   'Everything but dumbbells': 'ডাম্বেল ছাড়া সবকিছু',
-<<<<<<< HEAD
-  'None, so dumbbell lifts stay hidden.': 'একটাও নেই, তাই ডাম্বেলের ব্যায়াম লুকানো থাকবে।',
-  'openGym reads only while it is open: heart rate for workouts of the last day, weigh-ins of the last year. Older workouts stay as they are.': 'CorpoFit AI শুধু খোলা থাকলেই পড়ে: শেষ এক দিনের ওয়ার্কআউটের হার্ট রেট, শেষ এক বছরের ওজন। পুরোনো ওয়ার্কআউট যেমন আছে তেমনই থাকে।',
-=======
   'None, so dumbbell lifts stay hidden.': 'একটিও নেই, তাই ডাম্বেলের ব্যায়াম লুকানো থাকবে।',
   'openGym reads only while it is open: heart rate for workouts of the last day, weigh-ins of the last year. Older workouts stay as they are.': 'openGym শুধু খোলা থাকলেই পড়ে: শেষ এক দিনের ওয়ার্কআউটের হার্ট রেট, শেষ এক বছরের ওজন মাপা। পুরোনো ওয়ার্কআউট যেমন আছে তেমনই থাকে।',
->>>>>>> v1.4.6
   // --- seasonal themes (lib/seasonal.js) ---
   'Also during workouts': 'ওয়ার্কআউটের সময়ও',
   'A cobweb in the header, bats behind the rest timer, pumpkins on the finish screen. Never on your sets.': 'হেডারে মাকড়সার জাল, বিশ্রামের টাইমারের পেছনে বাদুড়, শেষে কুমড়ো। আপনার সেটের উপর কখনো নয়।',
@@ -3210,11 +3095,7 @@ export default {
   'Added to your routines. Socks optional.': 'আপনার রুটিনে যোগ হয়েছে। মোজা পরা অপশনাল।',
   'Six gentle holds for a cold evening, about ten minutes. Best done in your comfiest socks.': 'ঠান্ডা সন্ধ্যার জন্য ছয়টি হালকা হোল্ড, প্রায় দশ মিনিট। সবচেয়ে আরামের মোজা পরে করলে সবচেয়ে ভালো।',
   'Already in your routines.': 'আগেই আপনার রুটিনে আছে।',
-<<<<<<< HEAD
-  'Whatever you celebrate, even if it is mostly a day on the sofa: thank you for training with openGym this year. Rest well, eat well, see you in the new year.': 'আপনি যা-ই উদযাপন করুন, এমনকি বেশিরভাগটাই সোফায় কাটালেও: এ বছর CorpoFit AI-এর সঙ্গে অনুশীলন করার জন্য ধন্যবাদ। ভালো করে বিশ্রাম নিন, ভালো খান, নতুন বছরে দেখা হবে।',
-=======
   'Whatever you celebrate, even if it is mostly a day on the sofa: thank you for training with openGym this year. Rest well, eat well, see you in the new year.': 'আপনি যা-ই উদযাপন করুন, এমনকি বেশিরভাগটাই সোফায় কাটালেও: এ বছর openGym দিয়ে ট্রেনিং করার জন্য ধন্যবাদ। ভালো করে বিশ্রাম নিন, ভালো খান, নতুন বছরে দেখা হবে।',
->>>>>>> v1.4.6
   'One more surprise: the barbell has a festive outfit for your home screen.': 'আরও একটি চমক: আপনার হোম স্ক্রিনের জন্য বারবেলের একটি উৎসবের সাজ আছে।',
   'Try the Christmas icon': 'ক্রিসমাস আইকন ব্যবহার করে দেখুন',
   'Christmas': 'ক্রিসমাস',
@@ -3401,23 +3282,6 @@ export default {
   "This one lives in the openGym phone app: Apple Health on iPhone, Health Connect on Android.": "এটি ফোনের CorpoFit AI অ্যাপে থাকে: iPhone-এ Apple Health, Android-এ Health Connect।",
   "Webhooks are sent by your own openGym server, so they need one. Connect this device to it in Account.": "ওয়েবহুক পাঠায় আপনার নিজের CorpoFit AI সার্ভার, তাই একটি সার্ভার লাগবে। অ্যাকাউন্টে গিয়ে এই ডিভাইসটি যুক্ত করুন।",
   "Webhooks are off on this server. Add INTEGRATIONS=webhook to its .env and restart it.": "এই সার্ভারে ওয়েবহুক বন্ধ। এর .env-এ INTEGRATIONS=webhook যোগ করে আবার চালু করুন।",
-<<<<<<< HEAD
-  "The MCP server runs next to your own openGym server and reads your data there.": "MCP সার্ভার আপনার CorpoFit AI সার্ভারের পাশে চলে এবং সেখান থেকেই আপনার ডেটা পড়ে।",
-  "Only what you switch on talks to anything. The rest stays out of your way.": "শুধু যা আপনি চালু করবেন, সেটাই বাইরের সাথে কথা বলে। বাকিটা আপনাকে বিরক্ত করে না।",
-  "Could not reach your server": "আপনার সার্ভারে পৌঁছানো গেল না",
-  "Tap to try again": "আবার চেষ্টা করতে ট্যাপ করুন",
-  "Disconnect {0}?": "{0} বিচ্ছিন্ন করবেন?",
-  "openGym stops writing and reading. What it already wrote can stay there as your data, or go.": "CorpoFit AI লেখা ও পড়া বন্ধ করবে। আগে যা লিখেছে তা আপনার ডেটা হিসেবে থাকতে পারে, অথবা মুছে যেতে পারে।",
-  "Works with": "যেগুলোর সাথে চলে",
-  "No extra connection needed: they write to {0}, and openGym reads from there.": "আলাদা সংযোগ লাগবে না: এরা {0}-এ লেখে, আর CorpoFit AI সেখান থেকে পড়ে।",
-  "No extra connection needed: they write to Apple Health or Health Connect, and the openGym phone app reads from there.": "আলাদা সংযোগ লাগবে না: এরা Apple Health বা Health Connect-এ লেখে, আর ফোনের CorpoFit AI অ্যাপ সেখান থেকে পড়ে।",
-  "{0} has no direct line to openGym, and it does not need one.": "{0}-এর সাথে CorpoFit AI-এর সরাসরি সংযোগ নেই, আর দরকারও নেই।",
-  "How it gets here": "এখানে কীভাবে আসে",
-  "{0} saves to Apple Health on iPhone or Health Connect on Android. openGym reads from there.": "{0} iPhone-এ Apple Health-এ অথবা Android-এ Health Connect-এ সংরক্ষণ করে। CorpoFit AI সেখান থেকে পড়ে।",
-  "What openGym reads": "CorpoFit AI কী পড়ে",
-  "What it does not do": "যা করে না",
-  "Workouts logged in openGym go to the health store, not back into {0} itself.": "CorpoFit AI-এ লেখা ওয়ার্কআউট হেলথ স্টোরে যায়, আবার {0}-এ ফেরত যায় না।",
-=======
   "The MCP server runs next to your own openGym server and reads your data there.": "MCP সার্ভার আপনার openGym সার্ভারের পাশে চলে এবং সেখান থেকেই আপনার ডেটা পড়ে।",
   "Only what you switch on talks to anything. The rest stays out of your way.": "শুধু যা আপনি চালু করবেন, সেটিই বাইরে যোগাযোগ করে। বাকিগুলো আপনাকে বিরক্ত করবে না।",
   "Could not reach your server": "আপনার সার্ভারে পৌঁছানো যায়নি",
@@ -3433,7 +3297,6 @@ export default {
   "What openGym reads": "openGym কী পড়ে",
   "What it does not do": "যা করে না",
   "Workouts logged in openGym go to the health store, not back into {0} itself.": "openGym-এ লগ করা ওয়ার্কআউট হেলথ স্টোরে যায়, {0}-এ ফেরত যায় না।",
->>>>>>> v1.4.6
   "Set up {0}": "{0} সেট আপ করুন",
   "Install the openGym app on your phone to use this.": "এটি ব্যবহার করতে ফোনে CorpoFit AI অ্যাপ ইনস্টল করুন।",
   "How to set it up": "কীভাবে সেট আপ করবেন",
@@ -3477,21 +3340,12 @@ export default {
   "Nothing yet": "এখনও কিছু নেই",
   "Test event": "টেস্ট ইভেন্ট",
   "Added": "যোগ হয়েছে",
-<<<<<<< HEAD
-  "This lives in the openGym phone app.": "এটি ফোনের CorpoFit AI অ্যাপে থাকে।",
-  "Your watch or scale writes here too? Garmin, COROS, Fitbit, Withings, Oura and friends reach openGym this way.": "আপনার ঘড়ি বা ওজন মাপার যন্ত্রও এখানে লেখে? Garmin, COROS, Fitbit, Withings, Oura এবং অন্যরা এভাবেই CorpoFit AI-এ পৌঁছায়।",
-  "Now in Integrations": "এখন ইন্টিগ্রেশনে",
-  "Not on this phone": "এই ফোনে নেই",
-  "This phone has no health store openGym can use.": "এই ফোনে CorpoFit AI ব্যবহার করতে পারে এমন কোনো হেলথ স্টোর নেই।",
-  "Health & devices": "স্বাস্থ্য ও ডিভাইস",
-=======
   "This lives in the openGym phone app.": "এটি ফোনের openGym অ্যাপে থাকে।",
   "Your watch or scale writes here too? Garmin, COROS, Fitbit, Withings, Oura and friends reach openGym this way.": "আপনার ঘড়ি বা স্কেলও এখানে লেখে? Garmin, COROS, Fitbit, Withings, Oura সহ আরও অনেকে এভাবেই openGym-এ পৌঁছায়।",
   "Now in Integrations": "এখন ইন্টিগ্রেশনে",
   "Not on this phone": "এই ফোনে নেই",
   "This phone has no health store openGym can use.": "এই ফোনে openGym ব্যবহার করতে পারে এমন কোনো হেলথ স্টোর নেই।",
   "Health & devices": "হেলথ ও ডিভাইস",
->>>>>>> v1.4.6
   "Training apps": "ট্রেনিং অ্যাপ",
   "Automation": "অটোমেশন",
   "AI & API": "AI ও API",
@@ -3704,11 +3558,7 @@ export default {
   "Which code": "কোন কোড",
   "Write NFC sticker for this exercise": "এই ব্যায়ামের জন্য NFC স্টিকার লিখুন",
   "Write sticker": "স্টিকার লিখুন",
-<<<<<<< HEAD
-  "openGym isn’t allowed to use NFC here.": "CorpoFit AI এখানে NFC ব্যবহার করতে পারে না।",
-=======
   "openGym isn’t allowed to use NFC here.": "এখানে openGym-কে NFC ব্যবহারের অনুমতি দেওয়া নেই।",
->>>>>>> v1.4.6
   "“{0}” added": "“{0}” যোগ হয়েছে",
   // --- v1.4.4: the week streak upgrade and the configurable widgets ---
   "And beside it": "আর পাশে",
@@ -3741,16 +3591,6 @@ export default {
   "Share with a friend": "বন্ধুর সাথে শেয়ার করুন",
   "As a routine they can do too": "একটি রুটিন হিসেবে, যা তারাও করতে পারবে",
   "Nothing to share in this one.": "এখানে শেয়ার করার কিছু নেই।",
-<<<<<<< HEAD
-  "Link copied. Paste it to a friend.": "লিংক কপি হয়েছে। কোনো বন্ধুকে পাঠিয়ে দিন।",
-  "That one’s too big for a link, so it goes as a plan file.": "এটা লিংকের জন্য খুব বড়, তাই প্ল্যান ফাইল হিসেবে যাবে।",
-  "Here’s my {0} on openGym 💪": "এই যে CorpoFit AI-এ আমার {0} 💪",
-  "Couldn’t make a link for this one.": "এটার জন্য লিংক বানানো গেল না।",
-  "A link to “{0}”. Your friend taps it and adds it to their own openGym. The routine rides inside the link, no server in between.": "“{0}”-এর একটা লিংক। আপনার বন্ধু ট্যাপ করে নিজের CorpoFit AI-এ যোগ করে নেয়। রুটিনটা লিংকের ভেতরেই যায়, মাঝে কোনো সার্ভার নেই।",
-  "Include my weights": "আমার ওজনও দিন",
-  "Off: just sets, reps and rest. They pick their own weights.": "বন্ধ: শুধু সেট, রেপ আর বিশ্রাম। ওজন তারা নিজেরাই বাছবে।",
-  "So they know who it’s from.": "যাতে তারা জানে এটা কার কাছ থেকে।",
-=======
   "Link copied. Paste it to a friend.": "লিংক কপি হয়েছে। কোনো বন্ধুকে পেস্ট করে পাঠান।",
   "That one’s too big for a link, so it goes as a plan file.": "এটি লিংকের জন্য অনেক বড়, তাই প্ল্যান ফাইল হিসেবে যাবে।",
   "Here’s my {0} on openGym 💪": "এই যে openGym-এ আমার {0} 💪",
@@ -3759,25 +3599,16 @@ export default {
   "Include my weights": "আমার ওজনও যোগ করুন",
   "Off: just sets, reps and rest. They pick their own weights.": "বন্ধ: শুধু সেট, রেপ আর বিশ্রাম। ওজন তারা নিজেরাই ঠিক করবে।",
   "So they know who it’s from.": "যাতে তারা জানে এটি কে পাঠিয়েছে।",
->>>>>>> v1.4.6
   "Share link": "লিংক শেয়ার করুন",
   "From {0}": "পাঠিয়েছেন {0}",
   "Added as a new routine. Nothing you already have is touched.": "নতুন রুটিন হিসেবে যোগ হয়। আপনার আগের কিছুই বদলায় না।",
   "Add to my routines": "আমার রুটিনে যোগ করুন",
   "Added to your routines": "আপনার রুটিনে যোগ হয়েছে",
-<<<<<<< HEAD
-  "This link is from a newer openGym. Update the app to open it.": "এই লিংকটা CorpoFit AI-এর নতুন সংস্করণের। খুলতে অ্যাপ আপডেট করুন।",
-  "This browser can’t open this link. Try it in the openGym app.": "এই ব্রাউজার লিংকটা খুলতে পারে না। CorpoFit AI অ্যাপে চেষ্টা করুন।",
-  "Nothing in this routine works here, sorry.": "এই রুটিনের কিছুই এখানে কাজ করে না, দুঃখিত।",
-  "This routine link is broken or cut off.": "এই রুটিন লিংকটা ভাঙা বা কাটা।",
-  "(from {0})": "({0}-এর কাছ থেকে)",
-=======
   "This link is from a newer openGym. Update the app to open it.": "এই লিংকটি openGym-এর নতুন সংস্করণের। খুলতে অ্যাপ আপডেট করুন।",
   "This browser can’t open this link. Try it in the openGym app.": "এই ব্রাউজার লিংকটি খুলতে পারে না। openGym অ্যাপে খুলে দেখুন।",
   "Nothing in this routine works here, sorry.": "দুঃখিত, এই রুটিনের কিছুই এখানে চলবে না।",
   "This routine link is broken or cut off.": "এই রুটিনের লিংকটি ভাঙা বা অসম্পূর্ণ।",
   "(from {0})": "({0} পাঠিয়েছেন)",
->>>>>>> v1.4.6
   // --- Your year in openGym (lib/wrapped-cards.js, components/Wrapped.jsx) ---
   "Mostly in the morning. The early bird gets the barbell.": "বেশিরভাগ সকালে। যে আগে ওঠে, বারবেল তারই।",
   "Mostly around lunch. Who needs a lunch break anyway?": "বেশিরভাগ দুপুরে লাঞ্চের সময়। লাঞ্চ ব্রেক আবার কার লাগে?",
@@ -3874,11 +3705,7 @@ export default {
   "Workouts, records and one very honest personality test. Tap to see your year.": "ওয়ার্কআউট, রেকর্ড আর একটা খুবই সৎ পার্সোনালিটি টেস্ট। আপনার বছর দেখতে ট্যাপ করুন।",
   "Show me my year": "আমার বছর দেখান",
   "Your year": "আপনার বছর",
-<<<<<<< HEAD
-  "Your year in openGym as stories, every card ready to share.": "CorpoFit AI-এ আপনার বছর, স্টোরি হিসেবে, প্রতিটা কার্ড শেয়ারের জন্য তৈরি।",
-=======
   "Your year in openGym as stories, every card ready to share.": "openGym-এ আপনার বছর, স্টোরি হিসেবে, প্রতিটি কার্ড শেয়ারের জন্য তৈরি।",
->>>>>>> v1.4.6
   "So far": "এ পর্যন্ত",
   "Story 9:16": "স্টোরি ৯:১৬",
   "Square 1:1": "স্কোয়ার ১:১",
@@ -3917,25 +3744,11 @@ export default {
   "{0} logged by Siri": "Siri দিয়ে {0} লগ হয়েছে",
   "Assistant & shortcuts": "অ্যাসিস্ট্যান্ট ও শর্টকাট",
   "Siri & Shortcuts": "Siri ও শর্টকাট",
-<<<<<<< HEAD
-  "Touch and hold the openGym icon. You can also drag a shortcut onto your home screen.": "CorpoFit AI আইকনটি চেপে ধরে রাখুন। চাইলে একটা শর্টকাট হোম স্ক্রিনে টেনেও আনতে পারেন।",
-  "Google Assistant can open them by voice too.": "Google Assistant-ও কণ্ঠস্বরে এগুলো খুলতে পারে।",
-=======
   "Touch and hold the openGym icon. You can also drag a shortcut onto your home screen.": "openGym আইকনটি চেপে ধরে রাখুন। চাইলে একটা শর্টকাট হোম স্ক্রিনে টেনেও আনতে পারেন।",
   "Google Assistant can open them by voice too.": "Google Assistant দিয়েও ভয়েসে এগুলো খোলা যায়।",
->>>>>>> v1.4.6
   "Ask Siri:": "Siri-কে বলুন:",
   "Siri asks for the number and logs it without opening the app.": "Siri সংখ্যাটি জিজ্ঞেস করে আর অ্যাপ না খুলেই লগ করে দেয়।",
   "They are in the Shortcuts app and in Spotlight too, ready for an automation or the Action button.": "এগুলো Shortcuts অ্যাপ আর Spotlight-এও আছে, অটোমেশন বা অ্যাকশন বাটনের জন্য তৈরি।",
-<<<<<<< HEAD
-  "Start a workout or log your weight from the app icon.": "অ্যাপ আইকন থেকেই ওয়ার্কআউট শুরু করুন বা ওজন লিখুন।",
-  "Start a workout or log your weight by voice.": "কণ্ঠস্বরে ওয়ার্কআউট শুরু করুন বা ওজন লিখুন।",
-  "“Start my workout in openGym”": "“CorpoFit AI-এ আমার ওয়ার্কআউট শুরু করো”",
-  "“Log my weight in openGym”": "“CorpoFit AI-এ আমার ওজন লিখে রাখো”",
-  "“What’s my workout today in openGym”": "“CorpoFit AI-এ আজ আমার ওয়ার্কআউট কী”",
-  "“How’s my streak in openGym”": "“CorpoFit AI-এ আমার স্ট্রিক কেমন চলছে”",
-  "Using {0} equipment": "{0}-এর সরঞ্জাম ব্যবহার হচ্ছে",
-=======
   "Start a workout or log your weight from the app icon.": "অ্যাপ আইকন থেকেই ওয়ার্কআউট শুরু করুন বা ওজন লগ করুন।",
   "Start a workout or log your weight by voice.": "ভয়েস দিয়ে ওয়ার্কআউট শুরু করুন বা ওজন লগ করুন।",
   "“Start my workout in openGym”": "“openGym-এ আমার ওয়ার্কআউট শুরু করো”",
@@ -3943,7 +3756,6 @@ export default {
   "“What’s my workout today in openGym”": "“openGym-এ আজ আমার ওয়ার্কআউট কী”",
   "“How’s my streak in openGym”": "“openGym-এ আমার স্ট্রিক কেমন চলছে”",
   "Using {0} equipment": "{0}-এর ইকুইপমেন্ট দিয়ে",
->>>>>>> v1.4.6
   "Copy from {0}?": "{0} থেকে কপি করবেন?",
   "This replaces the list at {0}.": "এতে {0}-এর তালিকা বদলে যাবে।",
   "Copied from {0}": "{0} থেকে কপি হয়েছে",
@@ -3960,13 +3772,8 @@ export default {
   "Sets you haven’t done yet move onto the plates, dumbbells and stacks there.": "যে সেটগুলো এখনও করেননি, সেগুলো সেখানকার প্লেট, ডাম্বেল আর স্ট্যাক অনুযায়ী বদলে যাবে।",
   "Switch": "বদলান",
   "Gym: {0}": "জিম: {0}",
-<<<<<<< HEAD
-  "Arrive here, tap a check-in sticker or start a workout here, and openGym uses this gym’s plates, dumbbells and bars.": "এখানে পৌঁছালে, চেক-ইন স্টিকারে ট্যাপ করলে বা এখানে ওয়ার্কআউট শুরু করলে CorpoFit AI এই জিমের প্লেট, ডাম্বেল আর বার ব্যবহার করে।",
-  "Equipment here": "এখানকার সরঞ্জাম",
-=======
   "Arrive here, tap a check-in sticker or start a workout here, and openGym uses this gym’s plates, dumbbells and bars.": "এখানে পৌঁছালে, চেক-ইন স্টিকারে ট্যাপ করলে বা এখানে ওয়ার্কআউট শুরু করলে openGym এই জিমের প্লেট, ডাম্বেল আর বার ব্যবহার করে।",
   "Equipment here": "এখানকার ইকুইপমেন্ট",
->>>>>>> v1.4.6
   "Don’t switch": "বদলাবেন না",
   // --- A set's own form video (components/SetVideo.jsx, lib/set-videos.js) ---
   "Check your form later": "পরে আপনার ফর্ম দেখে নিন",
@@ -3983,17 +3790,10 @@ export default {
   "Keep videos on this phone only": "ভিডিও শুধু এই ফোনে রাখুন",
   "New set videos are not uploaded to your server.": "নতুন সেট ভিডিও আপনার সার্ভারে আপলোড হয় না।",
   "On the phone that filmed it": "যে ফোনে ভিডিও করা হয়েছে সেখানে",
-<<<<<<< HEAD
-  "Only for you. Your videos never go to the Coach, MCP, share cards, Wrapped or PDFs.": "শুধু তোমার জন্য। তোমার ভিডিও কখনও কোচ, MCP, শেয়ার কার্ড, CorpoFit AI-এ তোমার বছর বা PDF-এ যায় না।",
-  "Pause both": "দুটোই থামাও",
-  "Pick two dates": "দুটি তারিখ বেছে নাও",
-  "Play both": "দুটোই চালাও",
-=======
   "Only for you. Your videos never go to the Coach, MCP, share cards, Wrapped or PDFs.": "শুধু আপনার জন্য। আপনার ভিডিও কখনও কোচ, MCP, শেয়ার কার্ড, “আপনার বছর” বা PDF-এ যায় না।",
   "Pause both": "দুটোই থামান",
   "Pick two dates": "দুটি তারিখ বেছে নিন",
   "Play both": "দুটোই চালান",
->>>>>>> v1.4.6
   "Playback speed": "প্লেব্যাকের গতি",
   "Record a video": "ভিডিও রেকর্ড করুন",
   "Remove this video?": "এই ভিডিওটি সরাবেন?",
@@ -4231,15 +4031,9 @@ export default {
   "Lifts": "লিফট",
   // Settings → Zepp OS watch
   "Zepp OS watch": "Zepp OS ঘড়ি",
-<<<<<<< HEAD
-  "Amazfit and other Zepp OS watches talk to openGym through this server. Pair one and your workouts show up on your wrist.": "Amazfit ও অন্যান্য Zepp OS ঘড়ি এই সার্ভারের মাধ্যমে CorpoFit AI-এর সাথে কথা বলে। একটি যুক্ত করুন, আপনার ওয়ার্কআউট কবজিতে দেখা যাবে।",
-  "Pair a watch": "ঘড়ি যুক্ত করুন",
-  "In the Zepp app, open the openGym watch app’s settings and type in this address and code. The code lasts ten minutes.": "Zepp অ্যাপে CorpoFit AI ঘড়ি অ্যাপের সেটিংস খুলুন এবং এই ঠিকানা ও কোড লিখুন। কোডটি দশ মিনিট চলবে।",
-=======
   "Amazfit and other Zepp OS watches talk to openGym through this server. Pair one and your workouts show up on your wrist.": "Amazfit ও অন্যান্য Zepp OS ঘড়ি এই সার্ভারের মাধ্যমে openGym-এর সাথে যুক্ত হয়। একটি পেয়ার করুন, আপনার ওয়ার্কআউট ঘড়িতেই দেখা যাবে।",
   "Pair a watch": "ঘড়ি পেয়ার করুন",
   "In the Zepp app, open the openGym watch app’s settings and type in this address and code. The code lasts ten minutes.": "Zepp অ্যাপে openGym ঘড়ি অ্যাপের সেটিংস খুলুন এবং এই ঠিকানা ও কোড লিখুন। কোডটি দশ মিনিট কাজ করবে।",
->>>>>>> v1.4.6
   "Server address": "সার্ভারের ঠিকানা",
   "Paired watches": "পেয়ার করা ঘড়ি",
   "Not heard from yet": "এখনও কোনো সাড়া পাওয়া যায়নি",
@@ -4294,8 +4088,6 @@ export default {
   "Your watch stops getting workouts while Watch is off. It stays paired.": "“ঘড়ি” বন্ধ থাকলে আপনার ঘড়িতে ওয়ার্কআউট যায় না। পেয়ার করা অবস্থাতেই থাকে।",
   "Your webhooks stop sending while Integrations is off. They stay set up.": "“ইন্টিগ্রেশন” বন্ধ থাকলে আপনার ওয়েবহুক কিছু পাঠায় না। সেগুলো সেট আপ করাই থাকে।",
   "{0} of {1} modules on.": "{1}টির মধ্যে {0}টি মডিউল চালু।",
-<<<<<<< HEAD
-  "{0} stops syncing while Health is off. Nothing is disconnected, and it catches up once Health is back.": "\"স্বাস্থ্য\" বন্ধ থাকলে {0} সিঙ্ক বন্ধ রাখে। কিছুই বিচ্ছিন্ন হয় না, আর \"স্বাস্থ্য\" ফিরলেই সব পুষিয়ে নেয়।",
   "ABC": "ABC",
   "ABCD": "ABCD",
   "At Home": "বাড়িতে",
@@ -4310,7 +4102,6 @@ export default {
   "Change this exercise": "এই ব্যায়ামটি বদলান",
   "What do you want instead? A name, equipment or a movement (optional)": "এর বদলে কী চান? নাম, যন্ত্র বা নড়াচড়া (ঐচ্ছিক)",
   "Pick the exercise I want": "আমার পছন্দের ব্যায়াম বেছে নিন",
-=======
   "{0} stops syncing while Health is off. Nothing is disconnected, and it catches up once Health is back.": "“স্বাস্থ্য” বন্ধ থাকলে {0} সিঙ্ক হয় না। কিছুই বিচ্ছিন্ন হয় না, আর “স্বাস্থ্য” আবার চালু হলেই সব আপডেট হয়ে যায়।",
   "Screen orientation": "স্ক্রিনের দিক",
   "Only for openGym. Your phone’s auto-rotate stays as it is.": "শুধু openGym-এর জন্য। ফোনের অটো-রোটেট যেমন আছে তেমনই থাকে।",
@@ -6365,5 +6156,4 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "এটা আপনার। ফোনের অ্যাপে বেছে নিন: সেটিংস, চেহারা ও হোম, অ্যাপ আইকন।",
   "Yours. Settings, Look & Home, App icon.": "এটা আপনার। সেটিংস, চেহারা ও হোম, অ্যাপ আইকন।",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym-এর একটি ছোট বোন আছে। খাবার, সাপ্লিমেন্ট আর শরীরের ওজন, openGym-এর মতোই আপনার নিজের সার্ভারে, বিজ্ঞাপন ছাড়া, কেউ উঁকি দেয় না। এটি প্রাইভেট বেটায় আছে, আর আপনি আগেভাগে এসেছেন।",
->>>>>>> v1.4.6
 }

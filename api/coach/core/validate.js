@@ -14,12 +14,8 @@
  * model verbatim for the one repair round (FR-48) — and a list of six problems produces a
  * better second attempt than the first of them does.
  */
-<<<<<<< HEAD
 import { directionOf, gateErrors } from './attendance.js';
-import { libraryHas, libraryName, equipmentAllows, isDumbbellLift } from './library.js';
-=======
 import { libraryHas, libraryName, equipmentAllows, isDumbbellLift, machineAllows, LIBRARY } from './library.js';
->>>>>>> v1.4.6
 
 // A catalogue exercise the person's equipment does not reach, and that was not in the library
 // slice they were offered (which already pins what they train). The prompt says "their
@@ -813,12 +809,8 @@ export function validateReview(data, plan, ctx = {}) {
         sessions: isInt(data.evidence?.sessions, 0, 10000) ? data.evidence.sessions : null
       },
       changes: kept,
-<<<<<<< HEAD
       ...(ctx.attendance ? { attendance: { verdict: ctx.attendance.verdict, reason: ctx.attendance.reason } } : {}),
-      notes: (Array.isArray(data.notes) ? data.notes : []).filter(isStr).slice(0, 6).map(n => clampStr(n, 600))
-=======
       notes: (Array.isArray(data.notes) ? data.notes : []).filter(isStr).slice(0, 6).map(n => clampText(n, 1500))
->>>>>>> v1.4.6
     }
   };
 }

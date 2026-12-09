@@ -6029,4 +6029,18 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "Je tvoje. Vyber si ji v aplikaci v telefonu: Nastavení, Vzhled a obrazovka Domů, Ikona aplikace.",
   "Yours. Settings, Look & Home, App icon.": "Je tvoje. Nastavení, Vzhled a obrazovka Domů, Ikona aplikace.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym má mladší sestru. Jídlo, doplňky a tělesná váha, na tvém vlastním serveru jako openGym, bez reklam a bez šmírování. Je v soukromé betě a ty jsi tu brzy.",
+  "ABC": "ABC",
+  "ABCD": "ABCD",
+  "At Home": "Doma",
+  "Glutes & Legs": "Hýždě a nohy",
+  "Chest and triceps, back and biceps, legs and shoulders.": "Hrudník a triceps, záda a biceps, nohy a ramena.",
+  "Four days: chest, back, legs, then shoulders and abs.": "Čtyři dny: hrudník, záda, nohy, pak ramena a břicho.",
+  "No equipment needed: your body weight, three sessions.": "Žádné vybavení: vlastní váha, tři tréninky.",
+  "Four days built around glutes, with legs and upper body in between.": "Čtyři dny zaměřené na hýždě, mezi nimi nohy a horní polovina těla.",
+  "CorpoFit AI": "CorpoFit AI",
+  "Pick up to 3. The first one you pick is the main goal.": "Vyber až 3. První, kterou vybereš, je hlavní cíl.",
+  "Main goal": "Hlavní cíl",
+  "Change this exercise": "Změnit toto cvičení",
+  "What do you want instead? A name, equipment or a movement (optional)": "Co chceš místo toho? Název, vybavení nebo pohyb (volitelné)",
+  "Pick the exercise I want": "Vybrat cvičení, které chci"
 }

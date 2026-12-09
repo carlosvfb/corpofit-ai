@@ -26,11 +26,7 @@ export const anthropicSpec = {
   }),
   // The rules block is marked cacheable: identical for every job of a task, so subsequent
   // jobs read it from Anthropic's prompt cache at a tenth of the input price.
-<<<<<<< HEAD
-  body: ({ model, prompt, system, maxTokens, temperature }) => ({
-=======
-  body: ({ model, prompt, system, maxTokens, web }) => ({
->>>>>>> v1.4.6
+  body: ({ model, prompt, system, maxTokens, temperature, web }) => ({
     model,
     max_tokens: maxTokens,
     ...(typeof temperature === 'number' ? { temperature } : {}),

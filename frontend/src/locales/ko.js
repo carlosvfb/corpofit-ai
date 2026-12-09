@@ -4010,7 +4010,6 @@ export default {
   "Your webhooks stop sending while Integrations is off. They stay set up.": "'연동'이 꺼져 있는 동안 웹훅이 전송되지 않아요. 설정은 그대로예요.",
   "{0} of {1} modules on.": "모듈 {1}개 중 {0}개 켜짐.",
   "{0} stops syncing while Health is off. Nothing is disconnected, and it catches up once Health is back.": "'건강'이 꺼져 있는 동안 {0} 동기화가 멈춰요. 연결은 끊기지 않고, '건강'을 다시 켜면 밀린 걸 따라잡아요.",
-<<<<<<< HEAD
   "ABC": "ABC",
   "ABCD": "ABCD",
   "At Home": "집에서",
@@ -4025,7 +4024,6 @@ export default {
   "Change this exercise": "이 운동 바꾸기",
   "What do you want instead? A name, equipment or a movement (optional)": "대신 무엇을 원하세요? 이름, 기구 또는 동작 (선택)",
   "Pick the exercise I want": "원하는 운동 고르기",
-=======
   "Screen orientation": "화면 방향",
   "Only for openGym. Your phone’s auto-rotate stays as it is.": "openGym에만 적용돼요. 휴대폰의 자동 회전은 그대로예요.",
   "Follow phone": "휴대폰 따라",
@@ -6079,5 +6077,4 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "당신의 것이에요. 휴대폰 앱에서 고르세요: 설정, 화면과 홈, 앱 아이콘.",
   "Yours. Settings, Look & Home, App icon.": "당신의 것이에요. 설정, 화면과 홈, 앱 아이콘.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym에 여동생이 생겼어요. 식단, 보충제, 체중을 openGym처럼 내 서버에서, 광고도 엿보는 사람도 없이. 지금은 비공개 베타이고, 당신은 남들보다 빨라요.",
->>>>>>> v1.4.6
 }

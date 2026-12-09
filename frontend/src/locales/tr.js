@@ -4010,7 +4010,6 @@ export default {
   "Your webhooks stop sending while Integrations is off. They stay set up.": "“Entegrasyonlar” kapalıyken webhook'ların bir şey göndermez. Kurulu kalırlar.",
   "{0} of {1} modules on.": "{1} modülden {0} tanesi açık.",
   "{0} stops syncing while Health is off. Nothing is disconnected, and it catches up once Health is back.": "“Sağlık” kapalıyken {0} eşitlemeyi durdurur. Hiçbir bağlantı kesilmez, “Sağlık” geri gelince her şeyi yakalar.",
-<<<<<<< HEAD
   "ABC": "ABC",
   "ABCD": "ABCD",
   "At Home": "Evde",
@@ -4025,7 +4024,6 @@ export default {
   "Change this exercise": "Bu egzersizi değiştir",
   "What do you want instead? A name, equipment or a movement (optional)": "Bunun yerine ne istiyorsunuz? Bir ad, ekipman veya hareket (isteğe bağlı)",
   "Pick the exercise I want": "İstediğim egzersizi seç",
-=======
   "Screen orientation": "Ekran yönü",
   "Only for openGym. Your phone’s auto-rotate stays as it is.": "Sadece openGym için. Telefonunun otomatik döndürmesi olduğu gibi kalır.",
   "Follow phone": "Telefona göre",
@@ -6079,5 +6077,4 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "Senin. Telefonundaki uygulamada seç: Ayarlar, Görünüm ve Ana sayfa, Uygulama simgesi.",
   "Yours. Settings, Look & Home, App icon.": "Senin. Ayarlar, Görünüm ve Ana sayfa, Uygulama simgesi.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym'in bir küçük kız kardeşi var. Yemek, takviyeler ve vücut ağırlığı, openGym gibi kendi sunucunda, reklamsız ve kimse okumadan. Kapalı betada ve sen erken geldin.",
->>>>>>> v1.4.6
 }

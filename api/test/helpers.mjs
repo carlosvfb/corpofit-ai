@@ -76,8 +76,20 @@ export function D(iso) {
 }
 
 /** A profile that has consented and has some history — the usual starting point. */
-export function sampleState(over = {}) {
-  return {
+/* The attendance gate (coach/core/attendance.js) reads the real clock: a state whose last session is
+   months old is "reset" and may not be made harder. Tests that need the Coach to propose something
+   harder lay these on top: three sessions in each of the last two full weeks, and one yesterday. */
+export function consistentAttendance(now = Date.now()) {
+  const DAY = 86400000, d = ms => new Date(ms).toISOString().slice(0, 10);
+  const monday = (() => { const t = new Date(now); return now - ((t.getUTCDay() + 6) % 7) * DAY; })();
+  const days = [];
+  for (const w of [1, 2]) for (const k of [0, 2, 4]) days.push(d(monday - w * 7 * DAY + k * DAY));
+  days.push(d(now - DAY));
+  return days.map((day, i) => ({ id: 'att' + i, d: day, name: 'Full body A', start: 1000, end: 1000 + 45 * 60000, vol: 0, prs: [], entries: [] }));
+}
+
+export function sampleState({ attending = false, ...over } = {}) {
+  const base = {
     unit: 'kg', lang: 'en', effort: 'rpe', targetW: 80,
     coach: { consent: { agreedAt: new Date().toISOString(), version: 1 }, profile: { goal: 'muscle', daysPerWeek: 3, equipment: ['dumbbell'] } },
     routines: [{
@@ -101,6 +113,7 @@ export function sampleState(over = {}) {
     }],
     ...over
   };
+  return attending ? { ...base, workouts: [...base.workouts, ...consistentAttendance()] } : base;
 }
 
 /* A software authenticator: a P-256 key that makes attestations ("none") and assertions the way

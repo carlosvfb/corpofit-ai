@@ -4065,7 +4065,6 @@ export default {
   "Your webhooks stop sending while Integrations is off. They stay set up.": "لا يرسل الويب هوك شيئًا ما دامت «التكاملات» متوقفة. يبقى مُعدًّا.",
   "{0} of {1} modules on.": "{0} من {1} وحدات مفعّلة.",
   "{0} stops syncing while Health is off. Nothing is disconnected, and it catches up once Health is back.": "يتوقف {0} عن المزامنة ما دامت «الصحة» متوقفة. لا يُفصل شيء، ويلحق بكل شيء عند عودة «الصحة».",
-<<<<<<< HEAD
   "ABC": "ABC",
   "ABCD": "ABCD",
   "At Home": "في المنزل",
@@ -4080,7 +4079,6 @@ export default {
   "Change this exercise": "غيّر هذا التمرين",
   "What do you want instead? A name, equipment or a movement (optional)": "ماذا تريد بدلاً منه؟ اسم أو أداة أو حركة (اختياري)",
   "Pick the exercise I want": "اختر التمرين الذي أريده",
-=======
   "Screen orientation": "اتجاه الشاشة",
   "Only for openGym. Your phone’s auto-rotate stays as it is.": "لـ openGym فقط. يبقى التدوير التلقائي في هاتفك كما هو.",
   "Follow phone": "مثل الهاتف",
@@ -6134,5 +6132,4 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "إنها لك. اخترها في التطبيق على هاتفك: الإعدادات، المظهر والرئيسية، أيقونة التطبيق.",
   "Yours. Settings, Look & Home, App icon.": "إنها لك. الإعدادات، المظهر والرئيسية، أيقونة التطبيق.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "لـ openGym أخت صغيرة. الطعام والمكملات ووزن الجسم، على خادمك الخاص مثل openGym، بلا إعلانات ولا أحد يتطفّل. إنها في نسخة تجريبية خاصة، وأنت من الأوائل.",
->>>>>>> v1.4.6
 }

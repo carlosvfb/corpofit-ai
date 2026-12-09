@@ -6029,4 +6029,18 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "مال توست. در برنامهٔ گوشی‌ات انتخابش کن: تنظیمات، ظاهر و خانه، نماد برنامه.",
   "Yours. Settings, Look & Home, App icon.": "مال توست. تنظیمات، ظاهر و خانه، نماد برنامه.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym یک خواهر کوچک دارد. غذا، مکمل‌ها و وزن بدن، روی سرور خودت مثل openGym، بدون تبلیغ و بدون اینکه کسی سرک بکشد. در بتای خصوصی است و تو زود آمده‌ای.",
+  "ABC": "ABC",
+  "ABCD": "ABCD",
+  "At Home": "در خانه",
+  "Glutes & Legs": "باسن و پا",
+  "Chest and triceps, back and biceps, legs and shoulders.": "سینه و سه‌سر، پشت و دوسر، پا و شانه.",
+  "Four days: chest, back, legs, then shoulders and abs.": "چهار روز: سینه، پشت، پا، سپس شانه و شکم.",
+  "No equipment needed: your body weight, three sessions.": "بدون وسیله: وزن بدن خودت، سه جلسه.",
+  "Four days built around glutes, with legs and upper body in between.": "چهار روز با تمرکز بر باسن، با پا و بالاتنه در میانه.",
+  "CorpoFit AI": "CorpoFit AI",
+  "Pick up to 3. The first one you pick is the main goal.": "تا ۳ مورد انتخاب کن. اولین مورد، هدف اصلی است.",
+  "Main goal": "هدف اصلی",
+  "Change this exercise": "تغییر این حرکت",
+  "What do you want instead? A name, equipment or a movement (optional)": "به‌جای آن چه می‌خواهی؟ یک نام، وسیله یا حرکت (اختیاری)",
+  "Pick the exercise I want": "حرکتی که می‌خواهم را انتخاب کن"
 }

@@ -240,11 +240,7 @@ describe('cardPalette', () => {
     expect(light).toMatchObject({ bg: '#f2f2f7', surface: '#ffffff', label: '#000000', acc: '#30d158' })
     expect(light.accText).not.toBe('#30d158')
     expect(parseColor(light.accText)[1]).toBeLessThan(parseColor('#30d158')[1])
-<<<<<<< HEAD
     expect(cardPalette('dark', 'nonsense').acc).toBe('#7c5cff')
-=======
-    // no usable accent: the brand's green (1.4.5)
-    expect(cardPalette('dark', 'nonsense').acc).toBe('#a3e635')
   })
   it('accent text on light paper reads at 4.5:1, also for the brand’s light green', () => {
     const ratio = (a, b) => {
@@ -255,7 +251,6 @@ describe('cardPalette', () => {
       const { accText } = cardPalette('light', acc)
       for (const bg of ['#f2f2f7', '#ffffff']) expect(ratio(accText, bg), acc).toBeGreaterThanOrEqual(4.5)
     }
->>>>>>> v1.4.6
   })
 })
 

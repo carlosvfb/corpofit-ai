@@ -38,18 +38,11 @@ export { hashPlan, buildPrompt };
 const DATA = process.env.DATA_DIR || '/data';
 const COACH_DIR = path.join(DATA, 'coach');
 
-<<<<<<< HEAD
-// Five minutes by default. A local model on a small CPU box can legitimately need more; a
-// cloud API that needs more has a problem. COACH_JOB_TIMEOUT_MS overrides, never below one minute.
-// On Vercel the job runs inside a function (kept alive with waitUntil) whose own limit is 300 s on
-// the free plan, so the provider gets a little less than that.
-export const TIMEOUT_MS = Math.max(60000, +process.env.COACH_JOB_TIMEOUT_MS || (process.env.STORAGE === 'postgres' ? 240000 : 5 * 60000));
-=======
 // Ten minutes by default: a thinking model can take several, and the answer streams (#1035), so
 // the wait is a live connection. A local model on a small CPU box can need more still.
-// COACH_JOB_TIMEOUT_MS overrides, never below one minute.
-export const TIMEOUT_MS = Math.max(60000, +process.env.COACH_JOB_TIMEOUT_MS || 10 * 60000);
->>>>>>> v1.4.6
+// COACH_JOB_TIMEOUT_MS overrides, never below one minute. On Vercel the job runs inside a function
+// (kept alive with waitUntil) whose own limit is 300 s on the free plan, so the provider gets a little less.
+export const TIMEOUT_MS = Math.max(60000, +process.env.COACH_JOB_TIMEOUT_MS || (process.env.STORAGE === 'postgres' ? 240000 : 10 * 60000));
 const MAX_CONCURRENT = 2;          // these are minutes-scale jobs on often-single-core boxes
 const PENDING_DAYS = 14;           // FR-33
 const HISTORY_MAX = 20;
@@ -302,14 +295,9 @@ function pump() {
   while (running < MAX_CONCURRENT && queue.length) {
     const job = queue.shift();
     running++;
-<<<<<<< HEAD
     const task = execute(job)
       .catch(e => { console.error('coach job crashed', job.id, e); return finish(job, { outcome: 'failed', errorClass: 'internal' }); })
-=======
-    execute(job)
-      .catch(e => { console.error('coach job crashed', job.id, e); finish(job, { outcome: 'failed', errorClass: 'internal' }); })
       .catch(e => console.error('coach finish failed', job.id, e)) // a failed bookkeeping write must not become an unhandled rejection
->>>>>>> v1.4.6
       .finally(() => { running--; inflight.delete(job.uid); pump(); });
     // Serverless: the platform must be told this work outlives the request that started it.
     if (bgHook) bgHook(task);
@@ -346,14 +334,12 @@ function persistRetry(uid, fn) {
 }
 
 function finish(job, result) {
-<<<<<<< HEAD
   const usage = reportUsage(job, result);
   if (!fs.isVirtual) { finishNow(job, result); return usage; }
   return Promise.all([usage, persistRetry(job.uid, () => finishNow(job, result))]).then(() => undefined);
 }
 
 function finishNow(job, result) {
-=======
   // One short line for the person, one detailed line for whoever runs the box. The class is
   // what the app translates; `message` is the same thing in words, for a client that does not
   // know the class yet and for the admin card. `detail` is the provider's own (redacted by the
@@ -363,7 +349,6 @@ function finishNow(job, result) {
   if (result.outcome === 'failed' && result.errorClass !== 'forgotten') {
     console.warn(`coach job ${job.id} (${job.kind}) failed [${result.errorClass || 'internal'}]${result.detail ? ': ' + result.detail : ''}`);
   }
->>>>>>> v1.4.6
   cfgStore.logJob({
     at: new Date().toISOString(), uid: job.uid, kind: job.kind, trigger: job.trigger,
     outcome: result.outcome, errorClass: result.errorClass || null,

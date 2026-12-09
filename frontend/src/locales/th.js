@@ -4021,7 +4021,6 @@ export default {
   "Your webhooks stop sending while Integrations is off. They stay set up.": "เว็บฮุกจะหยุดส่งระหว่างที่ \"การเชื่อมต่อ\" ปิดอยู่ แต่ยังตั้งค่าไว้เหมือนเดิม",
   "{0} of {1} modules on.": "เปิดอยู่ {0} จาก {1} โมดูล",
   "{0} stops syncing while Health is off. Nothing is disconnected, and it catches up once Health is back.": "{0} จะหยุดซิงก์ระหว่างที่ \"สุขภาพ\" ปิดอยู่ ไม่มีอะไรถูกตัดการเชื่อมต่อ และจะตามทันเมื่อเปิด \"สุขภาพ\" อีกครั้ง",
-<<<<<<< HEAD
   "ABC": "ABC",
   "ABCD": "ABCD",
   "At Home": "ที่บ้าน",
@@ -4036,7 +4035,6 @@ export default {
   "Change this exercise": "เปลี่ยนท่านี้",
   "What do you want instead? A name, equipment or a movement (optional)": "อยากได้อะไรแทน? ชื่อท่า อุปกรณ์ หรือการเคลื่อนไหว (ไม่บังคับ)",
   "Pick the exercise I want": "เลือกท่าที่ฉันต้องการ",
-=======
   "Screen orientation": "การหมุนหน้าจอ",
   "Only for openGym. Your phone’s auto-rotate stays as it is.": "เฉพาะ openGym การหมุนอัตโนมัติของโทรศัพท์ยังเหมือนเดิม",
   "Follow phone": "ตามโทรศัพท์",
@@ -6090,5 +6088,4 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "เป็นของคุณแล้ว เลือกได้ในแอปบนมือถือ: ตั้งค่า, หน้าตาและหน้าหลัก, ไอคอนแอป",
   "Yours. Settings, Look & Home, App icon.": "เป็นของคุณแล้ว ตั้งค่า, หน้าตาและหน้าหลัก, ไอคอนแอป",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym มีน้องสาวแล้ว อาหาร อาหารเสริม และน้ำหนักตัว บนเซิร์ฟเวอร์ของคุณเองเหมือน openGym ไม่มีโฆษณา ไม่มีใครแอบดู ตอนนี้อยู่ในเบต้าแบบปิด และคุณมาก่อนใคร",
->>>>>>> v1.4.6
 }

@@ -4007,7 +4007,6 @@ export default {
   "Your webhooks stop sending while Integrations is off. They stay set up.": "Поки «Інтеграції» вимкнено, твої вебхуки нічого не надсилають. Вони лишаються налаштованими.",
   "{0} of {1} modules on.": "Увімкнено модулів: {0} з {1}.",
   "{0} stops syncing while Health is off. Nothing is disconnected, and it catches up once Health is back.": "Поки «Здоров'я» вимкнено, {0} не синхронізується. Нічого не від’єднується, і все наздожене, щойно «Здоров'я» повернеться.",
-<<<<<<< HEAD
   "ABC": "ABC",
   "ABCD": "ABCD",
   "At Home": "Вдома",
@@ -4022,7 +4021,6 @@ export default {
   "Change this exercise": "Замінити цю вправу",
   "What do you want instead? A name, equipment or a movement (optional)": "Що ви хочете замість неї? Назва, обладнання або рух (необов’язково)",
   "Pick the exercise I want": "Обрати потрібну вправу",
-=======
   "Screen orientation": "Орієнтація екрана",
   "Only for openGym. Your phone’s auto-rotate stays as it is.": "Лише для openGym. Автоповорот телефона лишається як є.",
   "Follow phone": "Як телефон",
@@ -6076,5 +6074,4 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "Він твій. Вибери його в застосунку на телефоні: Налаштування, Вигляд і Головна, Значок застосунку.",
   "Yours. Settings, Look & Home, App icon.": "Він твій. Налаштування, Вигляд і Головна, Значок застосунку.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "У openGym з’явилася молодша сестра. Їжа, добавки й вага тіла, на твоєму власному сервері, як openGym, без реклами й без сторонніх очей. Вона в закритій беті, і ти тут серед перших.",
->>>>>>> v1.4.6
 }

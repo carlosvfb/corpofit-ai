@@ -124,6 +124,7 @@ import { dailyModeOf, settleAll } from '../lib/weigh-ins.js'
 import { voiceShortcutsSheet, voiceRowTitle } from '../components/VoiceShortcuts.jsx'
 import { readOrientation, setOrientation } from '../lib/orientation.js'
 import { AvatarFace, AvatarSection } from '../components/Avatar.jsx'
+import { avatarOf } from '../lib/avatar.js'
 import { useOfflineBuild } from '../lib/use-offline-build.js'
 import { offlineBuild } from '../lib/build-caps.js'
 import NetworkLogPage, { NetworkLogRow } from './NetworkLog.jsx'
@@ -1324,25 +1325,12 @@ export default function Settings({ page = null, find = null, via = null, entryKe
         {/* The sideloaded APK comes in three kinds that differ only in the animations built in
             (lib/apk-variant.js): which one this is, so nobody has to guess from the file size. */}
         <Row icon="info" iconTint="var(--grey)" title={t('Version')} value={'v' + __APP_VERSION__}
-<<<<<<< HEAD
-          subtitle={MOBILE && selfUpdate ? t('{0} APK, animations at {1} px', VARIANT_NAMES[APK_VARIANT], BUILTIN_PX) : undefined} />
+          subtitle={MOBILE && selfUpdate ? t('{0} APK, animations at {1} px', VARIANT_NAMES[APK_VARIANT], BUILTIN_PX) : offline ? t('openGym Offline, no internet permission') : undefined} />
         {MOBILE && selfUpdate && <Row icon="download" iconTint="var(--green)"
           title={updateInfo?.hasUpdate ? t('Update to openGym v{0}', updateInfo.latestVersion) : t('Check for updates')}
           subtitle={checking ? t('Checking…') : t('You have v{0}', __APP_VERSION__)}
           accessory="chevron"
           onClick={() => (updateInfo?.hasUpdate ? onUpdateRowClick() : checkNow())} />}
-=======
-          subtitle={MOBILE && selfUpdate ? t('{0} APK, animations at {1} px', VARIANT_NAMES[APK_VARIANT], BUILTIN_PX) : offline ? t('openGym Offline, no internet permission') : undefined} />
-        {MOBILE
-          ? selfUpdate && <Row icon="download" iconTint="var(--green)"
-              title={updateInfo?.hasUpdate ? t('Update to openGym v{0}', updateInfo.latestVersion) : t('Check for updates')}
-              subtitle={checking ? t('Checking…') : t('You have v{0}', __APP_VERSION__)}
-              accessory="chevron"
-              onClick={() => (updateInfo?.hasUpdate ? onUpdateRowClick() : checkNow())} />
-          : <Row icon="download" iconTint="var(--green)" title={t('Get the Android app')}
-              subtitle={t('Download the APK from opengym.ch')} accessory="chevron"
-              onClick={() => window.open('https://opengym.ch/#download', '_blank', 'noopener')} />}
->>>>>>> v1.4.6
       </Section>
       {/* The notes the app showed once after this update (components/WhatsNew.jsx), to read again. */}
       <Section>
@@ -1384,7 +1372,6 @@ export default function Settings({ page = null, find = null, via = null, entryKe
           build there is no address bar and no about box, so without this there is no way to tell
           which build you are running, or whether an update actually installed. */}
       <div className="dim small sp-version">
-<<<<<<< HEAD
         CorpoFit AI v{__APP_VERSION__} · {t('free & open source (AGPL v3)')}<br />
         {/* AGPL: quem usa pela rede pode pedir o código da versão que está rodando, então o link é o do repositório DESTA versão. */}
         <a href={useStore.getState().config?.saas?.sourceCodeUrl || 'https://github.com/carlosvfb/corpofit-ai'} target="_blank" rel="noopener">{t('Source code')}</a>
@@ -1394,14 +1381,6 @@ export default function Settings({ page = null, find = null, via = null, entryKe
           Exercise media © Aliaksandr Makatserchyk, <a href="https://gymvisual.com/" target="_blank" rel="noopener">Gym visual</a>, gymvisual.com.
           Media licensed for use in openGym only; see <a href="https://github.com/DuarteSantos8/openGym/blob/main/NOTICE.md" target="_blank" rel="noopener">NOTICE.md</a>
         </>}
-=======
-        openGym v{__APP_VERSION__} · {t('free & open source (AGPL v3)')}<br />
-        <a href="https://github.com/DuarteSantos8/openGym" target="_blank" rel="noopener"><span>{t('Source code')}</span></a><br />
-        {/* Attribution the media licence asks for word for word (agreement §8c), so it is not translated.
-            The spans keep each link's words above its neighbours' 44 px tap targets (index.css). */}
-        Exercise media © Aliaksandr Makatserchyk, <a href="https://gymvisual.com/" target="_blank" rel="noopener"><span>Gym visual</span></a>, gymvisual.com.
-        Media licensed for use in openGym only; see <a href="https://github.com/DuarteSantos8/openGym/blob/main/NOTICE.md" target="_blank" rel="noopener"><span>NOTICE.md</span></a>
->>>>>>> v1.4.6
       </div>
     </>,
 
@@ -1412,7 +1391,6 @@ export default function Settings({ page = null, find = null, via = null, entryKe
           Admin and Disconnect sit in the same block; a browser's account rows follow in their own. */}
       {user && !DEMO && <ServerSyncSection>
         {MOBILE && <>
-<<<<<<< HEAD
           {useStore.getState().config?.saas?.enabled && <Row icon="crown" iconTint="var(--indigo)" title="Assinatura e plano" accessory="chevron" onClick={() => nav('/assinatura')} />}
           {useStore.getState().config?.saas?.enabled && <Row icon="dumbbell" iconTint="var(--indigo)" title="Academias" accessory="chevron" onClick={() => nav('/academias')} />}
           {useStore.getState().config?.saas?.enabled && <Row icon="dumbbell" iconTint="var(--indigo)" title="Meu personal" accessory="chevron" onClick={() => nav('/meu-personal')} />}
@@ -1423,9 +1401,7 @@ export default function Settings({ page = null, find = null, via = null, entryKe
           {useStore.getState().config?.saas?.enabled && <Row icon="dumbbell" iconTint="var(--indigo)" title="Minha academia" accessory="chevron" onClick={() => nav('/minha-academia')} />}
           {useStore.getState().config?.saas?.enabled && <Row icon="dumbbell" iconTint="var(--indigo)" title="Biblioteca" accessory="chevron" onClick={() => nav('/biblioteca')} />}
           {useStore.getState().config?.saas?.enabled && <Row icon="shield" iconTint="var(--indigo)" title="Notificações e e-mail" accessory="chevron" onClick={() => nav('/notificacoes')} />}
-=======
           {community && <Row icon="globe" iconTint="var(--blue)" title={t('Community')} subtitle={t('What people on this server shared')} accessory="chevron" onClick={() => nav('/community')} />}
->>>>>>> v1.4.6
           {user.admin && <Row icon="crown" iconTint="var(--indigo)" title={t('Admin dashboard')} accessory="chevron" onClick={() => nav('/admin')} />}
           {pageVisible('trainer', ctx) && <Row icon="personCircle" iconTint="var(--acc)" title={t('Trainer & gym')} subtitle={t('Who sees what of your training')} accessory="chevron" onClick={() => nav('/settings/trainer')} />}
           {pageVisible('trainer', ctx) && showsDashboard(config) && <Row icon="clipboard" iconTint="var(--orange)" title={t('Trainer dashboard')} subtitle={t('The people you train, and how they are doing')} accessory="chevron" onClick={() => nav('/trainer')} />}
@@ -1453,7 +1429,6 @@ export default function Settings({ page = null, find = null, via = null, entryKe
           <Row icon="rocket" iconTint="var(--indigo)" title={t('Self-host openGym')} subtitle={t('Passkey sign-in, sync across your devices, your own data.')} accessory="chevron"
             onClick={() => window.open(REPO, '_blank', 'noopener')} />
         </> : user ? <>
-<<<<<<< HEAD
           {useStore.getState().config?.saas?.enabled && <Row icon="crown" iconTint="var(--indigo)" title="Assinatura e plano" accessory="chevron" onClick={() => nav('/assinatura')} />}
           {useStore.getState().config?.saas?.enabled && <Row icon="dumbbell" iconTint="var(--indigo)" title="Academias" accessory="chevron" onClick={() => nav('/academias')} />}
           {useStore.getState().config?.saas?.enabled && <Row icon="dumbbell" iconTint="var(--indigo)" title="Meu personal" accessory="chevron" onClick={() => nav('/meu-personal')} />}
@@ -1462,9 +1437,7 @@ export default function Settings({ page = null, find = null, via = null, entryKe
           {useStore.getState().config?.saas?.enabled && <Row icon="shield" iconTint="var(--indigo)" title="Privacidade e compartilhamento" accessory="chevron" onClick={() => nav('/privacidade')} />}
           {useStore.getState().config?.saas?.enabled && <Row icon="dumbbell" iconTint="var(--indigo)" title="Biblioteca" accessory="chevron" onClick={() => nav('/biblioteca')} />}
           {useStore.getState().config?.saas?.enabled && <Row icon="shield" iconTint="var(--indigo)" title="Notificações e e-mail" accessory="chevron" onClick={() => nav('/notificacoes')} />}
-=======
           {community && <Row icon="globe" iconTint="var(--blue)" title={t('Community')} subtitle={t('What people on this server shared')} accessory="chevron" onClick={() => nav('/community')} />}
->>>>>>> v1.4.6
           {user.admin && <Row icon="crown" iconTint="var(--indigo)" title={t('Admin dashboard')} accessory="chevron" onClick={() => nav('/admin')} />}
           {pageVisible('trainer', ctx) && <Row icon="personCircle" iconTint="var(--acc)" title={t('Trainer & gym')} subtitle={t('Who sees what of your training')} accessory="chevron" onClick={() => nav('/settings/trainer')} />}
           {pageVisible('trainer', ctx) && showsDashboard(config) && <Row icon="clipboard" iconTint="var(--orange)" title={t('Trainer dashboard')} subtitle={t('The people you train, and how they are doing')} accessory="chevron" onClick={() => nav('/trainer')} />}
@@ -1547,6 +1520,8 @@ function SettingsRoot({ ctx, preview, open, user, sync, home, go, entryKey }) {
     : MOBILE ? { title: t('This phone'), sub: t('All data stays on this phone') }
     : { title: t('Guest'), sub: t('Your data lives on this device. Sign in to sync.') }
   // The face: one's own picture (components/Avatar.jsx), else the name's first letter, else the icon.
+  // A picture picked in the app (upstream) wins; else the one that came with Google sign-in or was uploaded to the account.
+  const ownAvatar = useStore(s => avatarOf(s.S))
   const faceName = user && !DEMO ? (String(user.name || '').trim() || '?') : null
   const nav = useNavigate()
   // Only while the server offers the Coach (the flag every Coach screen reads): on a box without
@@ -1569,11 +1544,9 @@ function SettingsRoot({ ctx, preview, open, user, sync, home, go, entryKey }) {
     </Section> : <div className="sp-empty">{t('No setting matches “{0}”.', q.trim())}</div>) : <>
       <Section>
         <button className="lrow tap sp-acct" data-tour="settings-account" onClick={() => open('account')}>
-<<<<<<< HEAD
-          <span className={'sp-avatar' + (initial ? ' on' : '')} aria-hidden="true">{user?.avatar && !DEMO ? <img src={'/api/account/avatar?v=' + encodeURIComponent(user.avatar)} alt="" width="56" height="56" style={{ borderRadius: '50%', objectFit: 'cover' }} /> : (initial || <Icon name="personCircle" />)}</span>
-=======
-          <AvatarFace name={faceName} />
->>>>>>> v1.4.6
+          {user?.avatar && !DEMO && !ownAvatar
+            ? <span className="sp-avatar on av-photo" aria-hidden="true"><img src={'/api/account/avatar?v=' + encodeURIComponent(user.avatar)} alt="" width="56" height="56" style={{ borderRadius: '50%', objectFit: 'cover' }} /></span>
+            : <AvatarFace name={faceName} />}
           <span className="lrow-m"><span className="lrow-t">{acct.title}</span><span className="lrow-s">{acct.sub}</span></span>
           {/* Badges pinned to the profile (lib/levels.js), from Stats → Week streak → Level. */}
           {ctx.mod('motivation') && <PinnedBadges />}

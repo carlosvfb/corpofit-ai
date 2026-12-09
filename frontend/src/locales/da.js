@@ -6003,4 +6003,18 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "Det er dit. Vælg det i appen på din telefon: Indstillinger, Udseende og Hjem, App-ikon.",
   "Yours. Settings, Look & Home, App icon.": "Det er dit. Indstillinger, Udseende og Hjem, App-ikon.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym har fået en lillesøster. Mad, kosttilskud og kropsvægt, på din egen server ligesom openGym, uden reklamer og uden nogen der kigger med. Den er i privat beta, og du er tidligt ude.",
+  "ABC": "ABC",
+  "ABCD": "ABCD",
+  "At Home": "Hjemme",
+  "Glutes & Legs": "Baller og ben",
+  "Chest and triceps, back and biceps, legs and shoulders.": "Bryst og triceps, ryg og biceps, ben og skuldre.",
+  "Four days: chest, back, legs, then shoulders and abs.": "Fire dage: bryst, ryg, ben, så skuldre og mave.",
+  "No equipment needed: your body weight, three sessions.": "Intet udstyr: din egen kropsvægt, tre pas.",
+  "Four days built around glutes, with legs and upper body in between.": "Fire dage bygget om baller, med ben og overkrop imellem.",
+  "CorpoFit AI": "CorpoFit AI",
+  "Pick up to 3. The first one you pick is the main goal.": "Vælg op til 3. Den første, du vælger, er hovedmålet.",
+  "Main goal": "Hovedmål",
+  "Change this exercise": "Skift denne øvelse",
+  "What do you want instead? A name, equipment or a movement (optional)": "Hvad vil du have i stedet? Et navn, udstyr eller en bevægelse (valgfrit)",
+  "Pick the exercise I want": "Vælg den øvelse, jeg vil have"
 }

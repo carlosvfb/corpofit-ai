@@ -163,11 +163,8 @@ export async function decodePayload(payload) {
   return data
 }
 
-<<<<<<< HEAD
-export const linkFor = payload => `${LINK_BASE}${payload}`
-=======
-/** A link for the payload: opengym.ch/r, or `server`'s own hash route when one is given. */
-export const linkFor = (payload, server = '') => (server ? `${server}#/r/${payload}` : `${LINK_BASE}#${payload}`)
+/** A link for the payload: the CorpoFit AI site's route (see LINK_BASE), or `server`'s own hash route when one is given. */
+export const linkFor = (payload, server = '') => (server ? `${server}#/r/${payload}` : `${LINK_BASE}${payload}`)
 
 /**
  * The server a web app's links point at (#1337): its own address with the subpath it is served
@@ -180,11 +177,10 @@ export function ownServer(loc = globalThis.location, { mobile = false, demo = fa
   try {
     const u = new URL(loc.href)
     if (u.protocol !== 'https:' && u.protocol !== 'http:') return ''
-    if (u.hostname.toLowerCase().replace(/^www\./, '') === 'opengym.ch') return ''
+    if (u.hostname.toLowerCase().replace(/^www\./, '') === LEGACY_HOST) return ''
     return u.origin + appBase(u)
   } catch { return '' }
 }
->>>>>>> v1.4.6
 
 /**
  * The link for a routine, or `{ tooLong: true }` when it would pass MAX_LINK (the caller shares a

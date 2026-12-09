@@ -53,11 +53,7 @@ describe('starter plan chooser', () => {
     starterPlanSheet()
     const host = renderTop()
     expect([...host.querySelectorAll('.item .tt')].map(el => el.textContent))
-<<<<<<< HEAD
-      .toEqual(['Push / Pull / Legs', 'Upper / Lower', 'Full Body', '5×5', 'ABC', 'ABCD', 'At Home', 'Glutes & Legs'])
-=======
-      .toEqual(['Push / Pull / Legs', 'Upper / Lower', 'Full Body', '5×5', 'No equipment', 'Dumbbells only', 'Resistance bands', 'Hotel room'])
->>>>>>> v1.4.6
+      .toEqual(['Push / Pull / Legs', 'Upper / Lower', 'Full Body', '5×5', 'ABC', 'ABCD', 'At Home', 'Glutes & Legs', 'No equipment', 'Dumbbells only', 'Resistance bands', 'Hotel room'])
     expect(rowFor(host, 'Upper / Lower').querySelector('.ss').textContent).toContain('4 days per week')
     // The four for training away from the gym sit under their own heading.
     expect(host.textContent).toContain('Away from the gym')

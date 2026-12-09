@@ -38,12 +38,9 @@ import RecoveryHint from '../components/RecoveryHint.jsx'
 import { FastingLine } from '../components/SisterApps.jsx'
 import { ChallengesCard } from '../components/Challenges.jsx'
 import { isOn } from '../lib/modules.js'
-<<<<<<< HEAD
 import { PlanCard } from '../saas/PlanCard.jsx'
 import { EvolutionBanner } from '../saas/TrainingEvolution.jsx'
-=======
 import { Arranged, CustomizeLink } from '../components/PageLayout.jsx'
->>>>>>> v1.4.6
 
 // Home = what to do now + a quick glance. Deep charts & history live in Stats.
 export default function Home() {

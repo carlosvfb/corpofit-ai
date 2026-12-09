@@ -140,10 +140,8 @@
   --on-acc:#ffffff;
 }
 
-<<<<<<< HEAD
 /* accents — Apple's system colours, so a recolour never looks off-system */
 :root[data-accent="corpofit"]{ --acc:#7c5cff; --acc-2:#5b3fe0; --on-acc:#fff }
-=======
 /* The brand's own green, the logo's #a3e635 (1.4.5, the default for a new profile). Far lighter than
    the system colours, so everything filled with it carries the brand's near-black (#0c0e12, 12.8:1)
    and a switch's white knob gets its hairline ring. With this accent the status green (a done day,
@@ -154,7 +152,6 @@
 :root[data-accent="brand"] { --acc:#a3e635; --acc-2:#84cc16; --on-acc:#0c0e12; --knob-ring:rgba(0,0,0,.28); --green:#a3e635; --on-green:#0c0e12 }
 :root[data-theme="light"][data-accent="brand"] { --acc:#84cc16; --acc-2:#65a30d; --green:#84cc16; --green-ink:#4a7a0e; --win-ink:#4a7a0e }
 /* the other accents: Apple's system colours, so a recolour never looks off-system */
->>>>>>> v1.4.6
 :root[data-accent="lime"]  { --acc:var(--green);  --acc-2:#248a3d; --on-acc:#000 }
 :root[data-accent="sky"]   { --acc:var(--blue);   --acc-2:#0060df; --on-acc:#fff }
 :root[data-accent="orange"]{ --acc:var(--orange); --acc-2:#c76b00; --on-acc:#000 }

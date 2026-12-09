@@ -163,7 +163,6 @@ by the Capawesome Team (Robin Genz), a Capacitor wrapper around Google's ML Kit,
 available at <https://www.apache.org/licenses/LICENSE-2.0> and in the package's own `LICENSE` file.
 The decoded string is what openGym keeps; the photo itself is never stored.
 
-<<<<<<< HEAD
 ## Modificações do CorpoFit AI
 
 Em 2026-11-08 este programa foi modificado para criar o **CorpoFit AI**, um serviço SaaS em português.
@@ -173,7 +172,6 @@ da imagem de implantação) estão principalmente em `api/saas/`, `api/prisma/`,
 pequenas alterações em `api/server.js`, `api/coach/`, `frontend/src/` e `web/Dockerfile`, conforme a
 AGPL-3.0 §5(a). Nenhum aviso de copyright ou licença acima foi removido. O código novo está sob a
 mesma licença (AGPL-3.0-or-later). Veja `LICENSES_AND_ATTRIBUTIONS.md`.
-=======
 ## Garmin watches: the Connect IQ Mobile SDK
 
 The phone's link to the openGym Garmin watch app (docs/GARMIN.md) uses Garmin's **Connect IQ
@@ -197,4 +195,3 @@ store requires for a feature (such as Google Play services' Wearable Data Layer 
 system frameworks), without the Corresponding Source of those libraries. Everything else stays
 under the AGPL: openGym's own source, including the code that talks to these libraries, must
 remain available as the license requires.
->>>>>>> v1.4.6

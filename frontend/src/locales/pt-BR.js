@@ -1458,17 +1458,10 @@ export const PT_BR_OVERRIDES = {
   'Could not connect': 'Não foi possível conectar',
   'Connecting…': 'Conectando…',
   'Connect': 'Conectar',
-<<<<<<< HEAD
   'How do you want to use openGym?': 'Como você quer usar o CorpoFit AI?',
   'Local keeps everything on this phone. Connecting syncs to your own openGym server instead. You can switch later in Settings.': 'Local mantém tudo neste celular. Conectar sincroniza com o seu próprio servidor CorpoFit AI. Dá para mudar depois em Configurações.',
   'Every set becomes a drop-set: after the main set, {0} drop(s) with no rest, each about {1}% lighter.': 'Cada série vira uma série decrescente: depois da série principal, {0} queda(s) sem descanso, cada uma cerca de {1}% mais leve.',
   'Every set becomes rest-pause: {0} reps to start, then {1} more split into short bursts, {2}s rest before each, roughly halving each time.': 'Cada série vira rest-pause: {0} repetições para começar, depois mais {1} divididas em rajadas curtas, com {2}s de descanso antes de cada uma, caindo cerca de metade a cada vez.',
-=======
-  'How do you want to use openGym?': 'Como você quer usar o openGym?',
-  'Local keeps everything on this phone. Connecting syncs to your own openGym server instead. You can switch later in Settings.': 'Local mantém tudo neste celular. Conectar sincroniza com o seu próprio servidor openGym. Dá para mudar depois em Configurações.',
-  'Every set becomes a drop-set: after the main set, {0} drop(s) with no rest, each about {1}% lighter.': 'Cada série vira um drop set: depois da série principal, {0} drop(s) sem descanso, cada um cerca de {1}% mais leve.',
-  'Every set becomes rest-pause: {0} reps to start, then {1} more split into short bursts, {2}s rest before each, roughly halving each time.': 'Cada série vira rest-pause: {0} repetições para começar, depois mais {1} divididas em mini-séries curtas, com {2}s de descanso antes de cada uma, caindo cerca de metade a cada vez.',
->>>>>>> v1.4.6
 
   // --- workout notes and planned warm-ups ---
   'Most reps in a set per workout': 'Mais reps em uma série por treino',
@@ -1533,11 +1526,7 @@ export const PT_BR_OVERRIDES = {
   'AI Coach': 'Treinador IA',
   'Bring my own API key': 'Usar minha própria chave de API',
   'Could not reach the provider: {0}': 'Não foi possível contatar o provedor: {0}',
-<<<<<<< HEAD
   'Android blocks unencrypted http:// connections from apps, so this phone can only reach an https:// endpoint. Put HTTPS in front of it (Tailscale or a reverse proxy), or choose “Use my self-hosted openGym”: your server can reach an http:// model on its own network.': 'O Android bloqueia conexões http:// não criptografadas feitas por aplicativos, então este celular só consegue acessar um endpoint https://. Coloque HTTPS na frente (Tailscale ou um proxy reverso), ou escolha “Usar meu CorpoFit AI self-hosted”: seu servidor consegue acessar um modelo http:// na própria rede.',
-=======
-  'Android blocks unencrypted http:// connections from apps, so this phone can only reach an https:// endpoint. Put HTTPS in front of it (Tailscale or a reverse proxy), or choose “Use my self-hosted openGym”: your server can reach an http:// model on its own network.': 'O Android bloqueia conexões http:// não criptografadas feitas por aplicativos, então este celular só consegue acessar um endpoint https://. Coloque HTTPS na frente (Tailscale ou um proxy reverso), ou escolha “Usar meu openGym auto-hospedado”: seu servidor consegue acessar um modelo http:// na própria rede.',
->>>>>>> v1.4.6
   'Each request goes straight to {0} with your key. Nobody else sees it, and you pay for it.': 'Cada pedido vai direto para {0} com a sua chave. Ninguém mais vê, e quem paga é você.',
   'Enter your API key': 'Digite sua chave de API',
   'How should the Coach run?': 'Como o Treinador deve rodar?',
@@ -1554,11 +1543,7 @@ export const PT_BR_OVERRIDES = {
   'The key is stored in this phone’s secure storage and never leaves it except to call the provider.': 'A chave fica no armazenamento seguro deste celular e só sai dele para chamar o provedor.',
   'This phone calls the provider directly with your key. Every request is charged to your account.': 'Este celular chama o provedor diretamente com a sua chave. Cada pedido é cobrado na sua conta.',
   'Turn the Coach off on this phone': 'Desligar o Treinador neste celular',
-<<<<<<< HEAD
   'Use my self-hosted openGym': 'Usar meu CorpoFit AI self-hosted',
-=======
-  'Use my self-hosted openGym': 'Usar meu openGym auto-hospedado',
->>>>>>> v1.4.6
   'What leaves this phone': 'O que sai deste celular',
   'Your server has no Coach enabled. Ask its admin, or bring your own key below.': 'Seu servidor não tem o Treinador ativado. Fale com o administrador, ou use sua própria chave abaixo.',
   'Your server runs the Coach with whatever provider its admin set up. Nothing new leaves this phone beyond what already syncs.': 'Seu servidor roda o Treinador com o provedor que o administrador configurou. Nada de novo sai deste celular além do que já é sincronizado.',
@@ -2226,7 +2211,6 @@ export const PT_BR_OVERRIDES = {
   'Health Connect': 'Health Connect',
   'Write to Health Connect': 'Gravar no Health Connect',
   'Finished workouts and weigh-ins, from this phone only.': 'Treinos concluídos e pesagens, só deste celular.',
-<<<<<<< HEAD
   'Open Health Connect': 'Abrir o Conexão Saúde',
   'Install Health Connect to share workouts and weigh-ins with other apps.': 'Instale o Conexão Saúde para compartilhar treinos e pesagens com outros apps.',
   'Update Health Connect to share workouts and weigh-ins with other apps.': 'Atualize o Conexão Saúde para compartilhar treinos e pesagens com outros apps.',
@@ -2237,18 +2221,6 @@ export const PT_BR_OVERRIDES = {
   'Writing to Health Connect': 'Gravando no Conexão Saúde',
   'Stop writing to Health Connect?': 'Parar de gravar no Conexão Saúde?',
   'What openGym already wrote can stay in Health Connect as your data, or be removed from it.': 'O que o CorpoFit AI já gravou pode ficar no Conexão Saúde como seus dados, ou ser removido de lá.',
-=======
-  'Open Health Connect': 'Abrir o Health Connect',
-  'Install Health Connect to share workouts and weigh-ins with other apps.': 'Instale o Health Connect para compartilhar treinos e pesagens com outros apps.',
-  'Update Health Connect to share workouts and weigh-ins with other apps.': 'Atualize o Health Connect para compartilhar treinos e pesagens com outros apps.',
-  'Permission withdrawn. Tap to allow again': 'Permissão revogada. Toque para conceder de novo',
-  'Workouts and weigh-ins go to Health Connect when you finish or change them.': 'Treinos e pesagens vão para o Health Connect quando você os conclui ou altera.',
-  'Health Connect permission not granted': 'Permissão do Health Connect não concedida',
-  'Could not write to Health Connect': 'Não foi possível gravar no Health Connect',
-  'Writing to Health Connect': 'Gravando no Health Connect',
-  'Stop writing to Health Connect?': 'Parar de gravar no Health Connect?',
-  'What openGym already wrote can stay in Health Connect as your data, or be removed from it.': 'O que o openGym já gravou pode ficar no Health Connect como seus dados, ou ser removido de lá.',
->>>>>>> v1.4.6
   'Stop, keep what it wrote': 'Parar e manter o que gravou',
   'Stop and remove what it wrote': 'Parar e remover o que gravou',
   'Could not remove it from Health Connect': 'Não foi possível remover do Health Connect',
@@ -2395,13 +2367,8 @@ export const PT_BR_OVERRIDES = {
   'Send your training to {0}?': 'Enviar seu treino para {0}?',
   'The Coach asks before anything leaves.': 'O Treinador pergunta antes de qualquer coisa sair.',
   'Through your server': 'Pelo seu servidor',
-<<<<<<< HEAD
   'To answer, the Coach sends this through your openGym server to {0}, an AI service outside openGym that your server’s admin picked:': 'Para responder, o Treinador envia isto pelo seu servidor CorpoFit AI para {0}, um serviço de IA fora do CorpoFit AI escolhido pelo admin do seu servidor:',
   'To answer, this device sends this straight to {0}, an AI service outside openGym, with your API key:': 'Para responder, este dispositivo envia isto direto para {0}, um serviço de IA fora do CorpoFit AI, com sua chave API:',
-=======
-  'To answer, the Coach sends this through your openGym server to {0}, an AI service outside openGym that your server’s admin picked:': 'Para responder, o Treinador envia isto pelo seu servidor openGym para {0}, um serviço de IA fora do openGym escolhido pelo admin do seu servidor:',
-  'To answer, this device sends this straight to {0}, an AI service outside openGym, with your API key:': 'Para responder, este dispositivo envia isto direto para {0}, um serviço de IA fora do openGym, com sua chave de API:',
->>>>>>> v1.4.6
   'Who may see your training': 'Quem pode ver seu treino',
   'Who the Coach may send your training to from this device. Withdraw it and the Coach asks again next time. A model on your own network never needs asking.': 'Para quem o Treinador pode enviar seu treino a partir deste dispositivo. Se você retirar, o Treinador pergunta de novo na próxima vez. Um modelo na sua própria rede nunca precisa perguntar.',
   'With your API key': 'Com sua chave de API',
@@ -2825,20 +2792,14 @@ export const PT_BR_OVERRIDES = {
   'Pick a day': 'Escolha um dia',
   'A small picture next to each exercise, like a plan from the gym.': 'Uma pequena imagem ao lado de cada exercício, como uma ficha da academia.',
   // --- Settings → Integrations (1.4.4) ---
-<<<<<<< HEAD
   "This one lives in the openGym phone app: Apple Health on iPhone, Health Connect on Android.": "Isso fica no app CorpoFit AI do celular: Apple Health no iPhone, Health Connect no Android.",
   "Webhooks are sent by your own openGym server, so they need one. Connect this device to it in Account.": "Os webhooks são enviados pelo seu próprio servidor CorpoFit AI, então é preciso um. Conecte este dispositivo em Conta.",
-=======
-  "This one lives in the openGym phone app: Apple Health on iPhone, Health Connect on Android.": 'Isso fica no app openGym do celular: Apple Saúde no iPhone, Health Connect no Android.',
-  "Webhooks are sent by your own openGym server, so they need one. Connect this device to it in Account.": "Os webhooks são enviados pelo seu próprio servidor openGym, então é preciso um. Conecte este dispositivo em Conta.",
->>>>>>> v1.4.6
   "Webhooks are off on this server. Add INTEGRATIONS=webhook to its .env and restart it.": "Os webhooks estão desligados neste servidor. Adicione INTEGRATIONS=webhook ao .env e reinicie.",
   "The MCP server runs next to your own openGym server and reads your data there.": "O servidor MCP roda ao lado do seu servidor CorpoFit AI e lê seus dados lá.",
   "Only what you switch on talks to anything. The rest stays out of your way.": "Só o que você ligar conversa com alguma coisa. O resto não atrapalha.",
   "Could not reach your server": "Não foi possível falar com seu servidor",
   "Tap to try again": "Toque para tentar de novo",
   "Disconnect {0}?": "Desconectar {0}?",
-<<<<<<< HEAD
   "openGym stops writing and reading. What it already wrote can stay there as your data, or go.": "O CorpoFit AI para de escrever e ler. O que já escreveu pode ficar lá como seus dados, ou sair.",
   "No extra connection needed: they write to {0}, and openGym reads from there.": "Não precisa de outra conexão: eles escrevem no {0} e o CorpoFit AI lê de lá.",
   "No extra connection needed: they write to Apple Health or Health Connect, and the openGym phone app reads from there.": "Não precisa de outra conexão: eles escrevem no Apple Health ou no Health Connect e o app CorpoFit AI do celular lê de lá.",
@@ -2846,15 +2807,6 @@ export const PT_BR_OVERRIDES = {
   "Workouts logged in openGym go to the health store, not back into {0} itself.": "Os treinos registrados no CorpoFit AI vão para o armazenamento de saúde, não de volta para o {0}.",
   "Install the openGym app on your phone to use this.": "Instale o app CorpoFit AI no celular para usar isso.",
   "openGym can no longer reach it.": "O CorpoFit AI não consegue mais acessar.",
-=======
-  "openGym stops writing and reading. What it already wrote can stay there as your data, or go.": "O openGym para de escrever e ler. O que já escreveu pode ficar lá como seus dados, ou sair.",
-  "No extra connection needed: they write to {0}, and openGym reads from there.": "Não precisa de outra conexão: eles escrevem no {0} e o openGym lê de lá.",
-  "No extra connection needed: they write to Apple Health or Health Connect, and the openGym phone app reads from there.": 'Não precisa de outra conexão: eles escrevem no Apple Saúde ou no Health Connect e o app openGym do celular lê de lá.',
-  "{0} has no direct line to openGym, and it does not need one.": "{0} não tem conexão direta com o openGym, e nem precisa.",
-  "Workouts logged in openGym go to the health store, not back into {0} itself.": "Os treinos registrados no openGym vão para o armazenamento de saúde, não de volta para o {0}.",
-  "Install the openGym app on your phone to use this.": "Instale o app openGym no celular para usar isso.",
-  "openGym can no longer reach it.": "O openGym não consegue mais acessar.",
->>>>>>> v1.4.6
   "Your server sends a signed message to each of these when something happens.": "Seu servidor envia uma mensagem assinada para cada um quando algo acontece.",
   "Pick at least one thing to send.": "Escolha pelo menos uma coisa para enviar.",
   "Your server said no to that URL: {0}": "Seu servidor recusou essa URL: {0}",
@@ -3437,14 +3389,12 @@ export const PT_BR_OVERRIDES = {
   "Your watch stops getting workouts while Watch is off. It stays paired.": "Seu relógio para de receber treinos enquanto “Relógio” estiver desligado. Continua pareado.",
   "Your webhooks stop sending while Integrations is off. They stay set up.": "Seus webhooks param de enviar enquanto “Integrações” estiver desligado. Continuam configurados.",
   "{0} stops syncing while Health is off. Nothing is disconnected, and it catches up once Health is back.": "{0} para de sincronizar enquanto “Saúde” estiver desligado. Nada fica desconectado, e ele se atualiza quando “Saúde” voltar.",
-<<<<<<< HEAD
   "At Home": "Em casa",
   "Glutes & Legs": "Glúteos e pernas",
   "Chest and triceps, back and biceps, legs and shoulders.": "Peito e tríceps, costas e bíceps, pernas e ombros.",
   "Four days: chest, back, legs, then shoulders and abs.": "Quatro dias: peito, costas, pernas e, por fim, ombros e abdômen.",
   "No equipment needed: your body weight, three sessions.": "Sem equipamento: só o peso do corpo, três treinos.",
   "Four days built around glutes, with legs and upper body in between.": "Quatro dias com foco em glúteos, com pernas e parte superior no meio.",
-=======
   'Lengths in': 'Comprimentos em',
   'Removes the field and every reading logged in it. The other measurements stay.': 'Remove o campo e todos os valores registrados nele. As outras medidas ficam.',
   "Screen orientation": "Orientação da tela",
@@ -4527,7 +4477,6 @@ export const PT_BR_OVERRIDES = {
   "{0} line still needs a look.": "{0} linha ainda precisa de uma olhada.",
   "{0} lines still need a look.": "{0} linhas ainda precisam de uma olhada.",
   "Save workout": "Salvar treino",
->>>>>>> v1.4.6
 }
 
 export default { ...pt, ...PT_BR_OVERRIDES }

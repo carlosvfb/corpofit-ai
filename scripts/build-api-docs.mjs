@@ -144,14 +144,11 @@ const TAGS = {
   // spec needs a line here.
   coach: { title: 'AI Coach', side: 'Plans, reviews, debriefs' },
   integrations: { title: 'Integrations', side: 'Webhooks (INTEGRATIONS)' },
-<<<<<<< HEAD
   saas: { title: 'SaaS', side: 'Plans, billing, Asaas (SAAS_MODE)' },
-=======
   tokens: { title: 'Scoped tokens', side: 'API tokens and MCP' },
   mcp: { title: 'MCP connector', side: 'OAuth sign-in for Claude &amp; ChatGPT (MCP)' },
   trainers: { title: 'Trainers', side: 'Studios, sharing &amp; consent (TRAINERS)' },
   shared: { title: 'Community', side: 'The shared library (LIBRARY)' },
->>>>>>> v1.4.6
   admin: { title: 'Admin', side: 'Users, invites, audit log, Coach' }
 }
 

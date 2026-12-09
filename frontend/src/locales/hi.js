@@ -4010,7 +4010,6 @@ export default {
   "Your webhooks stop sending while Integrations is off. They stay set up.": "\"इंटीग्रेशन\" बंद रहने तक आपके Webhook कुछ नहीं भेजते। वे सेट रहते हैं।",
   "{0} of {1} modules on.": "{1} में से {0} मॉड्यूल चालू।",
   "{0} stops syncing while Health is off. Nothing is disconnected, and it catches up once Health is back.": "\"सेहत\" बंद रहने तक {0} सिंक नहीं करता। कुछ भी डिस्कनेक्ट नहीं होता, और \"सेहत\" लौटते ही सब पकड़ लेता है।",
-<<<<<<< HEAD
   "ABC": "ABC",
   "ABCD": "ABCD",
   "At Home": "घर पर",
@@ -4025,7 +4024,6 @@ export default {
   "Change this exercise": "यह अभ्यास बदलें",
   "What do you want instead? A name, equipment or a movement (optional)": "इसकी जगह क्या चाहिए? नाम, उपकरण या गति (वैकल्पिक)",
   "Pick the exercise I want": "मेरा चाहा हुआ अभ्यास चुनें",
-=======
   "Screen orientation": "स्क्रीन की दिशा",
   "Only for openGym. Your phone’s auto-rotate stays as it is.": "सिर्फ़ openGym के लिए। फ़ोन का ऑटो-रोटेट जैसा है वैसा ही रहता है।",
   "Follow phone": "फ़ोन जैसा",
@@ -6079,5 +6077,4 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "यह आपका है। फ़ोन के ऐप में चुनें: सेटिंग्स, दिखावट और होम, ऐप आइकन।",
   "Yours. Settings, Look & Home, App icon.": "यह आपका है। सेटिंग्स, दिखावट और होम, ऐप आइकन।",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym की एक छोटी बहन है। खाना, सप्लीमेंट और शरीर का वज़न, openGym की तरह आपके अपने सर्वर पर, बिना विज्ञापन और बिना किसी के झाँके। यह प्राइवेट बीटा में है, और आप जल्दी आए हैं।",
->>>>>>> v1.4.6
 }

@@ -43,16 +43,9 @@ export function probeMarks(probe) {
   return { s: id => mark('s', id), e: id => mark('e', id), h: id => mark('h', id) }
 }
 
-<<<<<<< HEAD
 // The app icon (frontend/resources/icon.svg), drawn small: the lime dumbbell on its dark tile.
 export const LOGO_SVG = '<svg class="logo-mark" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#7c5cff"/>'
   + '<g fill="#ffffff"><rect x="80" y="242" width="352" height="28"/><rect x="80" y="199" width="36" height="114"/>'
-=======
-// The logo's mark (assets/logo/opengym-mark.svg): five plain rectangles in brand green, beside "open"
-// plus "Gym" in brand green, the light lockup of assets/logo/opengym-logo-light.svg.
-export const LOGO_SVG = '<svg class="logo-mark" viewBox="80 169 352 174" aria-hidden="true">'
-  + '<g fill="#a3e635"><rect x="80" y="242" width="352" height="28"/><rect x="80" y="199" width="36" height="114"/>'
->>>>>>> v1.4.6
   + '<rect x="131" y="169" width="47" height="174"/><rect x="334" y="169" width="47" height="174"/>'
   + '<rect x="396" y="199" width="36" height="114"/></g></svg>'
 
@@ -159,11 +152,7 @@ export function printShell({ title, kicker = '', facts = [], owner = '', date, b
 ${css}</style></head>
 <body><div class="doc">
   <header class="mast keep">
-<<<<<<< HEAD
     <div class="mast-top"><div class="brand">${LOGO_SVG}<span>CorpoFit AI</span></div><div class="mast-meta">${meta}</div></div>
-=======
-    <div class="mast-top"><div class="brand">${LOGO_SVG}<span>open<span class="g">Gym</span></span></div><div class="mast-meta">${meta}</div></div>
->>>>>>> v1.4.6
     ${kicker ? `<div class="kicker">${esc(kicker)}</div>` : ''}
     <h1>${esc(title)}</h1>
     ${factLine ? `<div class="facts">${factLine}</div>` : ''}

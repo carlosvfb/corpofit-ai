@@ -6028,4 +6028,18 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "Milikmu. Pilih di aplikasi di ponselmu: Pengaturan, Tampilan & Beranda, Ikon aplikasi.",
   "Yours. Settings, Look & Home, App icon.": "Milikmu. Pengaturan, Tampilan & Beranda, Ikon aplikasi.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym punya adik perempuan. Makanan, suplemen, dan berat badan, di servermu sendiri seperti openGym, tanpa iklan dan tanpa ada yang mengintip. Masih beta privat, dan kamu datang lebih awal.",
+  "ABC": "ABC",
+  "ABCD": "ABCD",
+  "At Home": "Di Rumah",
+  "Glutes & Legs": "Bokong & Kaki",
+  "Chest and triceps, back and biceps, legs and shoulders.": "Dada dan triceps, punggung dan biceps, kaki dan bahu.",
+  "Four days: chest, back, legs, then shoulders and abs.": "Empat hari: dada, punggung, kaki, lalu bahu dan perut.",
+  "No equipment needed: your body weight, three sessions.": "Tanpa alat: berat badanmu sendiri, tiga sesi.",
+  "Four days built around glutes, with legs and upper body in between.": "Empat hari berfokus pada bokong, dengan kaki dan tubuh bagian atas di sela-selanya.",
+  "CorpoFit AI": "CorpoFit AI",
+  "Pick up to 3. The first one you pick is the main goal.": "Pilih hingga 3. Yang pertama kamu pilih adalah tujuan utama.",
+  "Main goal": "Tujuan utama",
+  "Change this exercise": "Ganti latihan ini",
+  "What do you want instead? A name, equipment or a movement (optional)": "Kamu ingin apa sebagai gantinya? Nama, alat, atau gerakan (opsional)",
+  "Pick the exercise I want": "Pilih latihan yang kuinginkan"
 };

@@ -612,11 +612,7 @@
 				INFOPLIST_FILE = App/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-<<<<<<< HEAD
 				MARKETING_VERSION = 1.0.0;
-=======
-				MARKETING_VERSION = 1.4.6;
->>>>>>> v1.4.6
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"-weak_framework",
@@ -645,11 +641,7 @@
 				INFOPLIST_FILE = App/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-<<<<<<< HEAD
 				MARKETING_VERSION = 1.0.0;
-=======
-				MARKETING_VERSION = 1.4.6;
->>>>>>> v1.4.6
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"-weak_framework",

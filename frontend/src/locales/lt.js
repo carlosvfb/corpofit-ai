@@ -6059,4 +6059,18 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "Ji tavo. Pasirink ją programėlėje telefone: Nustatymai, Išvaizda ir namai, Programėlės piktograma.",
   "Yours. Settings, Look & Home, App icon.": "Ji tavo. Nustatymai, Išvaizda ir namai, Programėlės piktograma.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym turi mažąją sesę. Maistas, papildai ir kūno svoris, tavo paties serveryje kaip openGym, be reklamų ir be smalsių akių. Ji privačioje beta versijoje, o tu čia anksti.",
+  "ABC": "ABC",
+  "ABCD": "ABCD",
+  "At Home": "Namuose",
+  "Glutes & Legs": "Sėdmenys ir kojos",
+  "Chest and triceps, back and biceps, legs and shoulders.": "Krūtinė ir tricepsai, nugara ir bicepsai, kojos ir pečiai.",
+  "Four days: chest, back, legs, then shoulders and abs.": "Keturios dienos: krūtinė, nugara, kojos, tada pečiai ir pilvas.",
+  "No equipment needed: your body weight, three sessions.": "Jokios įrangos: tavo paties svoris, trys treniruotės.",
+  "Four days built around glutes, with legs and upper body in between.": "Keturios dienos, orientuotos į sėdmenis, su kojomis ir viršutine kūno dalimi pertraukose.",
+  "CorpoFit AI": "CorpoFit AI",
+  "Pick up to 3. The first one you pick is the main goal.": "Pasirink iki 3. Pirmasis pasirinktas yra pagrindinis tikslas.",
+  "Main goal": "Pagrindinis tikslas",
+  "Change this exercise": "Pakeisti šį pratimą",
+  "What do you want instead? A name, equipment or a movement (optional)": "Ko nori vietoj jo? Pavadinimo, įrangos ar judesio (nebūtina)",
+  "Pick the exercise I want": "Pasirinkti noriu pratimą"
 }

@@ -4057,7 +4057,6 @@ export default {
   "Your webhooks stop sending while Integrations is off. They stay set up.": "Dina webhooks skickar inget medan ”Integrationer” är av. De förblir inställda.",
   "{0} of {1} modules on.": "{0} av {1} moduler på.",
   "{0} stops syncing while Health is off. Nothing is disconnected, and it catches up once Health is back.": "{0} slutar synka medan ”Hälsa” är av. Inget kopplas bort, och allt kommer ikapp när ”Hälsa” är tillbaka.",
-<<<<<<< HEAD
   "ABC": "ABC",
   "ABCD": "ABCD",
   "At Home": "Hemma",
@@ -4072,7 +4071,6 @@ export default {
   "Change this exercise": "Byt den här övningen",
   "What do you want instead? A name, equipment or a movement (optional)": "Vad vill du ha istället? Ett namn, redskap eller en rörelse (valfritt)",
   "Pick the exercise I want": "Välj övningen jag vill ha",
-=======
   "Screen orientation": "Skärmorientering",
   "Only for openGym. Your phone’s auto-rotate stays as it is.": "Bara för openGym. Telefonens autorotering förblir som den är.",
   "Follow phone": "Som telefonen",
@@ -6126,5 +6124,4 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "Den är din. Välj den i appen på telefonen: Inställningar, Utseende och Hem, Appikon.",
   "Yours. Settings, Look & Home, App icon.": "Den är din. Inställningar, Utseende och Hem, Appikon.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym har fått en lillasyster. Mat, kosttillskott och kroppsvikt, på din egen server precis som openGym, utan reklam och utan att någon läser med. Den är i privat beta, och du är tidigt ute.",
->>>>>>> v1.4.6
 }

@@ -18,70 +18,10 @@ export { AWAY_PLANS }
 const PLANS = STARTER_PLANS
 const PPL = PLANS.ppl.routines
 
-<<<<<<< HEAD
-const UPPER_LOWER = [
-  ['upper-a', 'Upper A', 'barbell', [['0025', 3, 8], ['2330', 3, 10], ['0047', 2, 10], ['1323', 2, 10], ['0334', 2, 12], ['0241', 2, 12], ['0031', 2, 12]]],
-  ['lower-a', 'Lower A', 'legs', [['0043', 3, 8], ['0085', 3, 8], ['0739', 2, 10], ['0586', 2, 12], ['0605', 3, 15]]],
-  ['upper-b', 'Upper B', 'barbell', [['0047', 3, 8], ['0027', 3, 8], ['0426', 2, 10], ['2330', 2, 10], ['0334', 2, 12], ['0241', 2, 12], ['0313', 2, 12]]],
-  ['lower-b', 'Lower B', 'legs', [['0739', 3, 10], ['0085', 2, 10], ['0585', 2, 12], ['0586', 3, 12], ['0605', 3, 15]]]
-]
-
-const FULL_BODY = [
-  ['fb-a', 'Full Body A', 'figureStrength', [['0043', 3, 8], ['0025', 3, 8], ['2330', 3, 10], ['0586', 3, 12], ['0334', 2, 12], ['0031', 2, 12]]],
-  ['fb-b', 'Full Body B', 'figureStrength', [['0085', 3, 8], ['0047', 3, 10], ['1323', 3, 10], ['0585', 3, 12], ['0334', 2, 12], ['0241', 2, 12]]],
-  ['fb-c', 'Full Body C', 'figureStrength', [['0739', 3, 10], ['0025', 2, 10], ['0027', 3, 10], ['0426', 2, 10], ['0586', 3, 12], ['0605', 3, 15]]]
-]
-
-const FIVE_BY_FIVE = [
-  ['5x5-a', '5×5 A', 'barbell', [['0043', 5, 5], ['0025', 5, 5], ['0027', 5, 5]]],
-  ['5x5-b', '5×5 B', 'barbell', [['0085', 5, 5], ['0426', 5, 5], ['2330', 5, 5]]],
-  ['5x5-c', '5×5 C', 'barbell', [['0739', 5, 5], ['0047', 5, 5], ['1323', 5, 5]]]
-]
-
-const ABC = [
-  ['abc-a', 'ABC A: Chest and Triceps', 'barbell', [['0025', 4, 8], ['0314', 3, 10], ['0308', 3, 12], ['0241', 3, 12], ['0060', 3, 10]]],
-  ['abc-b', 'ABC B: Back and Biceps', 'pullup', [['2330', 4, 10], ['0027', 4, 8], ['1323', 3, 10], ['0383', 3, 12], ['0031', 3, 10], ['0313', 3, 12]]],
-  ['abc-c', 'ABC C: Legs and Shoulders', 'legs', [['0043', 4, 8], ['0739', 3, 10], ['0085', 3, 10], ['0586', 3, 12], ['0605', 4, 15], ['0405', 3, 10], ['0334', 3, 12]]]
-]
-
-const ABCD = [
-  ['abcd-a', 'ABCD A: Chest and Triceps', 'barbell', [['0025', 4, 8], ['0314', 3, 10], ['0308', 3, 12], ['0241', 3, 12], ['0060', 3, 10]]],
-  ['abcd-b', 'ABCD B: Back and Biceps', 'pullup', [['2330', 4, 10], ['0027', 4, 8], ['1323', 3, 10], ['0031', 3, 10], ['0313', 3, 12]]],
-  ['abcd-c', 'ABCD C: Legs', 'legs', [['0043', 4, 8], ['0739', 3, 10], ['0085', 3, 10], ['0585', 3, 12], ['0586', 3, 12], ['0605', 4, 15]]],
-  ['abcd-d', 'ABCD D: Shoulders and Abs', 'figureStrength', [['0405', 4, 10], ['0334', 4, 12], ['0383', 3, 12], ['0472', 3, 12], ['0274', 3, 15]]]
-]
-
-// Body weight only: nothing to buy, nothing to rack.
-const AT_HOME = [
-  ['home-a', 'Home A', 'figureStrength', [['1197', 3, 15], ['0662', 3, 12], ['2471', 3, 15], ['0276', 3, 12]]],
-  ['home-b', 'Home B', 'figureStrength', [['0612', 3, 12], ['0813', 3, 12], ['2072', 3, 15], ['0274', 3, 15]]],
-  ['home-c', 'Home C', 'figureStrength', [['0781', 3, 12], ['0662', 3, 10], ['10345', 3, 15], ['0276', 3, 12]]]
-]
-
-const GLUTES = [
-  ['glutes-a', 'Glutes A', 'legs', [['1060', 4, 10], ['0085', 3, 10], ['0336', 3, 10], ['0196', 3, 12], ['0597', 3, 15]]],
-  ['glutes-upper', 'Upper Body', 'figureStrength', [['2330', 3, 10], ['1323', 3, 10], ['0405', 3, 10], ['0334', 3, 12], ['0241', 3, 12]]],
-  ['glutes-b', 'Glutes B', 'legs', [['0739', 4, 12], ['3691', 3, 10], ['2146', 3, 12], ['0586', 3, 12], ['0605', 3, 15]]],
-  ['glutes-c', 'Glutes C', 'legs', [['1409', 3, 12], ['0431', 3, 10], ['0791', 3, 15], ['0585', 3, 12]]]
-]
-
-// [weekday, routineKey] — weekday is a DAYN index, so 1 is Monday. Fixed weeks only: every
-// plan repeats the same seven days, which is all the weekly plan model can represent.
-const PLANS = {
-  ppl: { routines: PPL, schedule: [[1, 'push'], [3, 'pull'], [5, 'legs']] },
-  'upper-lower': { routines: UPPER_LOWER, schedule: [[1, 'upper-a'], [2, 'lower-a'], [4, 'upper-b'], [5, 'lower-b']] },
-  'full-body': { routines: FULL_BODY, schedule: [[1, 'fb-a'], [3, 'fb-b'], [5, 'fb-c']] },
-  '5x5': { routines: FIVE_BY_FIVE, schedule: [[1, '5x5-a'], [3, '5x5-b'], [5, '5x5-c']] },
-  abc: { routines: ABC, schedule: [[1, 'abc-a'], [3, 'abc-b'], [5, 'abc-c']] },
-  abcd: { routines: ABCD, schedule: [[1, 'abcd-a'], [2, 'abcd-b'], [4, 'abcd-c'], [5, 'abcd-d']] },
-  home: { routines: AT_HOME, schedule: [[1, 'home-a'], [3, 'home-b'], [5, 'home-c']] },
-  glutes: { routines: GLUTES, schedule: [[1, 'glutes-a'], [2, 'glutes-upper'], [4, 'glutes-b'], [5, 'glutes-c']] }
-=======
 // One catalogue line as a routine entry: reps by default, seconds when the line says 'time'.
 export function starterEntry([id, sets, amount, mode]) {
   if (mode === 'time') return { ...defaultConfig(id, 'time'), id, sets, sec: amount, weight: 0 }
   return { id, sets, reps: amount, weight: 0 }
->>>>>>> v1.4.6
 }
 
 const build = routines =>

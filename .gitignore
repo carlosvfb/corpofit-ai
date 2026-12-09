@@ -48,13 +48,11 @@ assets/tee/
 assets/bmc-cover*
 # scripts/pdf/render-samples.mjs output (npm run pdf:check)
 frontend/pdf-samples/
-<<<<<<< HEAD
 .neon
 .env.local
 
 # Mídias de exercício (Gym visual): licença própria, nunca no repositório (LICENSES_AND_ATTRIBUTIONS.md)
 catalogue/media/
-=======
 
 # SwiftPM build output of the WatchCore package
 frontend/ios/App/WatchCore/.build/
@@ -63,4 +61,3 @@ frontend/ios/App/WatchCore/.build/
 /dist/
 .wrangler/
 .taste-skill/
->>>>>>> v1.4.6

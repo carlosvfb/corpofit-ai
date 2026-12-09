@@ -105,7 +105,6 @@ const ALLOW_GUEST = !/^(0|false|no|off)$/i.test(process.env.ALLOW_GUEST || '');
 // every account that opts in, so an instance has to ask for it. While it is off every password
 // route answers 404 and the app shows none of it; hashes already stored stay where they are.
 const PASSWORD_LOGIN = /^(1|true|yes|on)$/i.test(process.env.PASSWORD_LOGIN || '');
-<<<<<<< HEAD
 // CorpoFit AI SaaS mode (api/saas/): plans, Asaas billing, plan-limited AI and the finance admin, on top
 // of everything above. Off unless SAAS_MODE=1, and then the server is openGym exactly as it was:
 // nothing of api/saas is even imported. It needs DATABASE_URL (PostgreSQL). Accounts, passwords
@@ -123,7 +122,6 @@ const every = (fn, ms) => (SERVERLESS ? { unref() {} } : setInterval(fn, ms));
 const background = p => { const c = context(); if (c) c.pending.push(p); return p; };
 // What every serverless request loads from PostgreSQL besides the signed-in profile's own files.
 const GLOBAL_SCOPE = { exact: ['db.json', 'coach.json', 'vapid.json', 'ephemeral.json'], like: [] };
-=======
 // Trainers, gym leads and studios (docs/TRAINERS.md). Off by default: with it off every
 // /api/sharing, /api/trainer and /api/admin/gyms route answers 404 and the app shows nothing.
 const TRAINERS = /^(1|true|yes|on)$/i.test(process.env.TRAINERS || '');
@@ -141,7 +139,6 @@ const LIBRARY = libraryConfig(process.env);
 const OIDC = oidcConfig(process.env, { origin: ORIGIN });
 for (const p of OIDC.problems) console.warn('OIDC is off:', p);
 let oidcApi = null;   // the routes and helpers, made once everything they need exists (below)
->>>>>>> v1.4.6
 // The language the sign-in screen, and every profile that never picked one, starts in (#303) —
 // for an instance whose people share a language. Only a tag's shape is checked here; the app
 // matches it against the languages it has and ignores one it does not know. Unset, it is left
@@ -456,14 +453,13 @@ const restKey = (userId, deviceId) => `${userId}:${deviceId || ''}`;
 // devices they train with. Each request with a new id used to leave another hour-long timer (and
 // its push to every id-less subscription) behind, without limit; past this many, the oldest goes.
 const MAX_REST_TIMERS_PER_USER = 5;
-<<<<<<< HEAD
-function scheduleRestTimerServerless(userId, deviceId, sec, lang) {
+function scheduleRestTimerServerless(userId, deviceId, sec, lang, next = null) {
   const k = restKey(userId, deviceId);
   const token = crypto.randomBytes(8).toString('hex');
   const mine = Object.keys(restPending).filter(x => x.startsWith(userId + ':'));
   for (const old of mine.slice(0, Math.max(0, mine.length - MAX_REST_TIMERS_PER_USER + 1))) delete restPending[old];
   delete restPending[k];
-  restPending[k] = { token, lang: lang || null, deviceId: deviceId || null };
+  restPending[k] = { token, lang: lang || null, deviceId: deviceId || null, next };
   detach((async () => {
     await sleep(sec * 1000);
     // A fresh, short transaction of its own: has this timer been replaced or cancelled meanwhile?
@@ -471,15 +467,12 @@ function scheduleRestTimerServerless(userId, deviceId, sec, lang) {
       const cur = restPending[k];
       if (!cur || cur.token !== token) return;
       delete restPending[k];
-      await sendPush(userId, restTimerPush(cur.lang), cur.deviceId || undefined);
+      await sendPush(userId, restTimerPush(cur.lang, cur.next), cur.deviceId || undefined);
     });
   })());
 }
-function scheduleRestTimer(userId, deviceId, sec, lang) {
-  if (SERVERLESS) return scheduleRestTimerServerless(userId, deviceId, sec, lang);
-=======
 function scheduleRestTimer(userId, deviceId, sec, lang, next = null) {
->>>>>>> v1.4.6
+  if (SERVERLESS) return scheduleRestTimerServerless(userId, deviceId, sec, lang, next);
   const k = restKey(userId, deviceId);
   const t = restTimers.get(k);
   if (t) clearTimeout(t);
@@ -930,19 +923,15 @@ const clearCookie = COOKIE === LEGACY_COOKIE
 // any site sign a visitor into the attacker's account and collect what they log (login CSRF).
 // The watch relay's two routes for the watch are the same kind: the code in the body, or a watch
 // token in the Authorization header, which no browser attaches on its own.
-<<<<<<< HEAD
 // The Asaas webhook is called by a server, never a browser: it answers to the token in its
 // asaas-access-token header, which no page can attach.
-const CSRF_EXEMPT = new Set(['POST /api/access/check', 'POST /api/pair/redeem', 'POST /api/watch/redeem', 'POST /api/watch/box', 'POST /api/webhooks/asaas']);
-=======
 // The phone's OIDC redeem is the same kind as pair/redeem: a one-time code and the verifier only
 // the app holds, in the body; the token comes back in the body, never as a cookie.
 // A scoped token's write (tokens.js) is the same kind as the watch's: the token in the
 // Authorization header is the only credential the route reads, and no browser attaches one.
 // The connector's OAuth registration and token exchange (oauth.js) are called by the assistant's
 // own server: the code and verifier in the body are the credential, and no cookie is read.
-const CSRF_EXEMPT = new Set(['POST /api/oauth/register', 'POST /api/oauth/token', 'POST /api/oauth/revoke', 'POST /api/pair/redeem', 'POST /api/watch/redeem', 'POST /api/watch/box', 'POST /api/oidc/app/redeem', 'PUT /api/token/data']);
->>>>>>> v1.4.6
+const CSRF_EXEMPT = new Set(['POST /api/access/check', 'POST /api/pair/redeem', 'POST /api/watch/redeem', 'POST /api/watch/box', 'POST /api/webhooks/asaas', 'POST /api/oauth/register', 'POST /api/oauth/token', 'POST /api/oauth/revoke', 'POST /api/oidc/app/redeem', 'PUT /api/token/data']);
 // The routes that answer to the credential in the body and never to a Bearer. No Bearer is the
 // credential that acts there, so none buys the shortcut below: any valid token would do, the
 // attacker's own included.
@@ -1564,16 +1553,12 @@ function loginTarget(body) {
 }
 const acctKey = u => 'acct:' + u.id;
 const passkeyCount = u => db.creds.filter(c => c.userId === u.id).length;
-<<<<<<< HEAD
-const publicUser = u => ({ id: u.id, name: u.name, admin: isAdmin(u), ...(isOwner(u) ? { owner: true } : {}), ...(u.avatar ? { avatar: u.avatar } : {}) });
-const avatars = createAvatarStore(DATA);
-=======
-const publicUser = u => ({ id: u.id, name: u.name, admin: isAdmin(u), ...(isOwner(u) ? { owner: true } : {}), ...(oidcWayIn(u) ? { oidc: true } : {}) });
+const publicUser = u => ({ id: u.id, name: u.name, admin: isAdmin(u), ...(isOwner(u) ? { owner: true } : {}), ...(u.avatar ? { avatar: u.avatar } : {}), ...(oidcWayIn(u) ? { oidc: true } : {}) });
 // A linked provider identity is a way in while the provider is configured (and the same issuer).
 const oidcWayIn = u => !!(OIDC.enabled && u?.oidc && String(u.oidc.iss || '').replace(/\/+$/, '') === OIDC.issuer);
 // The ways in besides passkeys, for "never remove the last one".
 const otherWaysIn = u => (passwordWayIn(u) ? 1 : 0) + (oidcWayIn(u) ? 1 : 0);
->>>>>>> v1.4.6
+const avatars = createAvatarStore(DATA);
 const POLICY_ERRORS = {
   'too-short': `the password needs at least ${MIN_LENGTH} characters`,
   'too-long': `the password can have at most ${MAX_LENGTH} characters`,
@@ -2626,7 +2611,6 @@ function dataWritable() {
   return ok;
 }
 
-<<<<<<< HEAD
 // CorpoFit AI SaaS layer (api/saas/): loaded only with SAAS_MODE=1, so a plain openGym never imports it.
 const saas = SAAS_MODE
   ? await (await import('./saas/index.js')).createSaas({
@@ -2637,7 +2621,6 @@ const saas = SAAS_MODE
     readState: async id => { if (storage) await storage.hydrate({ exact: [path.basename(stateFile(id))] }); return readState(id); }
   })
   : null;
-=======
 // The trainer feature's routes (docs/TRAINERS.md): roles and consent (trainers/routes.js) and the
 // dashboard on top of it (trainers/dashboard-routes.js), sharing one guard and one sharing log.
 const NUTRITION = nutritionSourceFrom(process.env);
@@ -2818,7 +2801,6 @@ function oauthRoutes() {
     }
   };
 }
->>>>>>> v1.4.6
 
 const routes = {
   // 503 rather than a flag in a 200: the container healthcheck is `wget --spider`, which reads
@@ -2860,11 +2842,9 @@ const routes = {
       signed_in: !!readSession(req),
       // Only when on, so an instance without passwords answers exactly as it did before (#118).
       ...(PASSWORD_LOGIN ? { password_login: true } : {}),
-<<<<<<< HEAD
       ...(googleEnabled() ? { google_login: true } : {}),
       // Public: the sign-in and the public pages need it before anyone is signed in.
       ...(SAAS_MODE ? { saas: { enabled: true, brand: process.env.BRAND_NAME || 'CorpoFit AI', sourceCodeUrl: process.env.SOURCE_CODE_URL || null, supportEmail: process.env.SUPPORT_EMAIL || null } } : {}),
-=======
       // Scoped tokens (Settings → API tokens), and whether /mcp is served beside the app: for a
       // signed-in profile only, which is who can make one, so a stranger's answer stays as it was.
       // PUT /api/data takes a gzipped body (readBody, #1489). For a session only, which is who
@@ -2873,7 +2853,6 @@ const routes = {
       ...(API_TOKENS && readSession(req) ? { api_tokens: true, ...(MCP_ON ? { mcp: true } : {}) } : {}),
       // Public like the flags above: the sign-in screen draws its provider button from it.
       ...(oidcApi ? { oidc: { label: OIDC.label, ...(OIDC.only ? { only: true } : {}) } } : {}),
->>>>>>> v1.4.6
       // Public: the sign-in screen is the first thing that reads it.
       ...(DEFAULT_LANG ? { default_lang: DEFAULT_LANG } : {}),
       // Public like the two flags above: the caps are not a secret, and the absence of the

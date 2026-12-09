@@ -1,9 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-<<<<<<< HEAD
 import ShareWithTrainer from '../saas/ShareWithTrainer.jsx'
-=======
 import { scrollToTop } from '../lib/scroll-top.js'
->>>>>>> v1.4.6
 import { useNavigate } from 'react-router-dom'
 import { useStore } from '../store/useStore.js'
 import { countedS } from '../lib/counted-log.js'

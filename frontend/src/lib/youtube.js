@@ -1,9 +1,6 @@
-<<<<<<< HEAD
 import { getLang, exerciseNameTranslated } from './i18n-core.js'
-=======
 // openGym Offline (lib/build-caps.js) has no network: no player, no search, no links to embed.
 import { offlineBuild } from './build-caps.js'
->>>>>>> v1.4.6
 
 // Only a video ID crosses into the iframe URL; never embed an arbitrary exercise link.
 export function youtubeId(value) {
@@ -42,17 +39,12 @@ const HOW_TO = {
   ko: '올바른 자세', zh: '正确做法'
 }
 export function youtubeSearchUrl(ex) {
-<<<<<<< HEAD
-  if (!ex || ex.missing) return null
+  if (!ex || ex.missing || offlineBuild()) return null
   const clean = s => String(s || '').replace(/\s+/g, ' ').trim().slice(0, 100)
   const lang = getLang()
   const howTo = HOW_TO[String(lang).split('-')[0]]
   const local = howTo && clean(exerciseNameTranslated(ex))
   const name = local || clean(ex?.n)
-=======
-  if (!ex || ex.missing || offlineBuild()) return null
-  const name = String(ex?.n || '').replace(/\s+/g, ' ').trim().slice(0, 100)
->>>>>>> v1.4.6
   if (!name) return null
   const q = encodeURIComponent(name + ' ' + (local ? howTo : 'form')).replace(/%20/g, '+')
   return 'https://www.youtube.com/results?search_query=' + q + (local ? '&hl=' + encodeURIComponent(lang) : '')

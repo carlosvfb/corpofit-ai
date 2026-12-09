@@ -4,11 +4,19 @@ Newest first. Each release is a `## vX.Y.Z (YYYY-MM-DD)` section, and the releas
 GitHub and GitLab are that section, word for word. New work goes under `## Unreleased` until the
 tag. Write it for the people using the app: what changed for them, short, no em dashes.
 
-<<<<<<< HEAD
+## v1.1.0 (2026-12-09)
+
+**CorpoFit AI 1.1.** Traz para o CorpoFit AI tudo o que o openGym lançou nas versões 1.4.5 e 1.4.6, sem perder o que é nosso (academias, personais, recepção, mensalidades, evolução por frequência, login com Google).
+
+- Foto de perfil escolhida no próprio app, com recorte redondo; a foto do Google ou enviada na conta continua valendo quando nenhuma foi escolhida.
+- Treinos para fora da academia: sem equipamento, só halteres, elásticos e quarto de hotel, ao lado dos planos ABC, ABCD, Em casa e Glúteos.
+- Coach: tentativas automáticas quando a conexão cai, respostas em tempo real e modelos locais melhor atendidos.
+- Novidades da versão depois de cada atualização, aquecimento personalizado, estatísticas e regras de peso corporal mais consistentes.
+- Sete novos idiomas: tcheco, dinamarquês, persa, indonésio, japonês, lituano e vietnamita.
+
 ## v1.0.0 (2026-11-12)
 
 **CorpoFit AI 1.0.** A versão numerada do CorpoFit AI começa aqui: treinos com IA, academias, personais, recepção, mensalidades, aparelhos, acesso por catraca, entrada com Google e prazo das fichas. Feito a partir do openGym 1.4.4 (AGPL-3.0), com o código-fonte desta versão em https://github.com/carlosvfb/corpofit-ai.
-=======
 ## v1.4.6 (2026-11-30)
 
 - Advent calendar: a present every Saturday. On 5 December openGym's little sister, openNutrition, says hello, with the way to the openGym Discord, where its news lands in #announcements. On the 12th the Christmas 2026 app icon, only for whoever opens that door, and theirs to keep. On the 19th the festive flame for your streak, a flame in a Santa hat. Door 24 is a thank-you to everyone who helped openGym along this year.
@@ -656,7 +664,6 @@ tag. Write it for the people using the app: what changed for them, short, no em 
 - Coach: longer answers before a cut, and a cut lands on a sentence or a word (thanks @maliv2 in #937).
 - Coach: "swap it for what you suggested" finds what was suggested, and a clear request is acted on even without a stall (thanks @joshiparth1000 in #819).
 - Italian: every exercise has its steps in Italian now, a few app texts read more naturally, and the Android rest channels and the iPhone's camera and microphone prompts speak Italian too (#513, #517, thanks @casungo).
->>>>>>> v1.4.6
 
 ## v1.4.4 (2026-11-03)
 

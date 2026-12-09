@@ -44,11 +44,6 @@ export function mixColor(a, b, p) {
   return `rgb(${ch(0)}, ${ch(1)}, ${ch(2)})`
 }
 
-<<<<<<< HEAD
-export function cardPalette(style, acc = '#7c5cff') {
-  const light = style === 'light'
-  const a = parseColor(acc) ? acc : '#7c5cff'
-=======
 // The accent as words on a light card: the accent darkened by 38 %, as before, while that reads at
 // 4.5:1 on the card's page and tiles; a lighter accent (the brand's #a3e635, a yellow, a pastel of
 // the user's own) keeps going down its own hue until it does (lib/accent.js inkIn, 1.4.5).
@@ -60,10 +55,9 @@ export function accTextOnLight(a) {
   return hex ? inkIn(hex, 'light') : mixed
 }
 
-export function cardPalette(style, acc = BRAND.green) {
+export function cardPalette(style, acc = '#7c5cff') {
   const light = style === 'light'
-  const a = parseColor(acc) ? acc : BRAND.green
->>>>>>> v1.4.6
+  const a = parseColor(acc) ? acc : '#7c5cff'
   return light
     ? { bg: '#f2f2f7', surface: '#ffffff', tile: '#f2f2f7', label: '#000000', label2: '#6c6c70', acc: a, accText: accTextOnLight(a), sep: '#e5e5ea', light: true }
     : { bg: '#000000', surface: '#1c1c1e', tile: '#2c2c2e', label: '#ffffff', label2: '#98989f', acc: a, accText: a, sep: '#38383a', light: false }
@@ -73,7 +67,7 @@ export function cardPalette(style, acc = BRAND.green) {
 // corners and these exact proportions: the logo is not ours to restyle per card.
 const MARK = [[-176, -14, 352, 28], [-176, -57, 36, 114], [-125, -87, 47, 174], [78, -87, 47, 174], [140, -57, 36, 114]]
 export const MARK_ASPECT = 352 / 174
-export const BRAND = { green: '#a3e635', ink: '#0c0e12', light: '#eef1f6', dark: '#12151b' }
+export const BRAND = { green: '#7c5cff', ink: '#0c0e12', light: '#eef1f6', dark: '#12151b' }
 
 /** The logo mark, `h` high, its left edge at x, centred on y. */
 export function drawMark(ctx, x, y, h, color = BRAND.green) {
@@ -100,14 +94,8 @@ function contrast(a, b) {
 }
 
 /**
-<<<<<<< HEAD
- * The footer every card ends with: the mark, "CorpoFit AI" with "AI" in the accent, and the site at
- * the other end. `y` is the text's baseline. Drawn left to right whatever the language: it is a
- * logo, and a logo does not mirror.
-=======
  * On a coloured card where the brand green can't be seen (a green or yellow one), the logo sits on
  * its own dark badge. White and pale grey paper keep the official light logo, as in assets/logo.
->>>>>>> v1.4.6
  */
 export function brandNeedsBadge(bg) {
   const c = parseColor(bg || '#000') || [0, 0, 0]
@@ -132,35 +120,27 @@ export function drawBrand(ctx, { x, y, width, colors, family, size = 40, badge: 
   const onDark = badge || !colors.light
   ctx.direction = 'ltr'
   ctx.textAlign = 'left'
-<<<<<<< HEAD
   ctx.font = `800 ${size}px ${family}`
-  ctx.fillStyle = colors.label
+  // The CorpoFit AI lockup: its mark and "CorpoFit AI" with "AI" in the accent. On a card with no paper of its own
+  // (`badge: true`) it sits on a dark pill so it reads over a photo.
+  const mh = size * 0.78
+  const textW = ctx.measureText('CorpoFit AI').width
+  let lx = x
+  if (forceBadge) {
+    const padX = size * 0.5, padY = size * 0.28
+    const w = mh * MARK_ASPECT + size * 0.4 + textW
+    ctx.fillStyle = BRAND.ink
+    roundRect(ctx, x, y - size * 0.36 - markH / 2 - padY, w + padX * 2, markH + padY * 2, (markH + padY * 2) / 2)
+    ctx.fill()
+    lx = x + padX
+  }
+  drawMark(ctx, lx, y - size * 0.36, mh, colors.acc)
+  let tx = lx + mh * MARK_ASPECT + size * 0.4
+  ctx.fillStyle = forceBadge ? BRAND.light : colors.label
   ctx.fillText('CorpoFit ', tx, y)
   tx += ctx.measureText('CorpoFit ').width
   ctx.fillStyle = colors.accText || colors.acc
   ctx.fillText('AI', tx, y)
-=======
-  ctx.font = `700 ${size}px ${family}`
-  if ('letterSpacing' in ctx) ctx.letterSpacing = `${(-size * 0.036).toFixed(2)}px`
-  const textW = ctx.measureText('openGym').width
-  const lockW = markH * MARK_ASPECT + gap + textW
-  let lx = x
-  if (badge) {
-    const padX = size * 0.5, padY = size * 0.28
-    ctx.fillStyle = BRAND.ink
-    roundRect(ctx, x, y - size * 0.36 - markH / 2 - padY, lockW + padX * 2, markH + padY * 2, (markH + padY * 2) / 2)
-    ctx.fill()
-    lx = x + padX
-  }
-  drawMark(ctx, lx, y - size * 0.36, markH, BRAND.green)
-  let tx = lx + markH * MARK_ASPECT + gap
-  ctx.fillStyle = onDark ? BRAND.light : BRAND.dark
-  ctx.fillText('open', tx, y)
-  tx += ctx.measureText('open').width
-  ctx.fillStyle = BRAND.green
-  ctx.fillText('Gym', tx, y)
-  if ('letterSpacing' in ctx) ctx.letterSpacing = '0px'
->>>>>>> v1.4.6
   ctx.font = `600 ${Math.round(size * 0.72)}px ${family}`
   ctx.fillStyle = colors.label2
   ctx.textAlign = 'right'

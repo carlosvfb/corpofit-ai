@@ -407,16 +407,12 @@ function Shell() {
   // screen settles (lib/tour-offer.js): never over a sheet, a dialog or a workout, never right
   // after a tap, and only once the copy is the account's own.
   const tour = useTour()
-<<<<<<< HEAD
   const tourAsked = useRef(false)
   // Os portais de academia, personal e administração não são o app de treino: nada de tour nem de escolha de módulos por cima deles.
   const inPortal = saasOn(config) && hasOwnNav(loc.pathname)
   const setupDone = authed && ready && !needsMobileOnboarding && !permSteps && !inPortal
-=======
-  const setupDone = authed && ready && !needsMobileOnboarding && !permSteps
   // Google Play: the one-time offer of sharper animations, once set up and not mid-workout.
   useAnimOffer(setupDone && !inWorkout)
->>>>>>> v1.4.6
   // A tapped NFC sticker (components/Nfc.jsx): one that opened the app waits for the setup.
   useNfcTagLinks(setupDone)
   // A friend's routine link (components/RoutineShare.jsx): the same wait for the setup.
@@ -466,8 +462,12 @@ function Shell() {
       {isOn(S, 'coach') && <Route path="/coach/intake" element={<CoachIntake />} />}
       {isOn(S, 'coach') && <Route path="/coach/proposal" element={<Navigate to="/coach" replace />} />}
       {isOn(S, 'coach') && <Route path="/coach/setup" element={<CoachSetup />} />}
-<<<<<<< HEAD
-      <Route path="/admin" element={user?.admin ? <Admin /> : <Navigate to="/home" replace />} />
+      {/* Until boot has asked /api/me, the cached user may be from before an admin grant (or there is
+          none yet): a reload on /admin waits for the answer instead of bouncing to Home. */}
+      <Route path="/admin" element={user?.admin ? <Admin /> : ready ? <Navigate to="/home" replace /> : null} />
+      {/* The dashboard decides for itself once the config is in, so a deep link survives the boot. */}
+      {user && <Route path="/trainer" element={<Trainer />} />}
+      {user && <Route path="/trainer/m/:id" element={<Trainer />} />}
       {(saasOn(config) || !config) && <Route path="/assinatura" element={<Subscription />} />}
       {(saasOn(config) || !config) && <Route path="/academias" element={<Gyms />} />}
       {(saasOn(config) || !config) && <Route path="/meu-personal" element={<Personal />} />}
@@ -484,14 +484,6 @@ function Shell() {
       {(saasOn(config) || !config) && <Route path="/checkout" element={<Checkout />} />}
       {(saasOn(config) || !config) && <Route path="/checkout/:status" element={<CheckoutResult />} />}
       {(saasOn(config) || !config) && <Route path="/admin/financeiro" element={user?.admin ? <AdminFinance /> : <Navigate to="/home" replace />} />}
-=======
-      {/* Until boot has asked /api/me, the cached user may be from before an admin grant (or there is
-          none yet): a reload on /admin waits for the answer instead of bouncing to Home. */}
-      <Route path="/admin" element={user?.admin ? <Admin /> : ready ? <Navigate to="/home" replace /> : null} />
-      {/* The dashboard decides for itself once the config is in, so a deep link survives the boot. */}
-      {user && <Route path="/trainer" element={<Trainer />} />}
-      {user && <Route path="/trainer/m/:id" element={<Trainer />} />}
->>>>>>> v1.4.6
       <Route path="*" element={<Navigate to="/home" replace />} />
     </Routes>
   ))

@@ -4010,7 +4010,6 @@ export default {
   "Your webhooks stop sending while Integrations is off. They stay set up.": "Tus webhooks dejan de enviar mientras «Integraciones» está desactivado. Siguen configurados.",
   "{0} of {1} modules on.": "{0} de {1} módulos activos.",
   "{0} stops syncing while Health is off. Nothing is disconnected, and it catches up once Health is back.": "{0} deja de sincronizar mientras «Salud» está desactivado. No se desconecta nada y se pone al día cuando vuelva «Salud».",
-<<<<<<< HEAD
   "ABC": "ABC",
   "ABCD": "ABCD",
   "At Home": "En casa",
@@ -4025,7 +4024,6 @@ export default {
   "Change this exercise": "Cambiar este ejercicio",
   "What do you want instead? A name, equipment or a movement (optional)": "¿Qué quieres en su lugar? Un nombre, un equipo o un movimiento (opcional)",
   "Pick the exercise I want": "Elegir el ejercicio que quiero",
-=======
   "Screen orientation": "Orientación de pantalla",
   "Only for openGym. Your phone’s auto-rotate stays as it is.": "Solo para openGym. La rotación automática de tu móvil se queda como está.",
   "Follow phone": "Como el móvil",
@@ -6079,5 +6077,4 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "Es tuyo. Elígelo en la app de tu móvil: Ajustes, Aspecto e Inicio, Icono de la app.",
   "Yours. Settings, Look & Home, App icon.": "Es tuyo. Ajustes, Aspecto e Inicio, Icono de la app.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym tiene una hermana pequeña. Comida, suplementos y peso corporal, en tu propio servidor como openGym, sin anuncios y sin nadie mirando. Está en beta privada, y llegas pronto.",
->>>>>>> v1.4.6
 }

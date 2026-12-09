@@ -4010,7 +4010,6 @@ export default {
   "Your webhooks stop sending while Integrations is off. They stay set up.": "“集成”关闭期间，你的 Webhook 不会发送。设置仍然保留。",
   "{0} of {1} modules on.": "已开启 {0}/{1} 个模块。",
   "{0} stops syncing while Health is off. Nothing is disconnected, and it catches up once Health is back.": "“健康”关闭期间，{0} 会停止同步。不会断开任何连接，“健康”重新开启后会自动补上。",
-<<<<<<< HEAD
   "ABC": "ABC",
   "ABCD": "ABCD",
   "At Home": "居家",
@@ -4025,7 +4024,6 @@ export default {
   "Change this exercise": "更换这个动作",
   "What do you want instead? A name, equipment or a movement (optional)": "想换成什么？名称、器材或动作（选填）",
   "Pick the exercise I want": "选择我想要的动作",
-=======
   "Screen orientation": "屏幕方向",
   "Only for openGym. Your phone’s auto-rotate stays as it is.": "只对 openGym 生效，手机的自动旋转保持不变。",
   "Follow phone": "跟随手机",
@@ -6079,5 +6077,4 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "归你了。在手机上的 App 里选择：设置、外观与首页、应用图标。",
   "Yours. Settings, Look & Home, App icon.": "归你了。设置、外观与首页、应用图标。",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym 有了一个妹妹。饮食、补剂和体重，像 openGym 一样放在你自己的服务器上，没有广告，也没人偷看。目前是私密测试版，你来得很早。",
->>>>>>> v1.4.6
 }

@@ -37,11 +37,8 @@ describe('starter plan catalog', () => {
     expect(starterPlanOptions()).toEqual([
       { id: 'ppl', days: 3 }, { id: 'upper-lower', days: 4 },
       { id: 'full-body', days: 3 }, { id: '5x5', days: 3 },
-<<<<<<< HEAD
       { id: 'abc', days: 3 }, { id: 'abcd', days: 4 }, { id: 'home', days: 3 }, { id: 'glutes', days: 4 },
-=======
       { id: 'home-bw', days: 3 }, { id: 'dumbbells', days: 3 }, { id: 'bands', days: 3 }, { id: 'hotel', days: 2 },
->>>>>>> v1.4.6
     ])
     for (const { id, days } of starterPlanOptions()) expect(starterPlanDays(id)).toHaveLength(days)
   })

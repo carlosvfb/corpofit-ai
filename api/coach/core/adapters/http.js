@@ -190,7 +190,6 @@ async function readJson(res) {
   try { return { data: JSON.parse(text), text }; } catch { return { data: null, text }; }
 }
 
-<<<<<<< HEAD
 /* Tokens billed for one answer, whichever provider shape it came in: Anthropic (input_tokens,
  * output_tokens, plus prompt-cache counters), OpenAI chat (prompt_tokens, completion_tokens) or
  * Responses, Gemini (usageMetadata). Null when the provider says nothing; never guessed. */
@@ -203,7 +202,6 @@ export function usageOf(data) {
   return input || output ? { input, output } : null;
 }
 
-=======
 /* Streaming (#1035, after #546). A thinking model can sit silent for minutes before its first
  * word, and on mobile data a carrier NAT, a CDN's idle limit or a locked phone drops a connection
  * that carries no bytes long before the provider is done. A stream keeps bytes flowing, so every
@@ -282,7 +280,6 @@ function answerCharsOf(spec, partial) {
 // the model was thinking, not an endpoint that was never there.
 const WAITED_MS = 20000;
 
->>>>>>> v1.4.6
 export function httpAdapter(spec) {
   const id = spec.id;
   const meta = HTTP_PROVIDERS[id];
@@ -368,13 +365,10 @@ export function httpAdapter(spec) {
       if (!asked) return { code: 1, text: '', stderr: `no model chosen for ${id} (pick one from the list the endpoint serves)` };
       let chosen = substitutes.get(substituteKey(id, base, asked)) || asked;
 
-<<<<<<< HEAD
-      const build = () => spec.body({ model: chosen, prompt, system: [cfg && typeof cfg.systemExtra === 'string' ? cfg.systemExtra : '', system || ''].filter(Boolean).join('\n\n') || null, schema: schema || null, maxTokens, base, temperature: typeof (cfg && cfg.temperature) === 'number' ? cfg.temperature : null });
-=======
       const streamKey = () => `${id} ${base} ${chosen}`;
       let useStream = !!spec.stream && opts.stream !== false && !noStream.has(streamKey());
       const build = () => {
-        const b = spec.body({ model: chosen, prompt, system: system || null, schema: schema || null, maxTokens, base, ...(opts.web ? { web: true } : {}) });
+        const b = spec.body({ model: chosen, prompt, system: [cfg && typeof cfg.systemExtra === 'string' ? cfg.systemExtra : '', system || ''].filter(Boolean).join('\n\n') || null, schema: schema || null, maxTokens, base, temperature: typeof (cfg && cfg.temperature) === 'number' ? cfg.temperature : null, ...(opts.web ? { web: true } : {}) });
         return useStream ? spec.stream.body(b) : b;
       };
       // Drops the stream for this endpoint and model, remembered; true when that changed anything.
@@ -385,7 +379,6 @@ export function httpAdapter(spec) {
         body = spec.compat ? applySteps(spec, build(), steps) : build();
         return true;
       };
->>>>>>> v1.4.6
       let steps = spec.compat ? (compatProfiles.get(compatKey(id, base, chosen)) || []) : [];
       let body = spec.compat ? applySteps(spec, build(), steps) : build();
       let triedOtherModel = false;
@@ -508,11 +501,7 @@ export function httpAdapter(spec) {
         if (out.error) return { code: 1, text: '', stderr: out.error };
         if (out.truncated) return { code: 1, text: '', stderr: 'the answer was cut off at the output limit; try a smaller plan or a bigger model' };
         if (spec.compat) rememberCompatProfile(id, cfg, chosen, steps);
-<<<<<<< HEAD
-        return { code: 0, text: String(out.text || '').trim(), stderr: '', usage: usageOf(data), ...(chosen !== asked ? { model: chosen } : {}) };
-=======
-        return { code: 0, text: String(out.text || '').trim(), stderr: '', ...(chosen !== asked ? { model: chosen } : {}), ...(Array.isArray(out.sources) && out.sources.length ? { sources: out.sources } : {}) };
->>>>>>> v1.4.6
+        return { code: 0, text: String(out.text || '').trim(), stderr: '', usage: usageOf(data), ...(chosen !== asked ? { model: chosen } : {}), ...(Array.isArray(out.sources) && out.sources.length ? { sources: out.sources } : {}) };
       }
     }
   };

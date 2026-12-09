@@ -48,12 +48,9 @@ import { glyphOf } from '../lib/glyphs.js'
 import LineChart from '../components/LineChart.jsx'
 import { Button, Check, Switch, Section, Row, SelectRow } from '../components/ui.jsx'
 import '../coach.css'
-<<<<<<< HEAD
 import { AiUsageLine } from '../saas/PlanCard.jsx'
 import TrainingEvolution from '../saas/TrainingEvolution.jsx'
-=======
 import { isoRun } from '../lib/bidi.js'
->>>>>>> v1.4.6
 
 export default function CoachChat() {
   const nav = useNavigate()

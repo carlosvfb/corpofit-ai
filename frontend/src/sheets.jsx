@@ -271,17 +271,14 @@ const PLAN_COPY = {
   'upper-lower': () => ({ name: t('Upper / Lower'), about: t('Upper body twice, lower body twice.') }),
   'full-body': () => ({ name: t('Full Body'), about: t('Three sessions, the whole body each time.') }),
   '5x5': () => ({ name: t('5×5'), about: t('Five sets of five on the main barbell lifts.') }),
-<<<<<<< HEAD
   abc: () => ({ name: t('ABC'), about: t('Chest and triceps, back and biceps, legs and shoulders.') }),
   abcd: () => ({ name: t('ABCD'), about: t('Four days: chest, back, legs, then shoulders and abs.') }),
   home: () => ({ name: t('At Home'), about: t('No equipment needed: your body weight, three sessions.') }),
-  glutes: () => ({ name: t('Glutes & Legs'), about: t('Four days built around glutes, with legs and upper body in between.') })
-=======
+  glutes: () => ({ name: t('Glutes & Legs'), about: t('Four days built around glutes, with legs and upper body in between.') }),
   'home-bw': () => ({ name: t('No equipment'), about: t('Your body and the floor. A table for rows, that’s it.') }),
   dumbbells: () => ({ name: t('Dumbbells only'), about: t('One pair of dumbbells, no bench needed.') }),
   bands: () => ({ name: t('Resistance bands'), about: t('A set of bands and a door to anchor them.') }),
   hotel: () => ({ name: t('Hotel room'), about: t('Twenty-five minutes between the bed and the desk chair.') })
->>>>>>> v1.4.6
 }
 
 // Adds the plan's routines (reusing one you already have under the same name) and puts them on

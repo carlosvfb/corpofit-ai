@@ -139,7 +139,7 @@ test('an adapt change names an entry the library slice left out', () => {
 /* The unit tests above could pass while the pipeline forgets to hand `customNames` over — the
    wiring is the bug. This runs the same path a live review does, with a canned answer. */
 test('the pipeline threads the slice\'s custom names into validation', async () => {
-  const S = sampleState({ customEx: [CUSTOM] });
+  const S = sampleState({ customEx: [CUSTOM], attending: true });
   const p = payload.build(S, { handle: H, kind: 'review' });
   const answer = {
     coach_contract: 1, summary: 'Sandbag work instead of the sit-up.',

@@ -4013,7 +4013,6 @@ export default {
   "Your webhooks stop sending while Integrations is off. They stay set up.": "Amíg az „Integrációk” ki vannak kapcsolva, a webhookjaid nem küldenek semmit. Beállítva maradnak.",
   "{0} of {1} modules on.": "{1} modulból {0} bekapcsolva.",
   "{0} stops syncing while Health is off. Nothing is disconnected, and it catches up once Health is back.": "Amíg az „Egészség” ki van kapcsolva, a(z) {0} nem szinkronizál. A kapcsolat megmarad, és mindent bepótol, amint az „Egészség” újra be van kapcsolva.",
-<<<<<<< HEAD
   "ABC": "ABC",
   "ABCD": "ABCD",
   "At Home": "Otthon",
@@ -4028,7 +4027,6 @@ export default {
   "Change this exercise": "Gyakorlat cseréje",
   "What do you want instead? A name, equipment or a movement (optional)": "Mit szeretnél helyette? Egy nevet, eszközt vagy mozgást (nem kötelező)",
   "Pick the exercise I want": "A kívánt gyakorlat kiválasztása",
-=======
   "Screen orientation": "Képernyő tájolása",
   "Only for openGym. Your phone’s auto-rotate stays as it is.": "Csak az openGymben. A telefon automatikus forgatása marad, ahogy van.",
   "Follow phone": "Mint a telefon",
@@ -6082,5 +6080,4 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "A tiéd. Válaszd ki a telefonos alkalmazásban: Beállítások, Megjelenés és Kezdőlap, Alkalmazásikon.",
   "Yours. Settings, Look & Home, App icon.": "A tiéd. Beállítások, Megjelenés és Kezdőlap, Alkalmazásikon.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "Az openGymnek van egy húga. Étel, étrend-kiegészítők és testsúly, a saját szervereden, mint az openGym, reklám és kíváncsi szemek nélkül. Zárt bétában van, és te korán érkeztél.",
->>>>>>> v1.4.6
 }

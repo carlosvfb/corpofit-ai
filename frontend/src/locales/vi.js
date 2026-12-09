@@ -6029,4 +6029,18 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "Của bạn. Chọn nó trong ứng dụng trên điện thoại: Cài đặt, Giao diện & Trang chủ, Biểu tượng ứng dụng.",
   "Yours. Settings, Look & Home, App icon.": "Của bạn. Cài đặt, Giao diện & Trang chủ, Biểu tượng ứng dụng.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym có một cô em gái. Ăn uống, thực phẩm bổ sung và cân nặng, trên máy chủ của riêng bạn như openGym, không quảng cáo và không ai nhòm ngó. Đang trong bản beta riêng, và bạn đến sớm đấy.",
+  "ABC": "ABC",
+  "ABCD": "ABCD",
+  "At Home": "Tại nhà",
+  "Glutes & Legs": "Mông và chân",
+  "Chest and triceps, back and biceps, legs and shoulders.": "Ngực và tay sau, lưng và tay trước, chân và vai.",
+  "Four days: chest, back, legs, then shoulders and abs.": "Bốn ngày: ngực, lưng, chân, rồi vai và bụng.",
+  "No equipment needed: your body weight, three sessions.": "Không cần dụng cụ: dùng trọng lượng cơ thể, ba buổi.",
+  "Four days built around glutes, with legs and upper body in between.": "Bốn ngày tập trung vào mông, xen kẽ chân và thân trên.",
+  "CorpoFit AI": "CorpoFit AI",
+  "Pick up to 3. The first one you pick is the main goal.": "Chọn tối đa 3. Mục đầu tiên bạn chọn là mục tiêu chính.",
+  "Main goal": "Mục tiêu chính",
+  "Change this exercise": "Đổi bài tập này",
+  "What do you want instead? A name, equipment or a movement (optional)": "Bạn muốn gì thay thế? Một tên, dụng cụ hoặc chuyển động (tùy chọn)",
+  "Pick the exercise I want": "Chọn bài tập tôi muốn"
 };

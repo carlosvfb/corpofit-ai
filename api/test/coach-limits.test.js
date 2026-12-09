@@ -36,7 +36,7 @@ const lastOutcome = uid => jobs.readUser(uid).history.at(-1);
 
 test('forgetting a profile does not hand it a fresh daily cap', async () => {
   const uid = 'u-forget-cap';
-  writeState(DIR, uid, sampleState());
+  writeState(DIR, uid, sampleState({ attending: true }));
   cfg.save({ caps: { perProfileDaily: 1, instanceDaily: 0 } });
   try {
     jobs.enqueue(uid, { kind: 'review' });
@@ -72,8 +72,8 @@ test('with nothing spent today, forget leaves no file at all', () => {
 test('the instance cap is reserved at enqueue, so a job still running already counts', async () => {
   cfg.save({ caps: { perProfileDaily: 10, instanceDaily: 1 }, daily: null, log: [] });
   try {
-    writeState(DIR, 'u-inst-1', sampleState());
-    writeState(DIR, 'u-inst-2', sampleState());
+    writeState(DIR, 'u-inst-1', sampleState({ attending: true }));
+    writeState(DIR, 'u-inst-2', sampleState({ attending: true }));
     jobs.enqueue('u-inst-1', { kind: 'review' });
     assert.ok(jobs.status('u-inst-1').job, 'the first job is on its way');
     assert.throws(() => jobs.enqueue('u-inst-2', { kind: 'review' }), e => e.code === 'cap',
@@ -88,7 +88,7 @@ test('the instance cap is reserved at enqueue, so a job still running already co
 
 test('the instance count is not bounded by the length of the job log', () => {
   const uid = 'u-inst-150';
-  writeState(DIR, uid, sampleState());
+  writeState(DIR, uid, sampleState({ attending: true }));
   cfg.save({ caps: { perProfileDaily: 10, instanceDaily: 150 }, daily: { date: today, count: 150 }, log: [] });
   try {
     assert.throws(() => jobs.enqueue(uid, { kind: 'review' }), e => e.code === 'cap',
@@ -115,7 +115,7 @@ test('a job the daily caps refuse does not bind the instance credential', () => 
   });
   try {
     const own = 'u-cap-bind-own';
-    writeState(DIR, own, sampleState());
+    writeState(DIR, own, sampleState({ attending: true }));
     fs.mkdirSync(`${DIR}/coach`, { recursive: true });
     fs.writeFileSync(userFile(own), JSON.stringify({ daily: { date: today, count: 1 }, history: [] }));
     cfg.save({ caps: { perProfileDaily: 1, instanceDaily: 0 } });
@@ -123,7 +123,7 @@ test('a job the daily caps refuse does not bind the instance credential', () => 
     assert.equal(cfg.boundUidFor(), null, 'a profile over its own cap did not take the credential');
 
     const inst = 'u-cap-bind-inst';
-    writeState(DIR, inst, sampleState());
+    writeState(DIR, inst, sampleState({ attending: true }));
     cfg.save({ caps: { perProfileDaily: 10, instanceDaily: 1 }, daily: { date: today, count: 1 } });
     assert.throws(() => jobs.enqueue(inst, { kind: 'review' }), e => e.code === 'cap' && /instance/.test(e.message));
     assert.equal(cfg.boundUidFor(), null, 'nor did one the instance cap refused');
@@ -154,11 +154,11 @@ function captureTick(deps) {
   return fn;
 }
 // `end` lands a second past now, so the workout is after any review that has just finished.
-const newWorkout = id => ({ ...sampleState().workouts[0], id, d: today, start: Date.now() - 60000, end: Date.now() + 1000 });
+const newWorkout = id => ({ ...sampleState({ attending: true }).workouts[0], id, d: today, start: Date.now() - 60000, end: Date.now() + 1000 });
 
 test('a scheduled review reads a batch of workouts once, not once per tick', async () => {
   const uid = 'u-cadence';
-  const S = sampleState({ coach: { ...sampleState().coach, cadence: { everyWorkouts: 1 }, cadenceFor: 'fixture|' } });
+  const S = sampleState({ coach: { ...sampleState({ attending: true }).coach, cadence: { everyWorkouts: 1 }, cadenceFor: 'fixture|' } });
   writeState(DIR, uid, S);
   const tick = captureTick({ users: () => [{ id: uid }], userNow: () => ({ date: today, hhmm: '18:00', weekday: 4 }) });
   process.env.FIXTURE_MODE = 'nochange';
@@ -194,7 +194,7 @@ test('a workout the phone dated tomorrow is not re-read once the review has cove
   // The phone stamps `d` in its own timezone: a morning session in Tokyo already carries
   // tomorrow's date by the server's UTC clock. Its `end` is on the clock the review is timed on.
   const tomorrow = new Date(Date.now() + 86400000).toISOString().slice(0, 10);
-  const S = sampleState({ coach: { ...sampleState().coach, cadence: { everyWorkouts: 1 }, cadenceFor: 'fixture|' } });
+  const S = sampleState({ coach: { ...sampleState({ attending: true }).coach, cadence: { everyWorkouts: 1 }, cadenceFor: 'fixture|' } });
   S.workouts.push({ ...newWorkout('w-ahead'), d: tomorrow, start: Date.now() - 45 * 60000, end: Date.now() - 60000 });
   writeState(DIR, uid, S);
   const tick = captureTick({ users: () => [{ id: uid }], userNow: () => ({ date: today, hhmm: '18:00', weekday: 4 }) });
@@ -213,7 +213,7 @@ test('a workout the phone dated tomorrow is not re-read once the review has cove
 
 test('an answer the model was paid for counts as the review, even when it was unusable', async () => {
   const uid = 'u-cadence-unusable';
-  const S = sampleState({ coach: { ...sampleState().coach, cadence: { everyWorkouts: 1 }, cadenceFor: 'fixture|' } });
+  const S = sampleState({ coach: { ...sampleState({ attending: true }).coach, cadence: { everyWorkouts: 1 }, cadenceFor: 'fixture|' } });
   writeState(DIR, uid, S);
   const tick = captureTick({ users: () => [{ id: uid }], userNow: () => ({ date: today, hhmm: '18:00', weekday: 4 }) });
   process.env.FIXTURE_MODE = 'invalid';
@@ -243,7 +243,7 @@ test('an answer the model was paid for counts as the review, even when it was un
 
 test('a proposal nobody has answered is not replaced by the next scheduled review', async () => {
   const uid = 'u-cadence-pending';
-  const S = sampleState({ coach: { ...sampleState().coach, cadence: { everyWorkouts: 1 }, cadenceFor: 'fixture|' } });
+  const S = sampleState({ attending: true, coach: { ...sampleState().coach, cadence: { everyWorkouts: 1 }, cadenceFor: 'fixture|' } });
   writeState(DIR, uid, S);
   const tick = captureTick({ users: () => [{ id: uid }], userNow: () => ({ date: today, hhmm: '18:00', weekday: 4 }) });
 
@@ -289,11 +289,11 @@ test('automatic reviews pause when the provider or host they were agreed for has
   const tick = captureTick({ users: () => [{ id: uid }], userNow: () => ({ date: today, hhmm: '18:00', weekday: 4 }) });
   // Switched on while the server sent reviews to OpenAI; the admin has since pointed it elsewhere
   // (here the test fixture). Nothing goes to the new provider until the member says yes to it.
-  writeState(DIR, uid, sampleState({ coach: { ...sampleState().coach, cadence: { everyWorkouts: 1 }, cadenceFor: 'openai|api.openai.com' } }));
+  writeState(DIR, uid, sampleState({ coach: { ...sampleState({ attending: true }).coach, cadence: { everyWorkouts: 1 }, cadenceFor: 'openai|api.openai.com' } }));
   tick();
   assert.equal(jobs.status(uid).job, null, 'agreed for another provider');
   // Switched on before the target was kept: nobody knows what was agreed to, so the app asks first.
-  writeState(DIR, uid, sampleState({ coach: { ...sampleState().coach, cadence: { everyWorkouts: 1 } } }));
+  writeState(DIR, uid, sampleState({ coach: { ...sampleState({ attending: true }).coach, cadence: { everyWorkouts: 1 } } }));
   tick();
   assert.equal(jobs.status(uid).job, null, 'no target kept');
   assert.equal(jobs.readUser(uid).history.length, 0);

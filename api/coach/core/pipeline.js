@@ -87,11 +87,7 @@ export async function attemptOnce({ adapter, cfg, kind, payload, model, timeoutM
     ? changesOntoPlan(payload.refine?.previous, parsed.value) || parsed.value
     : parsed.value;
   const checked = kind === 'review'
-<<<<<<< HEAD
-    ? validateReview(parsed.value, payload.plan, { customIds, equipment, offered, noDumbbells, attendance: payload.attendance || null })
-=======
-    ? validateReview(parsed.value, payload.plan, { customIds, customNames, equipment, offered, noDumbbells, machines })
->>>>>>> v1.4.6
+    ? validateReview(parsed.value, payload.plan, { customIds, customNames, equipment, offered, noDumbbells, machines, attendance: payload.attendance || null })
     : kind === 'debrief'
       ? validateDebrief(parsed.value)
       : kind === 'ask'

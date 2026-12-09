@@ -828,11 +828,7 @@ export default {
   'Notifications': 'Notifiche',
   'Not supported in this browser.': 'Non supportato in questo browser.',
   'Push notifications': 'Notifiche push',
-<<<<<<< HEAD
-  'Rest-timer alerts, even if openGym is closed.': 'Avvisi del timer di riposo, anche con CorpoFit AI chiuso.',
-=======
   'Rest-timer alerts, even if openGym is closed.': 'Avvisi del timer di recupero, anche con openGym chiuso.',
->>>>>>> v1.4.6
   'Workout day reminder': 'Promemoria giorno di allenamento',
   'Reminder time': 'Orario promemoria',
   "Only sent on days you have a routine planned and haven't logged a workout yet.": 'Inviato solo nei giorni con una routine pianificata e nessun allenamento registrato.',
@@ -1093,13 +1089,8 @@ export default {
   'Weekly Training Plan': 'Piano di allenamento settimanale',
   'Made with openGym': 'Creato con CorpoFit AI',
   'Something went wrong': 'Qualcosa è andato storto',
-<<<<<<< HEAD
-  'This screen could not be drawn. Your data is safe on this device.': 'Questa schermata non è stata disegnata. I tuoi dati su questo dispositivo sono al sicuro.',
-  'Reload openGym': 'Ricarica CorpoFit AI',
-=======
   'This screen could not be drawn. Your data is safe on this device.': 'Impossibile visualizzare questa schermata. I tuoi dati su questo dispositivo sono al sicuro.',
   'Reload openGym': 'Ricarica openGym',
->>>>>>> v1.4.6
   'Discard the running workout': 'Scarta l’allenamento in corso',
 
   // --- v1.2.2: timed sets, progression, estimated 1RM (#16 #17 #18) ---
@@ -4023,7 +4014,6 @@ export default {
   "Your webhooks stop sending while Integrations is off. They stay set up.": "I tuoi webhook smettono di inviare mentre «Integrazioni» è disattivato. Restano configurati.",
   "{0} of {1} modules on.": "{0} moduli attivi su {1}.",
   "{0} stops syncing while Health is off. Nothing is disconnected, and it catches up once Health is back.": "{0} smette di sincronizzare mentre «Salute» è disattivato. Non si scollega niente e recupera tutto quando «Salute» torna attivo.",
-<<<<<<< HEAD
   "ABC": "ABC",
   "ABCD": "ABCD",
   "At Home": "A casa",
@@ -4038,7 +4028,6 @@ export default {
   "Change this exercise": "Cambia questo esercizio",
   "What do you want instead? A name, equipment or a movement (optional)": "Cosa vuoi al suo posto? Un nome, un attrezzo o un movimento (facoltativo)",
   "Pick the exercise I want": "Scegli l'esercizio che voglio",
-=======
   "Screen orientation": "Orientamento dello schermo",
   "Only for openGym. Your phone’s auto-rotate stays as it is.": "Solo per openGym. La rotazione automatica del telefono resta com’è.",
   "Follow phone": "Come il telefono",
@@ -6098,5 +6087,4 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "È tua. Sceglila nell’app sul telefono: Impostazioni, Aspetto e Home, Icona dell’app.",
   "Yours. Settings, Look & Home, App icon.": "È tua. Impostazioni, Aspetto e Home, Icona dell’app.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym ha una sorellina. Cibo, integratori e peso corporeo, sul tuo server come openGym, senza pubblicità e senza nessuno che legga. È in beta privata, e tu sei tra i primi.",
->>>>>>> v1.4.6
 }

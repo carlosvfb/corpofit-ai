@@ -11,16 +11,11 @@
  * and appearance settings, and every other profile's everything.
  */
 import { glyphStr } from './glyphs.js';
-<<<<<<< HEAD
 import { attendanceFor } from './attendance.js';
-import { LIBRARY, LIB_BY_ID, libraryHas, libraryName, librarySlice, swapSlice, isStretch, MAX_LIBRARY, ownsNoDumbbells } from './library.js';
-import { muscleLoad, gymOf, challengesOf } from './context.js';
-=======
 import { LIBRARY, LIB_BY_ID, libraryHas, libraryName, librarySlice, swapSlice, isStretch, MAX_LIBRARY, ownsNoDumbbells, gymMachines } from './library.js';
 import { muscleLoad, gymOf, challengesOf, recordsOf, measurementsOf, healthOf, rotationOf } from './context.js';
 import { shareOf } from './categories.js';
 import { asksForBodyweight, cleanHits } from './routine-library.js';
->>>>>>> v1.4.6
 
 export const CONTRACT = 1;
 // Bounds from FR-22. A review reads a training block, not a training career: more history
@@ -800,14 +795,10 @@ export function build(S, opts = {}) {
       to: day(workouts[workouts.length - 1]?.d),
       workouts: workouts.map((w, i) => (i >= detailFrom ? cleanWorkout(w, custom) : compactWorkout(w, custom)))
     };
-<<<<<<< HEAD
-    p.aggregates = aggregates(S, workouts);
+    p.aggregates = aggregates(S, workouts, custom);
     // O veredito de frequência (attendance.js) sai da história inteira, não só da janela, e é ele que o validador usa para barrar
     // mudanças mais difíceis. O modelo o recebe para saber o que pode propor, mas não o decide.
     p.attendance = attendanceFor({ ...S, coach: { ...coach, profile: profile && typeof profile === 'object' ? profile : coach.profile } }, iso(new Date(now)));
-=======
-    p.aggregates = aggregates(S, workouts, custom);
->>>>>>> v1.4.6
     p.bodyweight = { goal: num(S.targetW) ?? null, ...dailyOf(S), series: weighIns(S, p.window.from, null) };
     if (opts.note) p.userNote = String(opts.note).slice(0, MAX_NOTE_CHARS);
     if (opts.cohort) p.cohort = cleanCohort(opts.cohort);

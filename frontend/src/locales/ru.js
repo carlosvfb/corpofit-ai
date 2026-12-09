@@ -4014,7 +4014,6 @@ export default {
   "Your webhooks stop sending while Integrations is off. They stay set up.": "Пока «Интеграции» выключены, твои вебхуки ничего не отправляют. Они остаются настроенными.",
   "{0} of {1} modules on.": "Включено модулей: {0} из {1}.",
   "{0} stops syncing while Health is off. Nothing is disconnected, and it catches up once Health is back.": "Пока «Здоровье» выключено, {0} не синхронизируется. Ничего не отключается, и всё догонится, когда «Здоровье» вернётся.",
-<<<<<<< HEAD
   "ABC": "ABC",
   "ABCD": "ABCD",
   "At Home": "Дома",
@@ -4029,7 +4028,6 @@ export default {
   "Change this exercise": "Заменить это упражнение",
   "What do you want instead? A name, equipment or a movement (optional)": "Что вы хотите вместо него? Название, оборудование или движение (необязательно)",
   "Pick the exercise I want": "Выбрать нужное упражнение",
-=======
   "Screen orientation": "Ориентация экрана",
   "Only for openGym. Your phone’s auto-rotate stays as it is.": "Только для openGym. Автоповорот телефона остаётся как есть.",
   "Follow phone": "Как телефон",
@@ -6083,5 +6081,4 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "Он твой. Выбери его в приложении на телефоне: Настройки, Вид и Главная, Значок приложения.",
   "Yours. Settings, Look & Home, App icon.": "Он твой. Настройки, Вид и Главная, Значок приложения.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "У openGym появилась младшая сестра. Еда, добавки и вес тела, на твоём собственном сервере, как openGym, без рекламы и без посторонних глаз. Она в закрытой бете, и ты здесь одним из первых.",
->>>>>>> v1.4.6
 }

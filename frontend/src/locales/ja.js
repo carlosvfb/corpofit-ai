@@ -5995,4 +5995,18 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "あなたのものです。スマホのアプリで選んでください：設定、表示とホーム、アプリアイコン。",
   "Yours. Settings, Look & Home, App icon.": "あなたのものです。設定、表示とホーム、アプリアイコン。",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGymに妹ができました。食事、サプリ、体重を、openGymと同じく自分のサーバーで。広告なし、誰にも見られません。いまはプライベートベータで、あなたは一足早い参加者です。",
+  "ABC": "ABC",
+  "ABCD": "ABCD",
+  "At Home": "自宅",
+  "Glutes & Legs": "お尻と脚",
+  "Chest and triceps, back and biceps, legs and shoulders.": "胸と三頭筋、背中と二頭筋、脚と肩。",
+  "Four days: chest, back, legs, then shoulders and abs.": "4日間：胸、背中、脚、そして肩と腹筋。",
+  "No equipment needed: your body weight, three sessions.": "器具なし：自分の体重で週3回。",
+  "Four days built around glutes, with legs and upper body in between.": "お尻を中心にした4日間。間に脚と上半身を挟みます。",
+  "CorpoFit AI": "CorpoFit AI",
+  "Pick up to 3. The first one you pick is the main goal.": "最大3つまで選べます。最初に選んだものがメイン目標です。",
+  "Main goal": "メイン目標",
+  "Change this exercise": "この種目を変更",
+  "What do you want instead? A name, equipment or a movement (optional)": "代わりに何をしたいですか？名前、器具、動作（任意）",
+  "Pick the exercise I want": "やりたい種目を選ぶ"
 }
