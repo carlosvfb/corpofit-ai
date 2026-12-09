@@ -4140,5 +4140,5 @@ function scopeFor(req) {
 }
 const setWaitUntil = fn => { waitUntilFn = fn; };
 // Once per serverless request, after its files are loaded.
-function perRequestSetup() { ensureVapid(); saas?.ensureAi(); }
+function perRequestSetup() { ensureVapid(); saas?.ensureAi(); org.reload(); shareLog.reload(); }
 export { onRequest, scopeFor, perRequestSetup, setWaitUntil, GLOBAL_SCOPE, SERVERLESS };

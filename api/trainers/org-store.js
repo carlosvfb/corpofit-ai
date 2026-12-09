@@ -113,6 +113,8 @@ export function createOrgStore({ file, now = Date.now, leadMode = 'row' } = {}) 
 
   return {
     get: () => org,
+    // Serverless: each request has its own virtual disk, so the copy in memory is read again from it.
+    reload: () => { org = load(); },
     gym, activeGym, staffOf, isFreeTrainer, membership, grant,
     leadMode: LEAD,
 

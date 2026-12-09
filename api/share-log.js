@@ -43,6 +43,8 @@ export function createShareLog({ dir, maxEntries = 5000, keepDays = 365, undoDay
   const actorOf = a => (a ? { kind: a.kind, id: a.id, name: String(a.name || '').slice(0, 60) } : null);
 
   return {
+    // Serverless: each request has its own virtual disk, so drop what an earlier request cached.
+    reload: () => cache.clear(),
     /** Appends one event. `ev` is a short code ('grant.create', 'grant.end', 'data.admin-view', …);
      *  `peer` is the other side of a grant event (the trainer, the gym), kept apart from `msg` so
      *  a deleted trainer's name can be taken out again. */
