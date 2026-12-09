@@ -336,7 +336,7 @@ export function Gym() {
     {ctx.role === 'PERSONAL_TRAINER' && <div className="card" style={{ marginBottom: 12 }}>
       <div style={{ fontWeight: 700 }}>Você é personal desta academia</div>
       <div className="muted small">Seus alunos e treinos ficam no portal do personal.</div>
-      <div style={{ marginTop: 8 }}><Button variant="primary" onClick={() => nav('/personal')}>Abrir o portal do personal</Button></div>
+      <div style={{ marginTop: 8 }}><Button variant="primary" onClick={() => nav('/trainer')}>Abrir o painel do personal</Button></div>
     </div>}
     <div className="card dim small">Sua conta de aluno continua só sua: a academia não vê seus treinos nem suas conversas. O que um personal pode ver, quem decide é você, em Privacidade e compartilhamento.</div>
     <AiChoice id={id} />

@@ -109,9 +109,7 @@ const Checkout = lazyView(() => import('./saas/Checkout.jsx'))
 const CheckoutResult = lazyView(() => import('./saas/Checkout.jsx').then(m => ({ default: m.CheckoutResult })))
 const AdminFinance = lazyView(() => import('./saas/AdminFinance.jsx'))
 const Gyms = lazyView(() => import('./saas/Gyms.jsx'))
-const Personal = lazyView(() => import('./saas/Personal.jsx'))
 const GymPortal = lazyView(() => import('./saas/portal/GymPortal.jsx'))
-const TrainerPortal = lazyView(() => import('./saas/portal/TrainerPortal.jsx'))
 const AdminPortal = lazyView(() => import('./saas/portal/AdminPortal.jsx'))
 const Privacy = lazyView(() => import('./saas/Privacy.jsx'))
 const CommunityLibrary = lazyView(() => import('./saas/Library.jsx'))
@@ -470,8 +468,8 @@ function Shell() {
       {user && <Route path="/trainer/m/:id" element={<Trainer />} />}
       {(saasOn(config) || !config) && <Route path="/assinatura" element={<Subscription />} />}
       {(saasOn(config) || !config) && <Route path="/academias" element={<Gyms />} />}
-      {(saasOn(config) || !config) && <Route path="/meu-personal" element={<Personal />} />}
-      {(saasOn(config) || !config) && <Route path="/personal/*" element={<TrainerPortal />} />}
+      {(saasOn(config) || !config) && <Route path="/meu-personal" element={<Navigate to="/settings/trainer" replace />} />}
+      {(saasOn(config) || !config) && <Route path="/personal/*" element={<Navigate to="/trainer" replace />} />}
       {(saasOn(config) || !config) && <Route path="/academia/*" element={<GymPortal />} />}
       {(saasOn(config) || !config) && <Route path="/plataforma/*" element={<AdminPortal />} />}
       {(saasOn(config) || !config) && <Route path="/privacidade" element={<Privacy />} />}

@@ -81,8 +81,8 @@ describe('Academias', () => {
   it('o personal da academia vê o atalho do portal do personal', async () => {
     api.orgContexts.mockResolvedValue({ personal: {}, gyms: [{ id: 'g1', name: 'Alfa', slug: 'alfa', role: 'PERSONAL_TRAINER', status: 'ACTIVE' }] })
     await mount(<Gym />)
-    await act(async () => { [...host.querySelectorAll('button')].find(b => b.textContent === 'Abrir o portal do personal').click() })
-    expect(m.nav).toHaveBeenCalledWith('/personal')
+    await act(async () => { [...host.querySelectorAll('button')].find(b => b.textContent === 'Abrir o painel do personal').click() })
+    expect(m.nav).toHaveBeenCalledWith('/trainer')
   })
 
   it('o aluno vê a escolha da orientação da IA e sai da academia, sem nenhuma tela de gestão', async () => {
