@@ -171,7 +171,11 @@ describe('Settings: your own accent colour', () => {
   it('ignores a value that is not a colour', () => {
     mocks.S.accent = 'custom'; mocks.S.accentCustom = 'red;}'
     mount()
+<<<<<<< HEAD
     expect(host.querySelector('.lrow-v').textContent).toBe('CorpoFit AI')
+=======
+    expect(host.querySelector('.lrow-v').textContent).toBe('Classic green')
+>>>>>>> v1.4.6
     expect(own().classList.contains('unset')).toBe(true)
   })
 

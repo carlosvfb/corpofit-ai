@@ -1,6 +1,10 @@
 {
   "name": "gym-api",
+<<<<<<< HEAD
   "version": "1.0.0",
+=======
+  "version": "1.4.6",
+>>>>>>> v1.4.6
   "private": true,
   "type": "module",
   "main": "server.js",
